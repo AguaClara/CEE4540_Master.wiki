@@ -1,6 +1,6 @@
 ## [[Home]]
 * [[Instructor]]
-* [[TA]]
+* [[TAs]]
 * [[Grading]]
 * [[Team Expectations|Team-Expectations]]
 
