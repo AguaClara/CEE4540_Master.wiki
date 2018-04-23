@@ -7,5 +7,6 @@ The teaching assistants for the course have taken the course previously and are 
 If you would like to meet with Monroe set up an appointment. However, when possible work with the teaching assistants first.
 
 ### Catalog copy
-This course covers the theory and design of municipal drinking water treatment processes used for removing turbidity and pathogens with a focus on the resilient technologies used by AguaClara. We explore the technical, economic, and social constraints that determine the set of viable technologies that could be adopted to improve the availability and quality of water. Students work in teams to design water supply and treatment systems. 
+This course covers the theory and design of municipal drinking water treatment processes used for removing turbidity and pathogens with a focus on the resilient technologies used by AguaClara. We explore the technical, economic, and social constraints that determine the set of viable technologies that could be adopted to improve the availability and quality of water. Students work in teams to design water supply and treatment systems.  
+  
 ![](https://github.com/AguaClara/CEE4540_Master/blob/master/wikiimages/Las%20Vegas.jpg?raw=true)
