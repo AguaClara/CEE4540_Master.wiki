@@ -10,11 +10,12 @@ Late submissions will only be accepted after prior arrangement with a TA. 15% wi
 * List the names of the team members that actively participated in the Design Challenge (or Design Challenge Draft) at the top of the notebook. 
 * There should be weekly rotations of who is in charge of compiling Design Challenges. List the person who is leading compilation at the top of the notebook.
 * The draft file will be accessed by the TAs in a team's private repository in Github. 
-* When submitting Design Challenges, download the Design Challenge as a notebook (.md file). Name the file "team name - design challenge name 1.0" where "team name" is the name of your team, and "design challenge name" is the name of the design challenge.
+* When submitting Design Challenges, download the Design Challenge as a notebook (.md file). Name the file "team_name_DC_name_version" where "team_name" is the name of your team, "DC_name" is the name of the design challenge, and "version" is either "Draft" or "Final". Example: Sssssnakes_DC_Python_Tutorial_Draft.md or Sssssnakes_DC_Python_Tutorial_Final.md
 * Review your Design Challenge to ensure that the atom markdown is well organized, documented, and easy to follow.
 * Include sufficient detail so that one of your classmates could follow your steps.
 * Define functions that you plan to use in Python and then use function calls to use them.
-* Send your well documented atom markdown file to CEE4540@gmail.com with copies sent to each of the members of your team. Emails that are not copied to all members of your team will not be accepted.
+* Send your well documented atom markdown file **and a pdf version** to CEE4540@gmail.com with copies sent to each of the members of your team. **Emails that are not copied to all members of your team will not be accepted**.
+* Subject lines for draft submissions should follow the convention "DRAFT Design Challenge Name Team Name".
 * Subject lines for final submissions should follow the convention "FINAL Design Challenge Name Team Name".
 
 ## Design Challenges
