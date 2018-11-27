@@ -18,7 +18,7 @@ Late submissions will only be accepted after prior arrangement with a TA. 15% wi
 * Subject lines for final submissions should follow the convention "FINAL Design Challenge Name Team Name".
 
 ## Design Challenges
-Students of Sustainable Municipal Drinking Water Treatment from previous years have contributed to the AguaClara knowledge base. They have evaluated various configurations of flow controllers, created the first algorithms for designing AguaClara water treatment plants including flocculation and sedimentation reactors. With each cycle of CEE 4540 we learn more and we strive to document what we learn. AguaClara is Open Source Engineering and thus the design tools and AguaClara source code that AguaClara team members created are available for your use. The design challenges continue to evolve every year, reflecting the growing body of knowledge created by the AguaClara team.
+Students of Sustainable Municipal Drinking Water Treatment from previous years have contributed to the AguaClara knowledge base. They have evaluated various configurations of flow controllers, created the first algorithms for designing AguaClara water treatment plants including flocculation and sedimentation reactors. With each cycle of CEE 4550 we learn more and we strive to document what we learn. AguaClara is Open Source Engineering and thus the design tools and AguaClara source code that AguaClara team members created are available for your use. The design challenges continue to evolve every year, reflecting the growing body of knowledge created by the AguaClara team.
 
 * Python Tutorial
 * Flow Control and Measurement
