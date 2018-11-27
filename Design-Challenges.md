@@ -26,5 +26,4 @@ Students of Sustainable Municipal Drinking Water Treatment from previous years h
 * Hydraulic Flocculation 
 * Sedimentation 
 * Filtration 
-* Disinfection
 * Capstone Design Challenge
