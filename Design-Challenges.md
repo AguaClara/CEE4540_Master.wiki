@@ -1,5 +1,5 @@
 # Design Challenge Guidelines 2019
-Teams of three or four people will be assigned. Teams can hand in one draft on Tuesdays with the goal to be at least half way done with the assignment. No partial credit will be given for the drafts, only full credit for attempting each problem will be awarded. Integrate the two drafts to create the most efficient code for the Design Challenge submission. This will lead to a better understanding of your work as you must explain your code to one another and work towards an integrated solution. There will be team evaluation opportunities at the midterm and end of the semester. Consider using Github to collaborate within your team. 
+Teams of three or four people will be assigned. Teams can hand in one draft on Tuesdays with the goal to be at least half way done with the assignment. No partial credit will be given for the drafts, only full credit for attempting each problem will be awarded. There will be team evaluation opportunities at the midterm and end of the semester. Consider using Github to collaborate within your team. 
 
 ## Submission Logistics
 The subteam drafts of the Design Challenges must be sent to CEE4540@gmail.com and copied to all team members by Tuesday at 8 pm during the week listed (see the Syllabus page)
