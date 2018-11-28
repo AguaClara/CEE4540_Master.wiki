@@ -1,8 +1,8 @@
-# Capstone Design 2018
+# Design Project
 ## Goals of the challenge:
 1. Create some new ideas
 2. Use your engineering skills to analyze a problem and create a solution
-3. Expand the AguaClara knowledge base
+3. Expand the solution space for next-generation water treatment technologies
 4. Make the planet a better place
 
 [[Ideas|Ideas]]
