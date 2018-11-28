@@ -6,7 +6,7 @@
 
 ## [[Syllabus]]
 * [[Design Challenges|Design-Challenges]]
-* [[Design]]
+* [[Design Project]]
   * [[Ideas]]
   * [Examples]()
 
