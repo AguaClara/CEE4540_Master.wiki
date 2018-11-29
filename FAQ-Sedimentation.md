@@ -29,7 +29,7 @@ Puzzle: the velocity relationship in the plate settlers
 
 Diffusers
 * What is the role of the diffusers? Why do the diffuser pipes have to be rectangular shaped?
-* The goal is to create a continuous jet that extends from one end of the sed tank to the other. The diffuser rectangles are right next to each other and thus almost form a continuous yet. When the rectangular diffuser jets flow through the jet reverser the jets merge into a single continuous line jet.
+* The goal is to create a continuous jet that extends from one end of the sed tank to the other. The diffuser rectangles are right next to each other and thus almost form a continuous jet. When the rectangular diffuser jets flow through the jet reverser the jets merge into a single continuous line jet.
 
 How are the spacings between diffusers designed?
 * The spacings are set to be just a tiny bit larger than the actual length required to ensure that there aren't problems fitting the diffusers into the spaces during fabrication.
