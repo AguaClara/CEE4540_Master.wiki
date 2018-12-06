@@ -1,4 +1,5 @@
 ## [[Home]]
+* [AguaClara Textbook](https://aguaclara.github.io/Textbook/)
 * [[Instructor]]
 * [[TAs]]
 * [[Grading]]
