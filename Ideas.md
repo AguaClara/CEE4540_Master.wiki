@@ -1,6 +1,6 @@
 # Data analysis of [water treatment plant performance](http://aguaclara.github.io/index.html). 
 * Are plant operators adjusting the coagulant dose appropriately when turbidity changes?
-* Compare the coagulant dose the dose predicted from the AguaClara flocculation model (complication here is the unknown dissolved organic matter (DOM) contribution to coagulant demand.
+* Compare the reported coagulant dose to the dose predicted from the AguaClara flocculation model. A complication here is the unknown dissolved organic matter, DOM, contribution to coagulant demand.
 * Analyze Cornell University Water Filtration Plant data. They may have UV 254 absorbance data that could be used as a measure of DOM.
 
 
