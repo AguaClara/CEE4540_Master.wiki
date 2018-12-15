@@ -17,4 +17,4 @@ Use Github/Python/markdown/Latex for design, documentation, and collaboration
 This problem-centered design course focuses on major water quality challenges both nationally and internationally. Human and context driven design principles are applied to contaminants with global public health impact. We develop design algorithms from first principles whenever possible and explore novel solutions. Students work in teams to design water treatment systems using Python and open source design tools. 
 
   
-![](https://github.com/AguaClara/CEE4520_Master/blob/master/wikiimages/Las%20Vegas.jpg?raw=true)
+![](https://github.com/AguaClara/CEE4540_Master/blob/master/wikiimages/Las%20Vegas.jpg?raw=true)
