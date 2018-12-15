@@ -1,6 +1,6 @@
 | Date |Day | Lecture Topic | Readings | [Design Challenges](Design-Challenges) |
 | ---|---|---|---|---|
-| 01/24 |Th |  [Introduction](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Introduction.pptx) | [https://avatars2.githubusercontent.com/u/19206983?s=200&v=4](https://aguaclara.github.io/Textbook/Introduction/Introduction.html#a-different-kind-of-textbook) | Atom Installation |
+| 01/24 |Th |  [Introduction](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Introduction.pptx) | [![](https://avatars2.githubusercontent.com/u/19206983?s=200&v=4)](https://aguaclara.github.io/Textbook/Introduction/Introduction.html#a-different-kind-of-textbook) | Atom Installation |
 | 01/29 |Tu |  [How to begin DCs](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/How%20to%20begin%20DCs.pptx) |  | Initial Survey due by 8 am on Tuesday |
 | 01/31 |Th |  [State of the Planet](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/State%20of%20the%20Planet.pptx) | https://aguaclara.github.io/Textbook/Introduction/Introduction.html#the-global-context-for-drinking-water-treatment | Team expectations |
 | 02/05 |Tu |  [Contaminants](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Contaminants.pptx) | https://aguaclara.github.io/Textbook/Introduction/Introduction.html#introduction-to-surface-water-treatment |  |
