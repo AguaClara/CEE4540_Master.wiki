@@ -14,7 +14,7 @@
 * [[Prelims]]
 
 ## [[Resources]]
-* [Atom Tutorials](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation)
+* [Atom Tutorials](https://github.com/AguaClara/aguaclara_tutorial/wiki)
 * [[Fluids Review Guide|Fluids-Review-Guide]]
 * [[Bad Bugs|Bad-Bugs]]
 * [[Organizations]]
