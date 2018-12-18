@@ -1,3 +1,7 @@
+# 10’ x 40’ container plant
+Design a compact AguaClara plant in a container. Consider fold out walkways and a tent style roof. This would be for the US market and for rapid deployment. 
+
+
 # Data analysis of [water treatment plant performance](http://aguaclara.github.io/index.html). 
 * Are plant operators adjusting the coagulant dose appropriately when turbidity changes?
 * Compare the reported coagulant dose to the dose predicted from the AguaClara flocculation model. A complication here is the unknown dissolved organic matter, DOM, contribution to coagulant demand.
