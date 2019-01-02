@@ -1,4 +1,5 @@
 # Design Project
+No draft submissions are required for any phase of the design project. 
 ## Goals of the challenge:
 1. Create some new ideas
 2. Use your engineering skills to analyze a problem and create a solution
@@ -9,48 +10,41 @@
 
 [Capstone Design Archive from previous years](https://github.com/AguaClara/CEE4540_DC/tree/master/Previous%20Final%20Projects)
 
-## Project selection (email)
-Note that the progress toward the final report will need to be different for the various challenges because some of the challenges are preliminary conceptual designs and some are detailed final designs.
+## Project selection
 
-Send [email](mailto:cee_4520) with paragraph description of what your team wants to do
+Send [email](mailto:cee_4520) with paragraph (**in the body of the email**) description of what your team wants to do
 Receive approval for any ideas not included in [[Ideas|Ideas]] well before Preliminary Design is due.
 
 ## Preliminary Design (atom) (no draft required)
 Make sure that your markdown notebook begins with a project title, the names of the contributors, and an introduction to the problem that you are solving.
 * Create a title for your project. 
-* Write an introduction/background to the problem.
+* Write an introduction/background to your project and explain why it matters.
+* Go metric.
 * Describe your general plan for solving the problem. Create as much detail about how the steps you will need to take to solve the problem as you can. Taking the time to think about the detailed steps will help you divide up tasks and work efficiently.
 * Include list of important constraints, trade offs, perceived operator/user specifications, major design alternatives, and comparison of the major design alternatives according to the various constraints that you have identified. 
-
 * Create a table comparing alternatives and your evaluation of which alternatives are most viable. See the [comparison of net velocities and filtration performance of SRSF, RSF, and multistage filters](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html#id7).
 * The Markdown worksheet should include a method to determine any major design constraints, proposed solution technique(s), analysis, sketches, preliminary design, with extensive documentation. Any equations that you present must be well documented with explanation of how you derived those equations and how you are using those equations.
-* Introduce your project and explain why it matters.
-* Define the problem and explain how you will solve it.
 * Explain ALL calculations step by step including why you are doing the calculation.
-* Include a bibliography and citations.
+* Include a bibliography and citations to acknowledge use of work by others.
 * Look ahead to the report requirements and begin working on including those sections.
 * Spell check before submitting and proofread the entire report.
-* Use in text citations to acknowledge use of work by others.
 
-## Draft report (atom) (no draft required)
+## Draft report
 Set up a meeting with Monroe to discuss any questions you have as you are preparing this draft report. 
 
 Use the same atom markdown notebook that was returned to you from the previous assignment so that we can see you how you responded to comments. You are expected to revise sections of the previous submission based on feedback and new information. Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
 
-## Well documented report created in atom with responses to comments received from previous submissions.
-* The report must be organized with text used to introduce and explain equations, images, and design methods.
-* Explain ALL calculations step by step including why you are doing the calculation.
-* Present each equation you use in a markdown cell using beautiful Latex and then follow that with the code cell with the function written in Python.
-* If you need to display results in a table, use a DataFrame to make a nicely formatted result that changes with input parameters.
-* The report must explain why you have made the decisions that you have made.
-* Explain the physics of the problem and how that influences your solution scheme.
-* Explain the constraints 
+## Final report 
+* Include responses to comments received from the most recent submissions.
+* Markdown worksheet must be organized as a stand alone report that can be read and easily understood from beginning to end.
+* Write in paragraph format so that your work is easy to understand. The report must be organized with text used to introduce and explain equations, images, and design methods.
+* Explain the physics of the problem, the constraints, and how they influence your solution scheme.
 * Document your sources of information with in text citations and a bibliography.
-* Relevant equations created using Latex and included with the text of the report.
-* Jupyter worksheet must be organized as a stand alone report that can be read and easily understood from beginning to end.
-* Include sketches, drawings, graphs as part of the Jupyter document. Either include any required images and zip all of the files together for submission.
-* Include sketches that show the geometry of your system and make sure that all variables are clearly defined. Write in paragraph format so that your work is easy to understand.
+* Present each equation using beautiful Latex and then follow that with the code cell with the function written in Python.
 * Clearly explain which equations you developed and which equations you borrowed from the AguaClara source code.
+* Explain ALL code calculations step by step including why you are doing the calculation.
+* If you need to display results in a table, use a DataFrame to make a nicely formatted result that changes with input parameters.
+* Include sketches (consider linking to Onshape) that show the geometry of your system and make sure that all variables are clearly defined. 
 * Spell check before submitting and proofread the entire report.
 
 
@@ -64,7 +58,7 @@ Include drawings and pictures that serve as definition sketches for your calcula
 
 #Need to update method of submitting the assignment
 Zip the Jupyter notebook and and referenced files (images, sketches, data) so that we have all the necessary files to view your complete report. Test this on your computer first to make sure that you've included all the necessary support files!
-Go metric. I know the US is one of the few holdouts for the use of English units. But if you want to be global engineers you have to make the switch to metric.
+ I know the US is one of the few holdouts for the use of English units. But if you want to be global engineers you have to make the switch to metric.
 Use headings to create sections in your report. Use subheadings to describe different subsections.
 Provide hyperlinks to any materials that you are evaluating. (Yes, Jupyter Markdown supports hyperlinks).
 Provide in text citations  (with hyperlinks when possible) and a reference section to any resources or work by others that you use.
