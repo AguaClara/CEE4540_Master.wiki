@@ -1,14 +1,15 @@
 The Teaching Assistants are:   
-Clare O'Connor ceo45@cornell.edu  
-??? and    
-???   
+
+[Jillian Whiting](mailto:jpw236@cornell.edu)
+[Matthew Cimini](mailto:mhc92@cornell.edu)
+
+for python assistance you can also contact
+[Oliver Leung](mailto:oal22@cornell.edu)
  
 
+Tentative office hours
+* Tuesdays: 5:30 - 6:30 PM in 318 Philips
+* Wednesdays: 5:30 - 6:30 PM in 318 Philips
+* Thursdays: 7:00 - 9:00 PM in 318 Philips
 
-if no students arrive in the first 15 minutes, office hours will be cancelled. Contact Clare O'Connor beforehand if you will be arriving after the first 15 minutes.
-
-
-
-Tuesdays: 5:30 - 6:30 PM in 318 Philips
-Wednesdays: 5:30 - 6:30 PM in 318 Philips
-Thursdays: 7:00 - 9:00 PM in 318 Philips
+If no students arrive in the first 15 minutes, office hours will be cancelled. Contact Jillian and Matt beforehand if you will be arriving after the first 15 minutes.
