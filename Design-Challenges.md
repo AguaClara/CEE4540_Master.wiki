@@ -2,8 +2,8 @@
 Teams of three or four people will be assigned. Teams can hand in one draft on Tuesdays with the goal to be at least half way done with the assignment. No partial credit will be given for the drafts, only full credit for attempting each problem will be awarded. There will be team evaluation opportunities at the midterm and end of the semester. Consider using Github to collaborate within your team. 
 
 ## Submission Logistics
-The subteam drafts of the Design Challenges must be sent to CEE4540@gmail.com and copied to all team members by Tuesday at 8 pm during the week listed (see the Syllabus page)
-All Final Design Challenge submissions must be sent to CEE4540@gmail.com and copied to all team members by Friday at 11 pm during the week listed (see the Syllabus page)
+The subteam drafts of the Design Challenges must be sent to cee_4520@cornell.edu and copied to all team members by Tuesday at 8 pm during the week listed (see the Syllabus page)
+All Final Design Challenge submissions must be sent to cee_4520@cornell.edu and copied to all team members by Friday at 11 pm during the week listed (see the Syllabus page)
 Late submissions will only be accepted after prior arrangement with a TA. 15% will be deducted for each day after the submission deadline. Late submissions will not be accepted after solutions have been posted. Extensions with no late penalty can be arranged under special circumstances; just talk to the TAs and/or Monroe.
 
 ## Follow these guidelines when submitting Design Challenges
