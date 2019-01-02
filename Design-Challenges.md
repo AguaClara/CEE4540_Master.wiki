@@ -13,18 +13,9 @@ Late submissions will only be accepted after prior arrangement with a TA. 15% wi
 * Review your Design Challenge to ensure that the atom markdown is well organized, documented, and easy to follow.
 * Include sufficient detail so that one of your classmates could follow your steps.
 * Define functions that you plan to use in Python and then use function calls to use them.
-* Send your well documented atom markdown file **and a pdf version** to CEE4540@gmail.com with copies sent to each of the members of your team. **Emails that are not copied to all members of your team will not be accepted**.
+* Send your well documented atom markdown file **and a pdf version** to cee_4520@cornell.edu with copies sent to each of the members of your team. **Emails that are not copied to all members of your team will not be accepted**.
 * Subject lines for draft submissions should follow the convention "DRAFT Design Challenge Name Team Name".
 * Subject lines for final submissions should follow the convention "FINAL Design Challenge Name Team Name".
 
 ## Design Challenges
-Students of Sustainable Municipal Drinking Water Treatment from previous years have contributed to the AguaClara knowledge base. They have evaluated various configurations of flow controllers, created the first algorithms for designing AguaClara water treatment plants including flocculation and sedimentation reactors. With each cycle of CEE 4550 we learn more and we strive to document what we learn. AguaClara is Open Source Engineering and thus the design tools and AguaClara source code that AguaClara team members created are available for your use. The design challenges continue to evolve every year, reflecting the growing body of knowledge created by the AguaClara team.
-
-* [[Atom Installation]]
-* [[Python Tutorial]]
-* [[Introduction]]
-* [[Flow Control and Measurement]]
-* [[Flocculation Model]]
-* [[Flocculation Design]]
-* [[Sedimentation]]
-* [[Floc Filtration]]
+Students of Sustainable Municipal Drinking Water Treatment from previous years have contributed to the AguaClara knowledge base. They have evaluated various configurations of flow controllers, created the first algorithms for designing AguaClara water treatment plants including flocculation and sedimentation reactors. With each cycle of CEE 4520 we learn more and we strive to document what we learn. AguaClara is Open Source Engineering and thus the design tools and AguaClara source code that AguaClara team members created are available for your use. The design challenges continue to evolve every year, reflecting the growing body of knowledge created by the AguaClara team.
