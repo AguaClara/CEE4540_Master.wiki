@@ -3,7 +3,7 @@ The Teaching Assistants are:
 * [Jillian Whiting](mailto:jpw236@cornell.edu)
 * [Matthew Cimini](mailto:mhc92@cornell.edu)
 
-for python assistance you can also contact
+For python assistance you can also contact
 * [Oliver Leung](mailto:oal22@cornell.edu)
  
 
