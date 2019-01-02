@@ -12,24 +12,18 @@
 ## Project selection (email)
 Note that the progress toward the final report will need to be different for the various challenges because some of the challenges are preliminary conceptual designs and some are detailed final designs.
 
-Send email to CEE4540 with paragraph description of what your team wants to do
-Receive approval for any ideas not included in Capstone Design Ideas 2 days before detailed plan is due
+Send [email](mailto:cee_4520) with paragraph description of what your team wants to do
+Receive approval for any ideas not included in [[Ideas|Ideas]] well before Preliminary Design is due.
 
-## Detailed plan (atom) (no Tuesday draft required)
+## Preliminary Design (atom) (no draft required)
+Make sure that your markdown notebook begins with a project title, the names of the contributors, and an introduction to the problem that you are solving.
 * Create a title for your project. 
 * Write an introduction/background to the problem.
 * Describe your general plan for solving the problem. Create as much detail about how the steps you will need to take to solve the problem as you can. Taking the time to think about the detailed steps will help you divide up tasks and work efficiently.
 * Include list of important constraints, trade offs, perceived operator/user specifications, major design alternatives, and comparison of the major design alternatives according to the various constraints that you have identified. 
-* Spell check before submitting and proofread the entire report.
 
-## Preliminary Design (atom) (no draft required)
-Make sure that your markdown notebook begins with a project title, the names of the contributors, and an introduction to the problem that you are solving.
-
-Use the same markdown document that was returned to you from the previous assignment so that we can see you how you responded to comments. You are allowed to delete and rewrite sections of the previous submission. Revise the previous submission based on feedback and extend your problem definition and background as detailed below. Make sure it begins with a title and an introduction! Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
-
-* Summary of the comments you received from your detailed plan of attack with your responses to those comments.
-* Table  showing comparison of alternatives and your evaluation of which alternatives are most viable. See the comparison of net velocities and filtration performance of SRSF, RSF, and multistage filters in the course notes.
-* The Jupyter worksheet should also contain a method to determine any major design constraints, proposed solution technique(s), analysis, sketches, preliminary design, with extensive documentation. Any equations that you present must be well documented with explanation of how you derived those equations and how you are using those equations.
+* Create a table comparing alternatives and your evaluation of which alternatives are most viable. See the [comparison of net velocities and filtration performance of SRSF, RSF, and multistage filters](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html#id7).
+* The Markdown worksheet should include a method to determine any major design constraints, proposed solution technique(s), analysis, sketches, preliminary design, with extensive documentation. Any equations that you present must be well documented with explanation of how you derived those equations and how you are using those equations.
 * Introduce your project and explain why it matters.
 * Define the problem and explain how you will solve it.
 * Explain ALL calculations step by step including why you are doing the calculation.
