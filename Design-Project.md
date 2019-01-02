@@ -35,11 +35,7 @@ Make sure that your markdown notebook begins with a project title, the names of 
 ## Draft report (atom) (no draft required)
 Set up a meeting with Monroe to discuss any questions you have as you are preparing this draft report. 
 
-Make sure that your notebook begins with a project title, the names of the contributors, and an introduction to the problem that you are solving.
-
-Use the same atom markdown notebook that was returned to you from the previous assignment so that we can see you how you responded to comments. You are expected to revise sections of the previous submission based on feedback and new information. Make sure it begins with a title and an introduction! Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
-
-You can assess if your progress is on track by comparing your progress since the previous submission to a design challenge. 
+Use the same atom markdown notebook that was returned to you from the previous assignment so that we can see you how you responded to comments. You are expected to revise sections of the previous submission based on feedback and new information. Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
 
 ## Well documented report created in atom with responses to comments received from previous submissions.
 * The report must be organized with text used to introduce and explain equations, images, and design methods.
