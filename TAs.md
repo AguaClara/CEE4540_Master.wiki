@@ -1,10 +1,10 @@
 The Teaching Assistants are:   
 
-[Jillian Whiting](mailto:jpw236@cornell.edu)
-[Matthew Cimini](mailto:mhc92@cornell.edu)
+* [Jillian Whiting](mailto:jpw236@cornell.edu)
+* [Matthew Cimini](mailto:mhc92@cornell.edu)
 
 for python assistance you can also contact
-[Oliver Leung](mailto:oal22@cornell.edu)
+* [Oliver Leung](mailto:oal22@cornell.edu)
  
 
 Tentative office hours
