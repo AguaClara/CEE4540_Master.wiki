@@ -3,7 +3,7 @@ Clare O'Connor ceo45@cornell.edu
 ??? and    
 ???   
  
-Email all assignments to cee4540@gmail.com
+
 
 if no students arrive in the first 15 minutes, office hours will be cancelled. Contact Clare O'Connor beforehand if you will be arriving after the first 15 minutes.
 
