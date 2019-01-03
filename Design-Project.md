@@ -47,20 +47,21 @@ Use the same atom markdown notebook that was returned to you from the previous a
 
 
 ## Final Report (no Tuesday draft required)
+
 Use the same atom markdown notebook that was returned to you from the previous assignment so that we can see you how you responded to comments. You are expected to revise sections of the previous submission based on feedback and new information. Make sure it begins with a title and an introduction! Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
 
 Remove ALL of Monroe's comments so that your report is ready to be shared with others. Of course, your job is to address as many of Monroe's comments as you can to make your report stronger. 
 The final report is to be in a very organized and well formatted Jupyter file. Include large blocks of text that describe the problem definition and your design process. Insert drawings into the Jupyter file. I won't require that Graphs and drawings be labeled with numbered Figure captions, but the graphs should be well labeled and contain a caption and a legend (if there is more than one plot). The report should include an introduction, a theoretical basis for your design work, the assumptions you made with their justification, results, drawings that illustrate your design, conclusions, and suggestions for further work.
 Explain ALL calculations step by step including why you are doing the calculation.
-Include drawings and pictures that serve as definition sketches for your calculations. You can easily create computer art in Paint (good for artists and a terrible choice for engineers) PowerPoint (quick, reasonably flexible, and can be scaled correctly) or in AutoCAD (professional) or your drawing tool of choice.
+Include drawings and pictures that serve as definition sketches for your calculations. You can easily create computer art in Paint (good for artists and a terrible choice for engineers), PowerPoint (quick, reasonably flexible, and can be scaled correctly), in Onshape (professional), or your drawing tool of choice.
 
-#Need to update method of submitting the assignment
-Zip the Jupyter notebook and and referenced files (images, sketches, data) so that we have all the necessary files to view your complete report. Test this on your computer first to make sure that you've included all the necessary support files!
- I know the US is one of the few holdouts for the use of English units. But if you want to be global engineers you have to make the switch to metric.
+# Need to update method of submitting the assignment
+Zip the notebook and and referenced files (images, sketches, data) so that we have all the necessary files to view your complete report. Test this on your computer first to make sure that you've included all the necessary support files!
+I know the US is one of the few holdouts for the use of English units. But if you want to be global engineers you have to make the switch to metric. You can include English units in parenthesis.
 Use headings to create sections in your report. Use subheadings to describe different subsections.
-Provide hyperlinks to any materials that you are evaluating. (Yes, Jupyter Markdown supports hyperlinks).
+Provide hyperlinks to any materials that you are evaluating. (Yes, Markdown supports hyperlinks).
 Provide in text citations  (with hyperlinks when possible) and a reference section to any resources or work by others that you use.
-Every parameter that you use in Jupyter needs to be defined. You don't need to provide definitions for parameters that you are borrowing directly from aide_design. All parameters that you create must be defined using a text description, a definition sketch, or both.
+Every parameter that you use needs to be defined. You don't need to provide definitions for parameters that you are borrowing directly from aguaclara repository. All parameters that you create must be defined using a text description, a definition sketch, or both.
 Spell check before submitting and proofread the entire report.
 
 ## Final Project Presentation (PowerPoint)
@@ -74,6 +75,6 @@ Each team will present the results of their design project. The presentation sho
 * A description of your analysis methods and key constraints
 * Significant findings from your design development
 * A description of the applications you envision for your product
-* Sketches and/or AutoCAD drawings of your system showing important dimensions and components
+* Sketches and/or Onshape drawings of your system showing important dimensions and components
 * Describe what you learned from your project and indicate what you recommend for further development.
 * Submit your PowerPoint presentation and all support files so they can be downloaded to the presentation computer and published at the class web site at least one hour prior to the presentations.
