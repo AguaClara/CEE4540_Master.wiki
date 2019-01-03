@@ -15,7 +15,8 @@ No draft submissions are required for any phase of the design project.
 Send [email](mailto:cee_4520) with paragraph (**in the body of the email**) description of what your team wants to do
 Receive approval for any ideas not included in [[Ideas|Ideas]] well before Preliminary Design is due.
 
-## Preliminary Design (atom) (no draft required)
+## Preliminary Design
+This assignment and subsequent phases of the design project are to be created in a markdown notebook.
 Make sure that your markdown notebook begins with a project title, the names of the contributors, and an introduction to the problem that you are solving.
 * Create a title for your project. 
 * Write an introduction/background to your project and explain why it matters.
@@ -29,12 +30,12 @@ Make sure that your markdown notebook begins with a project title, the names of 
 * Look ahead to the report requirements and begin working on including those sections.
 * Spell check before submitting and proofread the entire report.
 
-## Draft report
+## Draft report v1 
 Set up a meeting with Monroe to discuss any questions you have as you are preparing this draft report. 
 
 Use the same atom markdown notebook that was returned to you from the previous assignment so that we can see you how you responded to comments. You are expected to revise sections of the previous submission based on feedback and new information. Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
 
-## Final report 
+## Draft report v2
 * Include responses to comments received from the most recent submissions.
 * Markdown worksheet must be organized as a stand alone report that can be read and easily understood from beginning to end.
 * Write in paragraph format so that your work is easy to understand. The report must be organized with text used to introduce and explain equations, images, and design methods.
