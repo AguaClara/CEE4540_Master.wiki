@@ -46,7 +46,7 @@ Use the same atom markdown notebook that was returned to you from the previous a
 * Spell check before submitting and proofread the entire report.
 
 
-## Final Report (no Tuesday draft required)
+## Final Report
 
 Use the same atom markdown notebook that was returned to you from the previous assignment so that we can see you how you responded to comments. You are expected to revise sections of the previous submission based on feedback and new information. Make sure it begins with a title and an introduction! Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
 
@@ -65,6 +65,7 @@ Every parameter that you use needs to be defined. You don't need to provide defi
 Spell check before submitting and proofread the entire report.
 
 ## Final Project Presentation (PowerPoint)
+
 Each team will present the results of their design project. The presentation should take 10 minutes and should utilize electronic classroom capabilities. Because time is short it is imperative that all presentations be emailed to Monroe at least 1 hour before the beginning of the presentation time. All members of each team should contribute to the oral presentation.
 
 * Tell the story of what you designed/created/invented for your capstone project. Consider including paths that you explored and then abandoned and explain how you decided to abandon those paths. If possible use pictures to explain how your understanding of the problem evolved. Highlight what you learned! Highlight any recommendations you have for the AguaClara program.
