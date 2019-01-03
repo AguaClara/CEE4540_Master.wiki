@@ -31,5 +31,5 @@
 | 04/30 |Tu |  [Disinfection](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Disinfection.pptx) | ||					
 | 05/02 |Th |  [Public Health](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Public%20Health.pptx) | |[Draft Report](https://github.com/AguaClara/CEE4520/wiki/Design-Project#draft-report) |					
 | 05/07 |Tu |  [Last Lecture](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Last%20Lecture.pptx) | ||					
-TBDTB |  Final Presentations and Report | |[Presentation and Final Report](https://github.com/AguaClara/CEE4520/wiki/Design-Project#final-report) |					
-TBDTB |   | |[Final Team Evaluation](https://docs.google.com/forms/d/e/1FAIpQLSdUS-qMJcaVEQdXQbXKtAfJaP9PvZUntjIWWe838UcqzRaKIw/viewform) |					
+| 05/14 |Tu |  Final Presentations and Report TBD | |[Presentation and Final Report](https://github.com/AguaClara/CEE4520/wiki/Design-Project#final-report) |					
+| 05/15 |We |  TBD | |[Final Team Evaluation](https://docs.google.com/forms/d/e/1FAIpQLSdUS-qMJcaVEQdXQbXKtAfJaP9PvZUntjIWWe838UcqzRaKIw/viewform) |					
