@@ -1,6 +1,6 @@
 # Tips for playing with design challenges
 
-The design challenges are included in the textbook in a format that looks nice in a web browser, but they are not formatted for working in Markdown, the language that you will be using to create nicely formatted design documents. 
+The design challenges are included in the textbook in a format that looks nice in a web browser, but they are not formatted for working in Markdown, the language that you will be using to create nicely formatted design documents. Before continuing, make sure that you have installed the [required software](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-Software)!
 
 ## Get the design challenge raw unformatting text
 * Find the design challenge on the [github textbook website](https://github.com/AguaClara/Textbook/tree/master/Introduction).
@@ -18,5 +18,11 @@ Now go to the command line. Use change directory (cd) to navigate to the directo
 Then type in the following command to have pandoc convert the document to markdown formatting.
 `pandoc -s -o Python_DC.md Python_DC.rst`
 
+## Resources
+
+ * [Markdown tutorial](https://github.com/AguaClara/aguaclara_tutorial/wiki/Markdown-Basics)
+ * [Pyton tutorial](https://aguaclara.github.io/Textbook/Introduction/Python_Tutorial.html)
+
 ## Start the Design Challenge!
 Now you have the Design Challenge in markdown where you can begin to go through the challenge step by step.
+
