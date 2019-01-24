@@ -8,9 +8,9 @@ For python assistance you can also contact
  
 
 Office hours
-*Tuesday: 4:30-6:00 in 318 Philips
-*Thursday: 7:00-9:00 in 318 Philips
-*Friday 2:00-3:00 in 318 Philips
+* Tuesday: 4:30-6:00 in 318 Philips
+* Thursday: 7:00-9:00 in 318 Philips
+* Friday 2:00-3:00 in 318 Philips
 
 
 If no students arrive in the first 15 minutes, office hours will be cancelled. Contact Jillian and Matt beforehand if you will be arriving after the first 15 minutes.
