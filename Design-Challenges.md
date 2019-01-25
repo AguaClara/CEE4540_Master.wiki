@@ -1,5 +1,7 @@
 # Design Challenge Guidelines 2019
-Teams of three or four people will be assigned. Teams can hand in one draft on Tuesdays with the goal to be at least half way done with the assignment. No partial credit will be given for the drafts, only full credit for attempting each problem will be awarded. There will be team evaluation opportunities at the midterm and end of the semester. Consider using Github to collaborate within your team. 
+Teams of three or four people will be assigned. Teams hand in one draft on Tuesdays with the goal to be at least half way done with the assignment. No partial credit will be given for the drafts, only full credit for attempting each problem will be awarded. There will be team evaluation opportunities at the midterm and end of the semester. Consider using Github to collaborate within your team.
+
+The design challenges are available as [markdown files](https://github.com/AguaClara/CEE4520/tree/master/DC). Click on the "raw" button and then copy the file contents.
 
 ## Submission Logistics
 The subteam drafts of the Design Challenges must be sent to cee_4520@cornell.edu and copied to all team members by Tuesday at 8 pm during the week listed (see the Syllabus page)
