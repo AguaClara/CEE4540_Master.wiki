@@ -15,7 +15,7 @@ Late submissions will only be accepted after prior arrangement with a TA. 15% wi
 * Review your Design Challenge to ensure that the atom markdown is well organized, documented, and easy to follow.
 * Include sufficient detail so that one of your classmates could follow your steps.
 * Define functions that you plan to use in Python and then use function calls to use them.
-* Send your well documented atom markdown file **and a pdf version** to cee_4520@cornell.edu with copies sent to each of the members of your team. **Emails that are not copied to all members of your team will not be accepted**.
+* Send your well documented atom markdown file to cee_4520@cornell.edu with copies sent to each of the members of your team. **Emails that are not copied to all members of your team will not be accepted**.
 * Subject lines for draft submissions should follow the convention "DRAFT Design Challenge Name Team Name".
 * Subject lines for final submissions should follow the convention "FINAL Design Challenge Name Team Name".
 
