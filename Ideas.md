@@ -1,11 +1,8 @@
+# PF300 at the CUWFP
+* Evaluate the settled water effluent from the PF300 and compare with the settled water effluent of the CUWFP. Both plants produce settled water that contains visible small flocs
+
 # 10’ x 40’ container plant
 Design a compact AguaClara plant in a container. Consider fold out walkways and a tent style roof. This would be for the US market and for rapid deployment. 
-
-
-# Data analysis of [water treatment plant performance](http://aguaclara.github.io/index.html). 
-* Are plant operators adjusting the coagulant dose appropriately when turbidity changes?
-* Compare the reported coagulant dose to the dose predicted from the AguaClara flocculation model. A complication here is the unknown dissolved organic matter, DOM, contribution to coagulant demand.
-* Analyze Cornell University Water Filtration Plant data. They may have UV 254 absorbance data that could be used as a measure of DOM.
 
 
 # Solve the flocculation model for the required coagulant dose. 
@@ -24,5 +21,5 @@ For plants with flows above 120 L/s it will be very attractive to simplify the i
 Contact AguaClara alumni working for consulting firms to see they have any comparisons. 
 See [Evaluation of ultrafiltration and conventional water treatment](https://umexpert.um.edu.my/file/publication/00003263_130342.pdf)
 * 
-# Compare available floc/clarification/porous media filtration sytems
-see [Table 4-1 Comparison of Clarification Processes](http://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B12F1C6AB-4F9E-4881-BF39-AC854D37DE11%7D) for a good start! Identify the advantages and disadvantages of the AguaClara treatment scheme relative to the other available technologies. Provide recommendations for how AguaClara technologies should be improved to enhance their competitive advantage.
+# Compare available floc/clarification/porous media filtration systems
+see [Table 4-1 Comparison of Clarification Processes](http://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B12F1C6AB-4F9E-4881-BF39-AC854D37DE11%7D) for a good start. Identify the advantages and disadvantages of the AguaClara treatment scheme relative to the other available technologies. Provide recommendations for how AguaClara technologies should be improved to enhance their competitive advantage.
