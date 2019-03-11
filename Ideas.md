@@ -1,5 +1,4 @@
-# PF300 at the CUWFP
-* Evaluate the settled water effluent from the PF300 and compare with the settled water effluent of the CUWFP. Both plants produce settled water that contains visible small flocs
+
 
 # 10’ x 40’ container plant
 Design a compact AguaClara plant in a container. Consider fold out walkways and a tent style roof. This would be for the US market and for rapid deployment. 
