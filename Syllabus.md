@@ -16,20 +16,20 @@
 | 03/07 |Th |  [Flocculator Design](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Flocculator%20Design.pptx) | |[Project Selection](https://github.com/AguaClara/CEE4520/wiki/Design-Project#project-selection) |
 | 03/12 |Tu |  [Sedimentation](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Sedimentation.pptx) | [Sed Intro](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Intro.html) | |
 | 03/14 |Th |  [Sedimentation](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Sedimentation.pptx) | [Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | [Flocculation Design](https://github.com/AguaClara/CEE4520/blob/master/DC/Floc_DC.md) |
-| 03/19 |Tu |  Review | ||
+| 03/19 |Tu |  [Prelim 1 Review](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Prelim%201%20Review.pptx) | ||
 | 03/21 |Th |  [Sedimentation](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Sedimentation.pptx) | |[Prelim 1](https://github.com/AguaClara/CEE4520/wiki/Prelims) |
-| 03/26 |Tu |  [Floc Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | [Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | |
-| 03/28 |Th |  [Floc Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | |[Sedimentation](https://github.com/AguaClara/CEE4520/blob/master/DC/Sed_DC.md) |
+| 03/26 |Tu |  [Floc Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | [Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | [Prelim 1 due]() |
+| 03/28 |Th |  [Floc Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | ||
 | 04/02 |Tu |  Spring break | ||
 | 04/04 |Th |  Spring break | ||
 | 04/09 |Tu |  [Floc Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | ||
-| 04/11 |Th |  [Membrane Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Membrane%20Filtration.pptx) | |[Floc Filtration](https://github.com/AguaClara/CEE4520/blob/master/DC/Filtration_DC.md) |
+| 04/11 |Th |  [Membrane Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Membrane%20Filtration.pptx) | |[Sedimentation](https://github.com/AguaClara/CEE4520/blob/master/DC/Sed_DC.md) |
 | 04/13 |Sa |  Field trip to Ithaca Water Treatment Plant | ||
 | 04/16 |Tu |  [Membrane Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Membrane%20Filtration.pptx) | ||
 | 04/18 |Th |  [Manifolds](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Manifolds.pptx) | |[Preliminary Design](https://github.com/AguaClara/CEE4520/wiki/Design-Project#preliminary-design) |
-| 04/23 |Tu |  Review | ||
+| 04/23 |Tu |  [Prelim 2 Review](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Prelim%202%20Review.pptx) | ||
 | 04/25 |Th |  [Design Reflections](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Design%20Reflections.pptx) | |[Prelim 2](https://github.com/AguaClara/CEE4520/wiki/Prelims) |
-| 04/30 |Tu |  [Disinfection](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Disinfection.pptx) | ||
+| 04/30 |Tu |  [Disinfection](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Disinfection.pptx) | |[Prelim 2 due]() |
 | 05/02 |Th |  [Public Health](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Public%20Health.pptx) | |[Draft Report](https://github.com/AguaClara/CEE4520/wiki/Design-Project#draft-report) |
 | 05/07 |Tu |  [Last Lecture](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Last%20Lecture.pptx) | ||
 | 05/18 |Sa |  Final Presentations and Report at 2 pm | |[Presentation and Final Report](https://github.com/AguaClara/CEE4520/wiki/Design-Project#final-report) |
