@@ -18,7 +18,7 @@
 | 03/14 |Th |  [Sedimentation](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Sedimentation.pptx) | [Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | [Flocculation Design](https://github.com/AguaClara/CEE4520/blob/master/DC/Floc_DC.md) |
 | 03/19 |Tu |  [Prelim 1 Review](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Prelim%201%20Review.pptx) | ||
 | 03/21 |Th |  [Sedimentation](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Sedimentation.pptx) | |[Prelim 1]() |
-| 03/26 |Tu |  [Floc Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | [Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | [Prelim 1 due]() |
+| 03/26 |Tu |  [Floc Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | [Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | [Prelim 1 due](https://github.com/AguaClara/CEE4520/blob/master/Prelims/Prelim1-2019.md) |
 | 03/28 |Th |  [Floc Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | ||
 | 04/02 |Tu |  Spring break | ||
 | 04/04 |Th |  Spring break | ||
