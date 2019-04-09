@@ -22,6 +22,7 @@
 # Water supply for Quiscamote, Santa Elena, La Paz, HN
 
 a.  From survey data, design a water distribution system, including tanks, pressure break tanks, pipe size, pipe material, etc.
+
    i.      Flow quantity present and required
    ii.      Tank storage required and proper location of the storage
    iii.      Peak flows and velocities
