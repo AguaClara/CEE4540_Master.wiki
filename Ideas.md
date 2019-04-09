@@ -1,13 +1,16 @@
 # Entrance tank
 
 * Find a way to improve screening before water enters the plant (we were thinking about coffee bean shells in the diffuser pipes in the plant in La Brea).
+> The problem at La Brea is that they didn't have a trash screen and the water was bypassing the grit chamber.
 
 # Stacked flocculators
 
 * Decrease height of flocculation tank and decreasing spacing between baffles in order to have multiple smaller flocculators to conserve space.
   > This would require more baffles and increase the plan view area of the plant and both changes result in an increase in cost.
 * Irregular baffle spacing in the flocculators, from more to less spacing (?)
+> Tapered flocculation uses energy less efficiently and thus produces fewer collisions for the same energy input. Tapered flocculation only makes sense if the goal of treatment is to produce big flocs (That isn't our goal!).
 * Changing the angle of the baffles in the flocculator. Changing the angle could have the potential to increase particle collisions, thereby creating more flocs, and contributing to "no particle left behind". As a deliverable, a team could compare the head loss of AguaClara's current design with a variation in baffle angle.
+> 
 
 #Improve sedimentation tanks
 
