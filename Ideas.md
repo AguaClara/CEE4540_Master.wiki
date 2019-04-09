@@ -21,25 +21,26 @@
 
 # Water supply for Quiscamote, Santa Elena, La Paz, HN
 
-a.  From survey data, design a water distribution system, including tanks, pressure break tanks, pipe size, pipe material, etc.
+1.  From survey data, design a water distribution system, including tanks, pressure break tanks, pipe size, pipe material, etc.
 
-i.      Flow quantity present and required
-ii.      Tank storage required and proper location of the storage
-iii.      Peak flows and velocities
-iv.      Design appropriate pressure gradients
-v.      Population data and projected growth
-vi.      Community information and history
+a.      Flow quantity present and required
+b.      Tank storage required and proper location of the storage
+c.      Peak flows and velocities
+d.      Design appropriate pressure gradients
+e.      Population data and projected growth
+f.      Community information and history
 
-b.  Design disinfection process, calculating quantity of chemical needed per time period, delivery method, and physical process.
+2.  Design disinfection process, calculating quantity of chemical needed per time period, delivery method, and physical process.
   > Do we need a comparison of available technologies? The AguaClara doser has the economic advantage in that it can use the cheapest source of chlorine (calcium hypochlorite) that doesn't have the danger of chlorine gas. Perhaps a comparison of available chlorinators given that there are several technologies and given that for some unknown reason the AguaClara doser isn't being adopted by other organizations.
 
-c.  Determine treatment required based upon water quality information.  What water quality parameters go into the thought process of needed treatment and would an AguaClara system be appropriate?
-   i.      Grit removal via de-sander (Desarenador) highly probable
-  ii.      Flocculation/**Floc blanket**/Sedimentation process possibly needed
-  iii.      Disinfection definitely required. (1.b.)
-  iv.      Scaling potential in piping system?
-   v.      Is filtration needed?
-  > A decision matrix is needed and is likely very simple. The only question is whether particle removal is ever needed and whether direct filtration is ever better than floc/floc blanket/sedimentation.
+3.  Determine treatment required based upon water quality information.  What water quality parameters go into the thought process of needed treatment and would an AguaClara system be appropriate?
+  a.      Grit removal via de-sander (Desarenador) highly probable
+  b.      Flocculation/**Floc blanket**/Sedimentation process possibly needed
+  c.      Disinfection definitely required. (1.b.)
+  d.      Scaling potential in piping system?
+  e.      Is filtration needed?
+ 
+ > A decision matrix is needed and is likely very simple. The only question is whether particle removal is ever needed and whether direct filtration is ever better than floc/floc blanket/sedimentation.
 
 # Aerial stream crossing for pipelines
 
