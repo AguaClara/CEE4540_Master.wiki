@@ -24,7 +24,7 @@
 | 04/04 |Th |  Spring break | ||
 | 04/09 |Tu |  [Floc Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | ||
 | 04/11 |Th |  [Membrane Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Membrane%20Filtration.pptx) | |[Sedimentation/Filtration](https://github.com/AguaClara/CEE4520/blob/master/DC/Sed_Fi_DC.md) |
-| 04/13 |Sa |  Field trip to Ithaca Water Treatment Plant | ||
+| 04/13 |Sa |  [Field trip to Ithaca Water Treatment Plant](https://docs.google.com/spreadsheets/d/1smQ3Q3-4yJ0sMsP_3MP4PtVzIvbZbhOJenxbia_XIgs/edit?usp=sharing) | ||
 | 04/16 |Tu |  [Membrane Filtration](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Membrane%20Filtration.pptx) | ||
 | 04/18 |Th |  [Manifolds](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Manifolds.pptx) | |[Preliminary Design](https://github.com/AguaClara/CEE4520/wiki/Design-Project#preliminary-design) |
 | 04/23 |Tu |  [Prelim 2 Review](https://github.com/AguaClara/CEE4540_Master/raw/master/Lectures/In%20Class/Prelim%202%20Review.pptx) | ||
