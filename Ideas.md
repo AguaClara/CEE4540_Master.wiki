@@ -24,12 +24,12 @@
 
 1.  From survey data, design a water distribution system, including tanks, pressure break tanks, pipe size, pipe material, etc.
 
-  a. Flow quantity present and required
-  b. Tank storage required and proper location of the storage
-  c. Peak flows and velocities
-  d. Design appropriate pressure gradients
-  e. Population data and projected growth
-  f. Community information and history
+   a. Flow quantity present and required
+   b. Tank storage required and proper location of the storage
+   c. Peak flows and velocities
+   d. Design appropriate pressure gradients
+   e. Population data and projected growth
+   f. Community information and history
 
 2.  Design disinfection process, calculating quantity of chemical needed per time period, delivery method, and physical process.
   > Do we need a comparison of available technologies? The AguaClara doser has the economic advantage in that it can use the cheapest source of chlorine (calcium hypochlorite) that doesn't have the danger of chlorine gas. Perhaps a comparison of available chlorinators given that there are several technologies and given that for some unknown reason the AguaClara doser isn't being adopted by other organizations.
