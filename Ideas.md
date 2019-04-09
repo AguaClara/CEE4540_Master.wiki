@@ -35,11 +35,11 @@
   > Do we need a comparison of available technologies? The AguaClara doser has the economic advantage in that it can use the cheapest source of chlorine (calcium hypochlorite) that doesn't have the danger of chlorine gas. Perhaps a comparison of available chlorinators given that there are several technologies and given that for some unknown reason the AguaClara doser isn't being adopted by other organizations.
 
 3.  Determine treatment required based upon water quality information.  What water quality parameters go into the thought process of needed treatment and would an AguaClara system be appropriate?
-  a.      Grit removal via de-sander (Desarenador) highly probable
-  b.      Flocculation/**Floc blanket**/Sedimentation process possibly needed
-  c.      Disinfection definitely required. (1.b.)
-  d.      Scaling potential in piping system?
-  e.      Is filtration needed?
+    * Grit removal via de-sander (Desarenador) highly probable
+    * Flocculation/**Floc blanket**/Sedimentation process possibly needed
+    * Disinfection definitely required. (1.b.)
+    * Scaling potential in piping system?
+    * Is filtration needed?
  
  > A decision matrix is needed and is likely very simple. The only question is whether particle removal is ever needed and whether direct filtration is ever better than floc/floc blanket/sedimentation.
 
@@ -81,13 +81,10 @@ The flocculation model equations currently predict performance as a function of 
 For plants with flows above 120 L/s it will be very attractive to simplify the internal geometry of the sedimentation tanks. Devise a system that would ensure floc blanket formation, hydraulic sludge removal, and uniform flow through the sedimentation tank. Explore options for fabricating the bottom geometry that would start with a flat concrete tank floor. Draw your proposed design using Onshape and develop equations for the important dimensions using Python. 
 
 # Compare membrane filtration to floc/floc blanket/plate settler/sand filtration
+
 Contact AguaClara alumni working for consulting firms to see they have any comparisons. 
 See [Evaluation of ultrafiltration and conventional water treatment](https://umexpert.um.edu.my/file/publication/00003263_130342.pdf)
-* 
+
 # Compare available floc/clarification/porous media filtration systems
 
 See [Table 4-1 Comparison of Clarification Processes](http://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B12F1C6AB-4F9E-4881-BF39-AC854D37DE11%7D) for a good start. Identify the advantages and disadvantages of the AguaClara treatment scheme relative to the other available technologies. Provide recommendations for how AguaClara technologies should be improved to enhance their competitive advantage.
-
-# Compare membrane filtration to AguaClara treatment train
-
-We would like to compare membrane filtration to the AguaClara floc-sed treatment train for our final project. We would focus on cost, effectiveness, feasibility, and sustainability of each these systems. This would help determine if membrane filtration is a viable option for future AguaClara projects or research, and if not, it could help us determine how can we learn from research done on membrane filtration and apply that knowledge to improving AguaClara processes.
