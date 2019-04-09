@@ -46,7 +46,7 @@
 # Aerial stream crossing for pipelines
 
 Developing Python code and Onshape to improve the process of designing aerial crossings in distribution systems.  In distribution systems in Honduras one often has to cross a river, stream, or very rugged terrain with an overhead crossing system.  It would be very beneficial to have a more efficient method of producing the designs given a set of criteria. 
-  < This would be an excellent project for a structures class. If there are students that have taken structures courses, then this could be a great project. The idea would be to use the AguaClara Infrastructure Design Engine approach to design scalable aerial crossings.
+  > This would be an excellent project for a structures class. If there are students that have taken structures courses, then this could be a great project. The idea would be to use the AguaClara Infrastructure Design Engine approach to design scalable aerial crossings.
 
 # Filter for Agriculture use (AKA Agri-Filter)
 
