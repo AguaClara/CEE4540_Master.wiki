@@ -14,19 +14,20 @@
 
 #Improve sedimentation tanks
 
-* We could design a flow recycle system for sedimentation tanks. Because sedimentation tanks are the slowest and therefore most expensive unit process, we want to find a way to speed up the process. However, at higher upflow velocities the floc blanket thins severely. We want to find a way to introduce a floc recycle system to keep floc blanket dense at higher upflow velocities (similar to the recycle of active sludge in wastewater treatment plants).
+* We could design a floc recycle system for sedimentation tanks. Because sedimentation tanks are the slowest and therefore most expensive unit process, we want to find a way to speed up the process. However, at higher upflow velocities the floc blanket thins severely. We want to find a way to introduce a floc recycle system to keep floc blanket dense at higher upflow velocities (similar to the recycle of active sludge in wastewater treatment plants).
   > This is best done as a laboratory experiment.
+* Design a more compact plate settler system and explore alternative fabrication methods. Now that we have strong evidence that deeper floc blankets would improve performance we need to see if we can reduce the sed tank depth occupied by plate settlers.
 
 
 # Water supply for Quiscamote, Santa Elena, La Paz, HN
 
 a.  From survey data, design a water distribution system, including tanks, pressure break tanks, pipe size, pipe material, etc.
- i.      Flow quantity present and required
- ii.      Tank storage required and proper location of the storage
- iii.      Peak flows and velocities
- iv.      Design appropriate pressure gradients
-  v.      Population data and projected growth
- vi.      Community information and history
+   i.      Flow quantity present and required
+   ii.      Tank storage required and proper location of the storage
+   iii.      Peak flows and velocities
+   iv.      Design appropriate pressure gradients
+   v.      Population data and projected growth
+   vi.      Community information and history
 
 b.  Design disinfection process, calculating quantity of chemical needed per time period, delivery method, and physical process.
   > Do we need a comparison of available technologies? The AguaClara doser has the economic advantage in that it can use the cheapest source of chlorine (calcium hypochlorite) that doesn't have the danger of chlorine gas. Perhaps a comparison of available chlorinators given that there are several technologies and given that for some unknown reason the AguaClara doser isn't being adopted by other organizations.
