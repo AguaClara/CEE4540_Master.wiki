@@ -1,21 +1,21 @@
 # Entrance tank
 
 * Find a way to improve screening before water enters the plant (we were thinking about coffee bean shells in the diffuser pipes in the plant in La Brea).
-> The problem at La Brea is that they didn't have a trash screen and the water was bypassing the grit chamber.
+  > The problem at La Brea is that they didn't have a trash screen and the water was bypassing the grit chamber.
 
 # Stacked flocculators
 
 * Decrease height of flocculation tank and decreasing spacing between baffles in order to have multiple smaller flocculators to conserve space.
   > This would require more baffles and increase the plan view area of the plant and both changes result in an increase in cost.
 * Irregular baffle spacing in the flocculators, from more to less spacing (?)
-> Tapered flocculation uses energy less efficiently and thus produces fewer collisions for the same energy input. Tapered flocculation only makes sense if the goal of treatment is to produce big flocs (That isn't our goal!).
+  > Tapered flocculation uses energy less efficiently and thus produces fewer collisions for the same energy input. Tapered flocculation only makes sense if the goal of treatment is to produce big flocs (That isn't our goal!).
 * Changing the angle of the baffles in the flocculator. Changing the angle could have the potential to increase particle collisions, thereby creating more flocs, and contributing to "no particle left behind". As a deliverable, a team could compare the head loss of AguaClara's current design with a variation in baffle angle.
-> 
+  > The amount of fluid deformation is a function of the total head loss and the uniformity of the energy dissipation rate. It isn't clear how changing the angle of the flocculator baffles would improve on the current design. Vertical is the best angle for preventing floc sedimentation.
 
 #Improve sedimentation tanks
 
-* We could design a flow recycle system for sedimentation tanks. Because sedimentation tanks are the slowest and therefore most expensive unit process, we want to find a way to speed up the process. However, at higher upflow velocities the floc blanket thins severely. We want to find a way to introduce a flow recycle system to keep floc blanket dense at higher upflow velocities (similar to the recycle of active sludge in wastewater treatment plants).
-
+* We could design a flow recycle system for sedimentation tanks. Because sedimentation tanks are the slowest and therefore most expensive unit process, we want to find a way to speed up the process. However, at higher upflow velocities the floc blanket thins severely. We want to find a way to introduce a floc recycle system to keep floc blanket dense at higher upflow velocities (similar to the recycle of active sludge in wastewater treatment plants).
+  > This is best done as a laboratory experiment.
 
 
 # Water supply for Quiscamote, Santa Elena, La Paz, HN
@@ -29,16 +29,20 @@ a.  From survey data, design a water distribution system, including tanks, press
  vi.      Community information and history
 
 b.  Design disinfection process, calculating quantity of chemical needed per time period, delivery method, and physical process.
+  > Do we need a comparison of available technologies? The AguaClara doser has the economic advantage in that it can use the cheapest source of chlorine (calcium hypochlorite) that doesn't have the danger of chlorine gas. Perhaps a comparison of available chlorinators given that there are several technologies and given that for some unknown reason the AguaClara doser isn't being adopted by other organizations.
 
 c.  Determine treatment required based upon water quality information.  What water quality parameters go into the thought process of needed treatment and would an AguaClara system be appropriate?
    i.      Grit removal via de-sander (Desarenador) highly probable
-  ii.      Flocculation/Sedimentation process possibly needed?
+  ii.      Flocculation/**Floc blanket**/Sedimentation process possibly needed
   iii.      Disinfection definitely required. (1.b.)
   iv.      Scaling potential in piping system?
+   v.      Is filtration needed?
+  > A decision matrix is needed and is likely very simple. The only question is whether particle removal is ever needed and whether direct filtration is ever better than floc/floc blanket/sedimentation.
 
 # Aerial stream crossing for pipelines
-Developing Python code and Onshape to improve the process of designing aerial crossings in distribution systems.  In distribution systems in Honduras one often has to cross a river, stream, or very rugged terrain with an overhead crossing system.  It would be very beneficial to have a more efficient method of producing the designs given a set of criteria. 
 
+Developing Python code and Onshape to improve the process of designing aerial crossings in distribution systems.  In distribution systems in Honduras one often has to cross a river, stream, or very rugged terrain with an overhead crossing system.  It would be very beneficial to have a more efficient method of producing the designs given a set of criteria. 
+  < This would be an excellent project for a structures class. If there are students that have taken structures courses, then this could be a great project. The idea would be to use the AguaClara Infrastructure Design Engine approach to design scalable aerial crossings.
 
 # Filter for Agriculture use (AKA Agri-Filter)
 
@@ -46,11 +50,15 @@ Problem- Filter use in agriculture is very common. What we observed in Honduras 
 
 Goal- create a cheaper and more effective filter for use in agriculture, particularly when using drip irrigation techniques.
 
+  > This likely needs a small floc/floc blanket/sed system. This may be better to tackle as a laboratory research project.
+
 # Evaluation of possible AguaClara site in Colombia
 
 Goal- Through current talks with ACODAL in Colombia we have found out that there are 40-50 plants that are going to be constructed in Cundinamarca. They have expressed interest in having 1-2 of these plants be AguaClara plants. Our goal is to identify which of their proposed sites has the greatest potential for success.
 
 We have to first continue to talk to those in Colombia to see if these 40-50 sites have already been pre-selected. If they have we can study those sites and evaluate our decision but if they have not then we will have to identify the communities ourselves.
+
+  > It isn't clear if we can have access to site data in time for this project.
 
 # 10’ x 40’ container plant
 Design a compact AguaClara plant in a container. Consider fold out walkways and a tent style roof. This would be for the US market and for rapid deployment. 
