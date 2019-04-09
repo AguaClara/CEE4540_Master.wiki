@@ -3,8 +3,9 @@
 * Find a way to improve screening before water enters the plant (we were thinking about coffee bean shells in the diffuser pipes in the plant in La Brea).
   > The problem at La Brea is that they didn't have a trash screen and the water was bypassing the grit chamber.
 
-# Stacked flocculators
+# Flocculators
 
+* Flocculator design for 1 - 5 L/s flocculators. These flocculators may be most cost effectively built using pipes. The number of pipe fittings required to make these flocculators (at least in the design as used for the 1 L/s plant) raises the flocculator cost significantly. Fittings for larger pipes are substantially more expensive. Might there be another way to fabricate small prefabricated flocculators that would cost less? 
 * Decrease height of flocculation tank and decreasing spacing between baffles in order to have multiple smaller flocculators to conserve space.
   > This would require more baffles and increase the plan view area of the plant and both changes result in an increase in cost.
 * Irregular baffle spacing in the flocculators, from more to less spacing (?)
@@ -12,23 +13,23 @@
 * Changing the angle of the baffles in the flocculator. Changing the angle could have the potential to increase particle collisions, thereby creating more flocs, and contributing to "no particle left behind". As a deliverable, a team could compare the head loss of AguaClara's current design with a variation in baffle angle.
   > The amount of fluid deformation is a function of the total head loss and the uniformity of the energy dissipation rate. It isn't clear how changing the angle of the flocculator baffles would improve on the current design. Vertical is the best angle for preventing floc sedimentation.
 
-#Improve sedimentation tanks
+# Improve sedimentation tanks
 
-* We could design a floc recycle system for sedimentation tanks. Because sedimentation tanks are the slowest and therefore most expensive unit process, we want to find a way to speed up the process. However, at higher upflow velocities the floc blanket thins severely. We want to find a way to introduce a floc recycle system to keep floc blanket dense at higher upflow velocities (similar to the recycle of active sludge in wastewater treatment plants).
+* Floc recycle system for sedimentation tanks. Because sedimentation tanks are the slowest and therefore most expensive unit process, we want to find a way to speed up the process. However, at higher upflow velocities the floc blanket thins severely. We want to find a way to introduce a floc recycle system to keep floc blanket dense at higher upflow velocities (similar to the recycle of active sludge in wastewater treatment plants).
   > This is best done as a laboratory experiment.
-* Design a more compact plate settler system and explore alternative fabrication methods. Now that we have strong evidence that deeper floc blankets would improve performance we need to see if we can reduce the sed tank depth occupied by plate settlers.
+* More compact plate settler system and explore alternative fabrication methods. Now that we have strong evidence that deeper floc blankets would improve performance we need to see if we can reduce the sed tank depth occupied by plate settlers. This is a high priority for our prefabricated plants.
 
 
 # Water supply for Quiscamote, Santa Elena, La Paz, HN
 
 1.  From survey data, design a water distribution system, including tanks, pressure break tanks, pipe size, pipe material, etc.
 
-a.      Flow quantity present and required
-b.      Tank storage required and proper location of the storage
-c.      Peak flows and velocities
-d.      Design appropriate pressure gradients
-e.      Population data and projected growth
-f.      Community information and history
+a. Flow quantity present and required
+b. Tank storage required and proper location of the storage
+c. Peak flows and velocities
+d. Design appropriate pressure gradients
+e. Population data and projected growth
+f. Community information and history
 
 2.  Design disinfection process, calculating quantity of chemical needed per time period, delivery method, and physical process.
   > Do we need a comparison of available technologies? The AguaClara doser has the economic advantage in that it can use the cheapest source of chlorine (calcium hypochlorite) that doesn't have the danger of chlorine gas. Perhaps a comparison of available chlorinators given that there are several technologies and given that for some unknown reason the AguaClara doser isn't being adopted by other organizations.
