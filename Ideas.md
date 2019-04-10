@@ -5,7 +5,7 @@
 
 # Flocculators
 
-* Flocculator design for 1 - 5 L/s flocculators. These flocculators may be most cost effectively built using pipes. The number of pipe fittings required to make these flocculators (at least in the design as used for the 1 L/s plant) raises the flocculator cost significantly. Fittings for larger pipes are substantially more expensive. Might there be another way to fabricate small prefabricated flocculators that would cost less? 
+* Flocculator design for 1 - 5 L/s flocculators. These flocculators may be most cost effectively built using pipes. The number of pipe fittings required to make these flocculators (at least in the design as used for the 1 L/s plant) raises the flocculator cost significantly. Fittings for larger pipes are substantially more expensive. Might there be another way to fabricate small prefabricated flocculators that would cost less? Consider designing flocculators that are built using tanks make of PVC to eliminate the need for so many pipe fittings.
 * Decrease height of flocculation tank and decreasing spacing between baffles in order to have multiple smaller flocculators to conserve space.
   > This would require more baffles and increase the plan view area of the plant and both changes result in an increase in cost.
 * Irregular baffle spacing in the flocculators, from more to less spacing (?)
