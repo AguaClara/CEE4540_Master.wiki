@@ -48,12 +48,13 @@ Use the same atom markdown notebook that was returned to you from the previous a
 
 ## Final Report
 
-Use the same atom markdown notebook that was returned to you from the previous assignment so that we can see you how you responded to comments. You are expected to revise sections of the previous submission based on feedback and new information. Make sure it begins with a title and an introduction! Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
-
-Remove ALL of Monroe's comments so that your report is ready to be shared with others. Of course, your job is to address as many of Monroe's comments as you can to make your report stronger. 
-The final report is to be in a very organized and well formatted Jupyter file. Include large blocks of text that describe the problem definition and your design process. Insert drawings into the Jupyter file. I won't require that Graphs and drawings be labeled with numbered Figure captions, but the graphs should be well labeled and contain a caption and a legend (if there is more than one plot). The report should include an introduction, a theoretical basis for your design work, the assumptions you made with their justification, results, drawings that illustrate your design, conclusions, and suggestions for further work.
-Explain ALL calculations step by step including why you are doing the calculation.
-Include drawings and pictures that serve as definition sketches for your calculations. You can easily create computer art in Paint (good for artists and a terrible choice for engineers), PowerPoint (quick, reasonably flexible, and can be scaled correctly), in Onshape (professional), or your drawing tool of choice.
+Use the same atom markdown notebook that was returned to you from the previous assignment. You are expected to revise sections of the previous submission based on feedback and new information. Make sure it begins with a title and an introduction! Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
+* The report should include an introduction, a theoretical basis for your design work, the assumptions you made with their justification, results, drawings that illustrate your design, conclusions, and suggestions for further work.
+* The final report is to be in a very organized and well formatted markdown file. 
+* Insert drawings into the markdown file. Graphs and drawings must be labeled with numbered Figure captions. 
+* Explain ALL calculations step by step including why you are doing the calculation.
+* Include drawings and pictures that serve as definition sketches for your calculations. You can easily create computer art in Paint (good for artists and a terrible choice for engineers), PowerPoint (quick, reasonably flexible, and can be scaled correctly), in Onshape (professional), or your drawing tool of choice.
+* Remove ALL of Monroe's comments so that your report is ready to be shared with others. Of course, your job is to address as many of Monroe's comments as you can to make your report stronger. 
 
 # Need to update method of submitting the assignment
 Zip the notebook and and referenced files (images, sketches, data) so that we have all the necessary files to view your complete report. Test this on your computer first to make sure that you've included all the necessary support files!
