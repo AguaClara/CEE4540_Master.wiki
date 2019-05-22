@@ -1,7 +1,11 @@
-# Entrance tank
+# Cost model
 
-* Find a way to improve screening before water enters the plant (we were thinking about coffee bean shells in the diffuser pipes in the plant in La Brea).
-  > The problem at La Brea is that they didn't have a trash screen and the water was bypassing the grit chamber.
+Create algorithms for conventional water treatment plant design as inputs to the cost model (design project in Spring 2019). Add a cost model for membrane filtration. Calculate cost of conventional and membrane ultrafiltration plants and compare with AguaClara facility costs.
+
+
+***
+
+
 
 # Flocculators
 
