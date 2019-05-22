@@ -2,6 +2,8 @@
 
 Create algorithms for conventional water treatment plant design as inputs to the cost model (design project in Spring 2019). Add a cost model for membrane filtration. Calculate cost of conventional and membrane ultrafiltration plants and compare with AguaClara facility costs.
 
+Update the cost model so that it takes standard design inputs such as capture velocity and maximum chlorine dose to calculate the required inputs for the plate settlers and the chlorine dosing.
+
 
 ***
 
