@@ -9,7 +9,7 @@
 * [[Design Challenges|Design-Challenges]]
 * [[Design Project]]
   * [[Ideas]]
-  * [Examples](https://github.com/AguaClara/CEE4520/tree/master/Previous%20Final%20Projects)
+  * [Examples](https://github.com/AguaClara/CEE3520/tree/master/Previous%20Final%20Projects)
 
 * [[Prelims]]
 
