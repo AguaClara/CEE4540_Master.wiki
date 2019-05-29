@@ -8,10 +8,10 @@ If you would like to meet with Monroe set up an appointment. However, when possi
 
 ### Course Learning Outcomes:
 Upon completion of this course, students should be able to: 
-Design resource and energy efficient municipal water treatment processes over a wide range of flow rates
-Describe the fundamental mechanisms that control the performance of each unit process
-Describe the limitations and applications of each unit process
-Use Github/Python/markdown/Latex for design, documentation, and collaboration
+* Design resource and energy efficient municipal water treatment processes over a wide range of flow rates
+* Describe the fundamental mechanisms that control the performance of each unit process
+* Describe the limitations and applications of each unit process
+* Use Github/Python/markdown/Latex for design, documentation, and collaboration
 
 ### Catalog Description
 This problem-centered design course focuses on major water quality challenges both nationally and internationally. Human and context driven design principles are applied to contaminants with global public health impact. We develop design algorithms from first principles whenever possible and explore novel solutions. Students work in teams to design water treatment systems using Python and open source design tools. 
