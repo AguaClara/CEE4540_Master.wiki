@@ -1,8 +1,8 @@
 | Date |Day | Lecture Topic | Readings | [Design Challenges](Design-Challenges) |
 | ---|---|---|---|---|
 | 08/30 |Fr |  [Introduction](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Introduction.pptx) | [Introduction](https://aguaclara.github.io/Textbook/Introduction/Introduction.html#a-different-kind-of-textbook) | [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki) |
-| 09/02 |Mo |  [[How to begin DCs]] | |[Initial Survey](https://docs.google.com/forms/d/e/1FAIpQLSe89U6SGYhCLpW2hYA00jSl9Z7wIRVoW_ETu97r2iqeOIQe8w/viewform) |
-| 09/04 |We |  [State of the Planet](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/State%20of%20the%20Planet.pptx) | [Global Context](https://aguaclara.github.io/Textbook/Introduction/Introduction.html#the-global-context-for-drinking-water-treatment) | |
+| 09/02 |Mo |  Break | ||
+| 09/04 |We |  [[[How to begin DCs]]](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/[[How%20to%20begin%20DCs]].pptx) | [Global Context](https://aguaclara.github.io/Textbook/Introduction/Python_Tutorial.html) | [Initial Survey](https://docs.google.com/forms/d/e/1FAIpQLSe89U6SGYhCLpW2hYA00jSl9Z7wIRVoW_ETu97r2iqeOIQe8w/viewform) |
 | 09/06 |Fr |  [State of the Planet](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/State%20of%20the%20Planet.pptx) | |[Python](https://github.com/AguaClara/CEE3520/blob/master/DC/Python_DC.md) |
 | 09/09 |Mo |  [Contaminants](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Contaminants.pptx) | [Surface Water Treatment](https://aguaclara.github.io/Textbook/Introduction/Introduction.html#introduction-to-surface-water-treatment) | |
 | 09/11 |We |  [AguaClara Ecosystem](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/AguaClara%20Ecosystem.pptx) | [Treatment Trains](https://aguaclara.github.io/Textbook/Introduction/Introduction.html#the-aguaclara-treatment-train) | |
@@ -19,7 +19,7 @@
 | 10/07 |Mo |  [Flocculator Design](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Flocculator%20Design.pptx) | ||
 | 10/09 |We |  [Prelim 1 Review](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Prelim%201%20Review.pptx) | ||
 | 10/11 |Fr |  Design Projects | |[Project Selection](https://github.com/AguaClara/CEE3520/wiki/Design-Project#project-selection) |
-| 10/14 |Mo |   | ||
+| 10/14 |Mo |  Break | ||
 | 10/16 |We |  [Sedimentation](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | [Sed Intro](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Intro.html) | |
 | 10/18 |Fr |  [Sedimentation](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | [Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | [Prelim 1 due](https://github.com/AguaClara/CEE3520/blob/master/Prelims/Prelim1-2019.md) |
 | 10/21 |Mo |  [Sedimentation](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | ||
@@ -31,15 +31,15 @@
 | 11/04 |Mo |  [Floc Filtration](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | ||
 | 11/06 |We |  [Prelim 2 Review](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Prelim%202%20Review.pptx) | ||
 | 11/08 |Fr |  Design Reflections | |[Filtration](https://github.com/AguaClara/CEE3520/blob/master/DC/Fi_DC.md) |
-| 11/11 |Mo |   | ||
+| 11/11 |Mo |  Break | ||
 | 11/13 |We |  [Manifolds](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Manifolds.pptx) | ||
 | 11/15 |Fr |  [Manifolds](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Manifolds.pptx) | |[Prelim 2 due](https://github.com/AguaClara/CEE3520/blob/master/Prelims/Prelim2-2019.md) |
 | 11/18 |Mo |  [Manifolds](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Manifolds.pptx) | ||
 | 11/20 |We |  [Manifolds](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Manifolds.pptx) | ||
 | 11/22 |Fr |  [Disinfection](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Disinfection.pptx) | |[Draft Report](https://github.com/AguaClara/CEE3520/wiki/Design-Project#draft-report) |
 | 11/25 |Mo |  Design Reflections | ||
-| 11/27 |We |   | ||
-| 11/29 |Fr |   | ||
+| 11/27 |We |  Break | ||
+| 11/29 |Fr |  Break | ||
 | 12/02 |Mo |  [Disinfection](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Disinfection.pptx) | ||
 | 12/04 |We |  [Public Health](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Public%20Health.pptx) | ||
 | 12/06 |Fr |  [Public Health](https://github.com/AguaClara/CEE3520/raw/master/Lectures/In%20Class/Public%20Health.pptx) | |[Manifolds](https://github.com/AguaClara/CEE3520/blob/master/DC/Manifold_DC.md) |
