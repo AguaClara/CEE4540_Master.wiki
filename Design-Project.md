@@ -8,7 +8,7 @@ No draft submissions are required for any phase of the design project.
 
 [[Ideas|Ideas]]
 
-[Capstone Design Archive from previous years](https://github.com/AguaClara/CEE4540_DC/tree/master/Previous%20Final%20Projects)
+[Capstone Design Archive from previous years](https://github.com/AguaClara/CEE3520/tree/master/Previous%20Final%20Projects)
 
 ## Project selection
 
