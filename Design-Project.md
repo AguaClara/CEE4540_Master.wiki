@@ -10,6 +10,14 @@ No draft submissions are required for any phase of the design project.
 
 [Capstone Design Archive from previous years](https://github.com/AguaClara/CEE3520/tree/master/Previous%20Final%20Projects)
 
+# What makes a great design project
+Here is [an example of a great design project](https://github.com/AguaClara/CEE3520/blob/master/Previous%20Final%20Projects/2019S/LaMeraChimba_4L_per_S_sed_tank.md). The characteristics of an outstanding project include:
+1. You demonstrate mastery of concepts that you've learned in this course (and of course, prior knowledge!)
+1. You use physics and economic constraints to select optimal design parameters
+1. You take the analysis BEYOND the analysis that you did in design challenges
+1. You play with several key constraints (vary them over a wide range) to understand which constraints dominate a design
+1. You invent a design that extends beyond our current best technologies 
+
 ## Project selection
 
 Send [email](mailto:cee_4520) with paragraph (**in the body of the email**) description of what your team wants to do
