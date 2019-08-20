@@ -7,7 +7,13 @@ Create the design algorithms to scale horizontal flow hydraulic flocculators. Th
 
 ![](https://latex.codecogs.com/gif.latex?%24%24Q%20%3D%20%5Cfrac%7BW_%7BMax%7DH_e%7D%7B%5CPi_%7BHS_%7BMin%7D%7D%20%7D%20%5Cleft%28%20%5Cfrac%7B2%20H_e%20g%5E2%20h_e%5E2%7D%7BK%28G%5Ctheta%29%5E2%20%5Cnu%7D%20%5Cright%29%5E%5Cfrac%7B1%7D%7B3%7D%24%24)
 
-$$Q = \frac{W_{Max}H_e}{\Pi_{HS_{Min}} } \left( \frac{2 H_e  g^2 h_e^2}{K(G\theta)^2 \nu} \right)^\frac{1}{3}$$
+For higher flows the horizontal flow flocculator will work because He (horizontal distance between flow expansions) can be increased without limit to ensure that H/S is greater than 3 (remember H is now the channel width!). The flocculator can use masonry walls for the baffles. There may be other options to explore as well.
+
+# High flow CDC
+Design a CDC for flows above 100 L/s.
+Determine when a larger float valve is required and locate an appropriate option.
+Identify the largest dosing tube that can practically be used. This will depend on the maximum length of straight wall that is at an appropriate location for the doser in a large plant.
+Determine the number of dosing tubes that will be required as a function of plant flow rate and estimate the maximum plant size for which the CDC is appropriate. Explore alternative dosing systems that will follow the plant flow rate and will not require electricity. Keep in mind that we are seeking a solution for a 430 L/s plant!
 
 
 # Removal of pesticides
@@ -24,11 +30,6 @@ $$Q = \frac{W_{Max}H_e}{\Pi_{HS_{Min}} } \left( \frac{2 H_e  g^2 h_e^2}{K(G\thet
 1. Estimate the cost per million liters of treated water and compare with chlorine
 1. Compare performance based on expected public health outcomes.
 ***
-
-
-
-# Flocculators
-Take the design the next step depending on what is learned during the summer of 2019
 
 
 # Improve sedimentation tanks
