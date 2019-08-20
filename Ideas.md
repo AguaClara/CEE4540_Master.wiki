@@ -1,3 +1,9 @@
+# Improved Entrance Tank
+The AguaClara Entrance tank needs to be redesigned to allow more space for the inlet pipe, for a system to reduce turbulence, and for a trash rack system that can easily be cleaned while preventing any debris from entering the plant during a storm event. 
+
+# 200+ L/s Flocculator
+Vertical flow flocculators with limited channel width are unable to handle high flows. Create the design algorithms to scale horizontal flow hydraulic flocculators. The algorithm should be able to handle flows from the maximum flow for vertical flow flocculators to the largest flows required by cities. 
+
 # Removal of pesticides
 1. Pick a pesticide that is present in Honduran surface waters.
 1. Find information on the partitioning of this pesticide between activated carbon and aqueous phase
