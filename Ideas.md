@@ -1,8 +1,14 @@
 # Improved Entrance Tank
 The AguaClara Entrance tank needs to be redesigned to allow more space for the inlet pipe, for a system to reduce turbulence, and for a trash rack system that can easily be cleaned while preventing any debris from entering the plant during a storm event. 
 
-# 200+ L/s Flocculator
-Vertical flow flocculators with limited channel width are unable to handle high flows. Create the design algorithms to scale horizontal flow hydraulic flocculators. The algorithm should be able to handle flows from the maximum flow for vertical flow flocculators to the largest flows required by cities. 
+# 180+ L/s Flocculator
+Vertical flow flocculators with limited channel width are unable to handle high flows. 
+Create the design algorithms to scale horizontal flow hydraulic flocculators. The algorithm should be able to handle flows from the maximum flow for vertical flow flocculators (around 180 L/s) to the largest flows required by cities. The equation that describes the transition from vertical to horizontal flow is
+
+![](https://latex.codecogs.com/gif.latex?%24%24Q%20%3D%20%5Cfrac%7BW_%7BMax%7DH_e%7D%7B%5CPi_%7BHS_%7BMin%7D%7D%20%7D%20%5Cleft%28%20%5Cfrac%7B2%20H_e%20g%5E2%20h_e%5E2%7D%7BK%28G%5Ctheta%29%5E2%20%5Cnu%7D%20%5Cright%29%5E%5Cfrac%7B1%7D%7B3%7D%24%24)
+
+$$Q = \frac{W_{Max}H_e}{\Pi_{HS_{Min}} } \left( \frac{2 H_e  g^2 h_e^2}{K(G\theta)^2 \nu} \right)^\frac{1}{3}$$
+
 
 # Removal of pesticides
 1. Pick a pesticide that is present in Honduran surface waters.
