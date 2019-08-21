@@ -1,4 +1,4 @@
-| Date |Day | Lecture Topic | Readings | [Design Challenges](Design-Challenges) |
+| Date |Day | Lecture Topic | Readings | Assignments |
 | ---|---|---|---|---|
 | 08/30 |Fr |  [Introduction](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Introduction.pptx) | [Introduction](https://aguaclara.github.io/Textbook/Introduction/Introduction.html#a-different-kind-of-textbook) | |
 | 09/02 |Mo |  Break | ||
@@ -12,23 +12,23 @@
 | 09/20 |Fr |  [Flow Control and Measurement](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flow%20Control%20and%20Measurement.pptx) | [FCM Design](https://aguaclara.github.io/Textbook/Flow_Control_and_Measurement/FCM_Design.html) | [Introduction](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Introduction_DC.ipynb) |
 | 09/21 |Sa |  Field trip to CUWFP (4:30) and W-S dinner (6:00) | [CUWFP](https://www.google.com/maps/dir/Hollister+Hall+School+of+Civil+and+Environmental+Engineering,+220+Hollister+Drive,+Ithaca,+NY/Filtration+Plant,+Ithaca,+NY+14850/@42.4471249,-76.4772694,16z/data=!4m14!4m13!1m5!1m1!1s0x89d0821a6191da9d:0x6181b25008de743d!2m2!1d-76.4846392!2d42.444368!1m5!1m1!1s0x89d08202e238c3e5:0x1ed346ad90a82f74!2m2!1d-76.4660325!2d42.4500217!3e0) | [W-S dinner](https://www.google.com/maps/dir/Cornell+University,+Filtration+Plant,+Ithaca,+NY/103+Park+Ln,+Ithaca,+NY+14850,+USA/@42.4372431,-76.4769022,14z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x89d08202e238c3e5:0x1ed346ad90a82f74!2m2!1d-76.4660325!2d42.4500217!1m5!1m1!1s0x89d081df5dd1708b:0x477617174317b7c5!2m2!1d-76.456702!2d42.423506!3e0) |
 | 09/23 |Mo |  [Flow Control and Measurement](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flow%20Control%20and%20Measurement.pptx) | ||
-| 09/25 |We |  [Flow Control and Measurement](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flow%20Control%20and%20Measurement.pptx) | ||
-| 09/27 |Fr |  [Rapid Mix](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Rapid%20Mix.pptx) | [Rapid Mix Intro](https://aguaclara.github.io/Textbook/Rapid_Mix/RM_Intro.html) | [Flow Control and Measurement](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/FCM_DC.ipynb) |
-| 09/30 |Mo |  [Flocculation Model](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flocculation%20Model.pptx) | [Floc Model](https://aguaclara.github.io/Textbook/Flocculation/Floc_Model.html) | |
-| 10/02 |We |  [Flocculator Design](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flocculator%20Design.pptx) | [Floc Design](https://aguaclara.github.io/Textbook/Flocculation/Floc_Design.html) | |
-| 10/04 |Fr |  [Flocculator Design](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flocculator%20Design.pptx) | |[Flocculation Design](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Floc_DC.ipynb) |
+| 09/25 |We |  [Design Projects](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Design%20Projects.pptx) | ||
+| 09/27 |Fr |  [Flow Control and Measurement](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flow%20Control%20and%20Measurement.pptx) | [Rapid Mix Intro](https://aguaclara.github.io/Textbook/Rapid_Mix/RM_Intro.html) | [Project Selection](https://github.com/AguaClara/CEE4520/wiki/Design-Project#project-selection) |
+| 09/30 |Mo |  [Rapid Mix](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Rapid%20Mix.pptx) | [Floc Model](https://aguaclara.github.io/Textbook/Flocculation/Floc_Model.html) | |
+| 10/02 |We |  [Flocculation Model](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flocculation%20Model.pptx) | [Floc Design](https://aguaclara.github.io/Textbook/Flocculation/Floc_Design.html) | |
+| 10/04 |Fr |  [Flocculator Design](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flocculator%20Design.pptx) | |[Flow Control and Measurement](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/FCM_DC.ipynb) |
 | 10/07 |Mo |  [Flocculator Design](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flocculator%20Design.pptx) | ||
-| 10/09 |We |  [Prelim 1 Review](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Prelim%201%20Review.pptx) | ||
-| 10/11 |Fr |  Design Projects | |[Project Selection](https://github.com/AguaClara/CEE4520/wiki/Design-Project#project-selection) |
+| 10/09 |We |  [Flocculator Design](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flocculator%20Design.pptx) | ||
+| 10/11 |Fr |  Prelim 1 Review | |[Flocculation Design](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Floc_DC.ipynb) |
 | 10/14 |Mo |  Break | ||
 | 10/16 |We |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | [Sed Intro](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Intro.html) | |
 | 10/18 |Fr |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | [Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | [Prelim 1 due](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim1-2019.ipynb) |
 | 10/21 |Mo |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | ||
 | 10/23 |We |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | ||
-| 10/25 |Fr |  Design Reflections | |[Sedimentation](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Sed_DC.ipynb) |
+| 10/25 |Fr |  Design Reflections | |[Preliminary Design](https://github.com/AguaClara/CEE4520/wiki/Design-Project#preliminary-design) |
 | 10/28 |Mo |  [Floc Filtration](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | [Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | |
 | 10/30 |We |  [Floc Filtration](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | ||
-| 11/01 |Fr |  [Floc Filtration](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | |[Preliminary Design](https://github.com/AguaClara/CEE4520/wiki/Design-Project#preliminary-design) |
+| 11/01 |Fr |  [Floc Filtration](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | |[Sedimentation](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Sed_DC.ipynb) |
 | 11/04 |Mo |  [Floc Filtration](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | ||
 | 11/06 |We |  [Prelim 2 Review](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Prelim%202%20Review.pptx) | ||
 | 11/08 |Fr |  Design Reflections | |[Filtration](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Fi_DC.ipynb) |
