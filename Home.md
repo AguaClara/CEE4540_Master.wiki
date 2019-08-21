@@ -1,5 +1,8 @@
 # Sustainable Safe Water on Tap
-This Environmental Engineering capstone design course is an introduction to design and analysis of sustainable and resilient systems that are appropriate for providing safe drinking water to the 2-4 billion who don't have safe water on tap. Students will work in teams to design sustainable supply and treatment systems. This will require an understanding of the major threats to public health as well as the constraints of implementing technologies that will be resilient in both the Global South and in the Industrialized North.
+
+CEE 4520 Safe Water on Tap  is a capstone design course that emphasizes next generation drinking water treatment technologies that are robust, inexpensive, and reliable. This course develops parametric design processes based on first principles using modern computational tools (Python in Colab notebooks and Onshape). In the capstone design project we emphasize opportunities to invent technologies that will outperform existing technologies
+
+Our goal is to develop technologies that can provide safe drinking water to the 2-4 billion who don't have safe water on tap. Students will work in teams to design sustainable supply and treatment systems. This will require an understanding of the major threats to public health as well as the constraints of implementing technologies that will be resilient in both the Global South and in the Industrialized North.
 
 One of my goals in this course is to encourage creative thinking about solutions to the enormous challenge of providing everyone on the planet with safe drinking water. We will challenge the myth that this task can be accomplished by applying traditional technologies and we will identify major technology gaps where better solutions are needed. My thesis is that engineers are needed to challenge existing assumptions and to create and document new sustainable solutions.
 
