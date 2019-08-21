@@ -31,7 +31,22 @@ This design will also be applicable to upgrades for facilities that have convent
 * Will you use a similar 4 channel control system or will that design need to change?
 * What is the optimal size of floc hoppers? 
 * How many floc hoppers will needed to be controlled by the operator?
-*  
+* Design for a deeper floc blanket (based on AguaClara pilot plant results - pending)
+* Design for shallower tube settlers (based on AguaClara pilot plant results - pending)
+
+# Plant layout for 480 L/s
+The goal of this challenge is to help AguaClara develop designs for much larger flow rates than our largest current plant. This challenge builds on the previous challenges and provides guidance for the high level decisions about plant design.
+* Optimal number (and minimum number) of
+  * Entrance tanks
+  * Chemical dosing points
+  * Flocculators
+  * Sedimentors
+  * Filters
+* How will flow be controlled and distributed to parallel processes?
+  * What are the design constraints for sizing the channels that serve as manifolds?
+  * How will individual units be turned off for maintenance? Invent a simple gate similar to what is used for EStaRS filters.
+  * Bring all of the flow to a common header between unit processes for maximum flexibility
+* How will the plant components be laid out to make efficient use of space AND to be easy for the operator? It should be possible to lay this out in Onshape.
 
 # Removal of pesticides
 1. Pick a pesticide that is present in Honduran surface waters.
@@ -46,21 +61,6 @@ This design will also be applicable to upgrades for facilities that have convent
 1. Determine the equivalent energy input in J/L and as meters of elevation
 1. Estimate the cost per million liters of treated water and compare with chlorine
 1. Compare performance based on expected public health outcomes.
-***
-
-
-# Improve sedimentation tanks
-
-* Design new geometry for built in place sedimentation tanks based on what we learned during the summer of 2019
-* deeper floc blanket
-* shallower tube settlers
-* New method to control floc blanket depth
-
-# Work with partner organizations to create a specific plant design
-* Bahir Dar University in Ethiopia
-* Pilot project in Colombia
-* Pilot project in Cambodia
-
 
 # Design an AguaClara plant on a skid for deployment in the US
 * 10’ x 40’ container plant
