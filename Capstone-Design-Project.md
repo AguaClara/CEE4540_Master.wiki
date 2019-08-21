@@ -1,4 +1,4 @@
-# Design Project
+# Capstone Design Project
 No draft submissions are required for any phase of the design project. 
 ## Goals of the challenge:
 1. Create some new ideas
