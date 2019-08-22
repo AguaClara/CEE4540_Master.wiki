@@ -1,3 +1,11 @@
+# Water Treatment Plant Designs for specific communities.
+AguaClara Implementation Partner organizations are requesting designs for many communities. The task of this team would be to work with those organizations and the AguaClara Infrastructure Design Engine (AIDE) to provide the requested designs. This will be the first designs that are created with AIDE and thus it will be essential that the designs be carefully reviewed to ensure that they meet the design constraints. Implementation Partners are requesting the following designs:
+| Partner | Country | Project site | Estimated Flow Rate |
+|---|---|---|---|
+|Bahir Dar University | Ethiopia | University Campus | Pending |
+|Hidrosan| Colombia | various| Pending |
+|Agua Para el Pueblo | Honduras | various | 6 to 430 L/s |
+ 
 # Improved Entrance Tank
 The AguaClara entrance tank needs to be redesigned to allow more space for the inlet pipe, for a system to reduce turbulence, and for a trash rack system that can easily be cleaned while preventing any debris from entering the plant during a storm event. 
 * Incorporate ideas for reducing turbulence from the inlet pipe 
