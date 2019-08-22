@@ -7,6 +7,9 @@ AguaClara Implementation Partner organizations are requesting designs for many c
 |Hidrosan| Colombia | various| Pending |
 |Agua Para el Pueblo | Honduras | various | 6 to 430 L/s |
  
+# Residuals management
+Backwash water, floc hopper waste, and water that is wasted during treatment failures must be managed. Review "Integrated Design and Operation of Water Treatment Facilities by Susumu Kawamura for options. Work with Agua Para el Pueblo and the pilot plant at CUWFP to determine what fraction of the raw water is wasted. Evaluate the available options and propose a low cost option for on site management of the residuals. Develop the code to design the residual management system.
+
 # Improved Entrance Tank
 The AguaClara entrance tank needs to be redesigned to allow more space for the inlet pipe, for a system to reduce turbulence, and for a trash rack system that can easily be cleaned while preventing any debris from entering the plant during a storm event. 
 * Incorporate ideas for reducing turbulence from the inlet pipe 
