@@ -1,6 +1,6 @@
 | Date |Day | Lecture Topic | ![Panopto video](https://github.com/AguaClara/CEE4520/blob/master/Panopto.PNG)|Readings | Assignments |					
 | ---|---|---|---|---|---|					
-| 08/30 |Fr |  [Introduction](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Introduction.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b5ad05c8-4392-4bfc-a3b9-ec2b5988234e)|[Introduction](https://aguaclara.github.io/Textbook/Introduction/Introduction.html#a-different-kind-of-textbook) | |					
+| 08/30 |Fr |  [Introduction](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Introduction.pptx) | [demo Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b5ad05c8-4392-4bfc-a3b9-ec2b5988234e)|[Introduction](https://aguaclara.github.io/Textbook/Introduction/Introduction.html#a-different-kind-of-textbook) | |					
 | 09/02 |Mo |  Break | |||					
 | 09/04 |We |  [[[How to begin DCs]]](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/[[How%20to%20begin%20DCs]].pptx) | |[Global Context](https://aguaclara.github.io/Textbook/Introduction/Python_Tutorial.html) | [Initial Survey](https://docs.google.com/forms/d/e/1FAIpQLSe89U6SGYhCLpW2hYA00jSl9Z7wIRVoW_ETu97r2iqeOIQe8w/viewform) |					
 | 09/06 |Fr |  [State of the Planet](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/State%20of%20the%20Planet.pptx) | ||[Python](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Python_DC.ipynb) |					
