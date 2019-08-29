@@ -1,4 +1,4 @@
-# Sustainable Safe Water on Tap ([webcast](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=964de453-f2ad-47b7-aa86-aab8014d3b44))
+# Sustainable Safe Water on Tap ([webcast](https://cornell.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderQuery=%22aguaclara%22&folderID=%22f16f2fc9-ff2f-4253-86c1-5454578dc07e%22&sortColumn=1&sortAscending=false))
 
 CEE 4520 Safe Water on Tap is a capstone design course that emphasizes next generation drinking water treatment technologies that are robust, inexpensive, and reliable. This course develops parametric design processes based on first principles using modern computational tools (Python in Colab notebooks and Onshape). In the capstone design project we emphasize opportunities to invent technologies that will outperform existing technologies
 
