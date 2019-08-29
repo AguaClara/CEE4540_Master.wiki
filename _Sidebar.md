@@ -15,7 +15,6 @@
 * [[Prelims]]
 
 ## [[Resources]]
-* [Atom Tutorials](https://aguaclara.github.io/aguaclara_tutorial/index.html)
 * [[Fluids Review Guide|Fluids-Review-Guide]]
 * [[Bad Bugs|Bad-Bugs]]
 * [[Organizations]]
