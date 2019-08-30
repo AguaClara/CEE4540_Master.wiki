@@ -3,6 +3,13 @@ Teams of three or four people will be assigned. Teams hand in one draft on Tuesd
 
 The design challenges are available as Jupyter Notebooks that can be opened by Colab.
 
+## Open the design challenge in Google Colab
+* Find the design challenge on the course [[syllabus]].
+* Select the design challenge (in this case [Python](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Python_DC.ipynb)) 
+
+## Start the Design Challenge!
+Now you have the Design Challenge in Colab where you can begin to go through the challenge step by step.
+
 ## Submission Logistics
 The drafts of the Design Challenges must be sent to cee_4520@cornell.edu and copied to all team members by Tuesday at 8 pm during the week listed (see the Syllabus page)
 All Final Design Challenge submissions must be sent to cee_4520@cornell.edu and copied to all team members by Friday at 11 pm during the week listed (see the Syllabus page)
