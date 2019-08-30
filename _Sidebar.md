@@ -15,7 +15,6 @@
 * [[Prelims]]
 
 ## [[Resources]]
-* [[Fluids Review Guide|Fluids-Review-Guide]]
 * [[Bad Bugs|Bad-Bugs]]
 * [[Organizations]]
 * [FAQ Sedimentation](FAQ-Sedimentation)
