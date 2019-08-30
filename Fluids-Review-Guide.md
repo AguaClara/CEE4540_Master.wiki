@@ -1,3 +1,5 @@
+[Fluids Review chapter in the AguaClara textbook](https://aguaclara.github.io/Textbook/Review/Review_Fluid_Mechanics.html)
+
 <p>
   <span>This guide is meant to serve as a resource for those CEE 4520 students who have had limited exposure to fluid mechanics or feel that they require brushing up on fluids topics.</span>
 </p>
