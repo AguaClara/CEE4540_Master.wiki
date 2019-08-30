@@ -1,8 +1,8 @@
 The Teaching Assistants are:   
 
-* Jacqueline Wong (mailto:lw583@cornell.edu)
-* Justin Conneely (mailto:jtc284@cornell.edu)
-* Nina Blahut (mailto:nab238@cornell.edu)
+* [Jacqueline Wong] (mailto:lw583@cornell.edu)
+* [Justin Conneely] (mailto:jtc284@cornell.edu)
+* [Nina Blahut] (mailto:nab238@cornell.edu)
 
 For technical assistance with Python, Atom, etc., you can also contact
 * [unknown](mailto:unknown@cornell.edu)
