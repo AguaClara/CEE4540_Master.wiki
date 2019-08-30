@@ -1,8 +1,8 @@
 <p>
-  <span>This guide is meant to serve as a resource for those CEE 4540 students who have had limited exposure to fluid mechanics or feel that they require brushing up on fluids topics.</span>
+  <span>This guide is meant to serve as a resource for those CEE 4520 students who have had limited exposure to fluid mechanics or feel that they require brushing up on fluids topics.</span>
 </p>
 <p>
-  <span>A good way to test if you’re familiar with the fluid mechanics topics covered in CEE 4540 is to review the AguaClara Fluids Functions Mathcad file available <a href="http://designserver.cee.cornell.edu/aguaclaracode/">here</a>
+  <span>A good way to test if you’re familiar with the fluid mechanics topics covered in CEE 4520 is to read the [Fluids Review chapter in the AguaClara textbook](https://aguaclara.github.io/Textbook/Review/Review_Fluid_Mechanics.html).
   </span>
   <span>. If you encounter functions defined in this file that you are not familiar with, it would likely benefit you to review those topics. You could also review the lecture slides before beginning each new unit to check that you understand any new topics presented in that unit.</span>
 </p>
