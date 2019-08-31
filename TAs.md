@@ -1,8 +1,8 @@
 The Teaching Assistants are:   
 
-* [Jacqueline Wong](mailto:lw583@cornell.edu)
-* [Justin Conneely](mailto:jtc284@cornell.edu)
-* [Nina Blahut](mailto:nab238@cornell.edu)
+* [Jacqueline Wong](mailto:lw583@cornell.edu) (lw583)
+* [Justin Conneely](mailto:jtc284@cornell.edu) (jtc284)
+* [Nina Blahut](mailto:nab238@cornell.edu) (nab238)
  
 
 Office hours
