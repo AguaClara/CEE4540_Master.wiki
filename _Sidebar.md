@@ -18,4 +18,4 @@
 * [[Bad Bugs|Bad-Bugs]]
 * [[Organizations]]
 * [FAQ Sedimentation](FAQ-Sedimentation)
-* [Using the AguaClara Package](Using-the-AguaClara-Package)
+* [The AguaClara Package](Using-the-AguaClara-Package)
