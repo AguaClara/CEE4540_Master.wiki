@@ -26,7 +26,7 @@ The AguaClara entrance tank needs to be redesigned to allow more space for the i
 * Consider the freeboard (currently set at 10 cm) and evaluate whether it is sufficient to prevent splashing (think about kinetic energy turning into an elevation!). 
 * Evaluate options to prevent air from being carried into the flocculator.
 
-# High flow CDC
+# High flow Chemical Dose Controller (CDC)
 Design a CDC for flows above 100 L/s. 
 * Determine when a larger float valve is required for the constant head tank and locate an appropriate option.
 * Identify the largest dosing tube that can practically be used. This will depend on the maximum length of straight wall that is at an appropriate location for the doser in a large plant.
@@ -40,7 +40,7 @@ Vertical flow flocculators with limited channel width are unable to handle high 
 ![](https://latex.codecogs.com/gif.latex?%24%24Q%20%3D%20%5Cfrac%7BW_%7BMax%7DH_e%7D%7B%5CPi_%7BHS_%7BMin%7D%7D%20%7D%20%5Cleft%28%20%5Cfrac%7B2%20H_e%20g%5E2%20h_e%5E2%7D%7BK%28G%5Ctheta%29%5E2%20%5Cnu%7D%20%5Cright%29%5E%5Cfrac%7B1%7D%7B3%7D%24%24)
 * Explore options for fabricating the baffles. We don't want any support structure (no pipes like are used with the polycarbonate baffles) that impedes walking through these large flocculators. Thus the baffles must be self supporting. Options included masonry and ferrocement.  
 
-# Invent a 100+ L/s sedimentation tank without interior dividing walls
+# 100+ L/s sedimentation tank without interior dividing walls
 For plants with flows above 120 L/s it will be very attractive to simplify the internal geometry of the sedimentation tanks. Devise a system that would ensure floc blanket formation, hydraulic sludge removal, and uniform flow through the sedimentation tank. Explore options for fabricating the bottom geometry that would start with a flat concrete tank floor. Draw your proposed design using Onshape and develop equations for the important dimensions using Python. 
 This design will also be applicable to upgrades for facilities that have conventional sedimentation tanks. Consider designing an upgrade to the Cornell Water Filtration Plant to add floc blankets and tube settlers to their sedimentation tank. (See this capstone design for an example of the bottom geometry.)[https://github.com/AguaClara/CEE4520/blob/master/Previous%20Final%20Projects/2019S/LaMeraChimba_4L_per_S_sed_tank.md] The 
 * How will the operator turn off this sedimentation tank for maintenance or to divert poorly flocculated water?
