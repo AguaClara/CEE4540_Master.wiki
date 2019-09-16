@@ -1,12 +1,16 @@
 # Water Treatment Plant Designs for specific communities.
-AguaClara Implementation Partner organizations are requesting designs for many communities. The task of this team would be to work with those organizations and the AguaClara Infrastructure Design Engine (AIDE) to provide the requested designs. This will be the first designs that are created with AIDE and thus it will be essential that the designs be carefully reviewed to ensure that they meet the design constraints. Implementation Partners are requesting the following designs:
+AguaClara Implementation Partner organizations are requesting designs for many communities. The task of this team would be to work with those organizations and use the AguaClara Infrastructure Design Engine (AIDE)  or the previously created designs. Implementation Partners are requesting the following designs:
 
 | Partner | Country | Project site | Estimated Flow Rate |
 |---|---|---|---|
 |Bahir Dar University | Ethiopia | University Campus | Pending |
 |Hidrosan| Colombia | various| Pending |
+| Water For People and Agua Para La Vida|Nicaragua| pending | pending |
 |Agua Para el Pueblo | Honduras | various | 6 to 430 L/s |
  
+Off-campus project teams could create the designs for a specific water treatment project that is of interest to them. The design process could involve developing a strategy to introduce new technologies to their context, regulatory requirements, and permitting processes. Given that AIDE is still under development it is most likely that the designs from the [first generation design tool](https://github.com/AguaClara/Designs-2017) will be used. One of the significant design review requirements is to take the dimensions from the preliminary design and verify that the design meets the design specifications.
+
+
 # Residuals management
 Backwash water, floc hopper waste, and water that is wasted during treatment failures must be managed. Review "Integrated Design and Operation of Water Treatment Facilities by Susumu Kawamura for options. Work with Agua Para el Pueblo and the pilot plant at CUWFP to determine what fraction of the raw water is wasted. Evaluate the available options and propose a low cost option for on site management of the residuals. Develop the code to design the residual management system.
 
