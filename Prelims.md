@@ -2,7 +2,8 @@ There will be two take home prelims. All prelims are open notes, open internet, 
 
 See the [[Syllabus]] to find out when the exams will be given.
 
-Recent prelims
+# Recent prelims
+Note that the aguaclara repository has been evolving rapidly and thus the code used in the older prelims may not be supported.
 * [Prelim 1 2017](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim_1_2017_Solution.ipynb)
 * [Prelim 1 Spring 2019](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim_1_S_2019_Solution.ipynb)
 * [Prelim 2 2017](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim_2_2017_solution.ipynb) 
