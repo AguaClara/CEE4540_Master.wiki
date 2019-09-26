@@ -4,9 +4,8 @@ See the [[Syllabus]] to find out when the exams will be given.
 
 Recent prelims
 * [Prelim 1 2017](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim 1 2017 Solution.ipynb)
- [Prelim 1 Spring 2019](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim1S2019_Solution.ipynb)
-* Prelim 2 Spring 2019
-
+* [Prelim 1 Spring 2019](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim1S2019_Solution.ipynb)
+* [Prelim 2 2017](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim 2 2017_solution.ipynb) 
 
 # Prelim 1 Study Guide
 ## Flow Control and Measurement
