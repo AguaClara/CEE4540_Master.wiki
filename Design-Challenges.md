@@ -11,8 +11,8 @@ The design challenges are available as Jupyter Notebooks that can be opened by C
 Now you have the Design Challenge in Colab where you can begin to go through the challenge step by step.
 
 ## Submission Logistics
-The drafts of the Design Challenges must be uploaded to Canvas by Tuesday at 8 pm during the week listed (see the Syllabus page)
-All Final Design Challenge submissions must be sent to cee_4520@cornell.edu and copied to all team members by Friday at 11 pm during the week listed (see the Syllabus page)
+The drafts of the Design Challenges must be uploaded to Canvas by Tuesday at 11:59 pm during the week listed (see the Syllabus page)
+All Final Design Challenge submissions must be submitted to Canvas by 11:59 pm by Friday during the week listed (see the Syllabus page)
 Late submissions will only be accepted after prior arrangement with a TA. 15% will be deducted for each day after the submission deadline. Late submissions will not be accepted after solutions have been posted. Extensions with no late penalty can be arranged under special circumstances; just talk to the TAs and/or Monroe.
 
 ## Follow these guidelines when submitting Design Challenges
