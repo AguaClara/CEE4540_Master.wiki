@@ -17,7 +17,7 @@
 | 09/30 |Mo |  [Rapid Mix](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Rapid%20Mix.pptx) | |||
 | 10/02 |We |  [Flocculation Model](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flocculation%20Model.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e54cd25e-ffba-4044-8440-aada010a884a)|[Floc Model](https://aguaclara.github.io/Textbook/Flocculation/Floc_Model.html) | |
 | 10/04 |Fr |  [Flocculation Model](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flocculation%20Model.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f3dd22a1-3e90-464b-bda2-aadc010b8623)||[Flocculation Design (Draft on Friday!)](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Floc_DC.ipynb) |
-| 10/07 |Mo |  [Flocculator Design](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flocculator%20Design.pptx) | |[Floc Design](https://aguaclara.github.io/Textbook/Flocculation/Floc_Design.html) | |
+| 10/07 |Mo |  [Flocculator Design](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flocculator%20Design.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=66505ccb-471b-4bd3-911d-aadf010c2944)|[Floc Design](https://aguaclara.github.io/Textbook/Flocculation/Floc_Design.html) | |
 | 10/09 |We |  [Flocculator Design](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Flocculator%20Design.pptx) | |||
 | 10/11 |Fr |  Prelim 1 Review | ||[Flocculation Design](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Floc_DC.ipynb) |
 | 10/14 |Mo |  Break | |||
