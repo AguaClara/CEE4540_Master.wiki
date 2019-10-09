@@ -22,7 +22,7 @@
 | 10/11 |Fr |  Prelim 1 Review | ||[Flocculation Design](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Floc_DC.ipynb) |
 | 10/14 |Mo |  Break | |||
 | 10/16 |We |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | |[Sed Intro](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Intro.html) | |
-| 10/18 |Fr |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | |[Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | [Prelim 1 due](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim1-2019.ipynb) |
+| 10/18 |Fr |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | |[Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | [Prelim 1 due Sunday midnight](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim1-2019.ipynb) |
 | 10/21 |Mo |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | |||
 | 10/23 |We |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | |||
 | 10/25 |Fr |  Design Reflections | ||[Preliminary Design](https://github.com/AguaClara/CEE4520/wiki/Design-Project#preliminary-design) |
