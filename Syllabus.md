@@ -45,4 +45,4 @@
 | 12/04 |We |  [Public Health](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Public%20Health.pptx) | |||
 | 12/06 |Fr |  [Public Health](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Public%20Health.pptx) | ||[Manifolds](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Manifold_DC.ipynb) |
 | 12/09 |Mo |  [Last Lecture](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Last%20Lecture.pptx) | ||[Final Team Evaluation](https://docs.google.com/forms/d/e/1FAIpQLSdUS-qMJcaVEQdXQbXKtAfJaP9PvZUntjIWWe838UcqzRaKIw/viewform) |
-| 12/10 |Tu |  Final Presentations (at the time of the final) | ||[Final Report due](https://github.com/AguaClara/CEE4520/wiki/Design-Project#final-report) |
+| 12/18 |We |  Final Presentations (11:30-2:00 pm in 162) | ||[Final Report due](https://github.com/AguaClara/CEE4520/wiki/Design-Project#final-report) |
