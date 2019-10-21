@@ -23,7 +23,7 @@
 | 10/14 |Mo |  Break | |||
 | 10/16 |We |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=18f9cc40-7e36-4542-a892-aae8010c7482)|[Sed Intro](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Intro.html) | |
 | 10/18 |Fr |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=28abd98c-7119-4160-ad78-aaea010c348d)|[Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | [Prelim 1 due Sunday midnight](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim1F2019.ipynb) |
-| 10/21 |Mo |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | |||
+| 10/21 |Mo |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a3879ea6-12ba-4011-a654-aaed010ba74d)|||
 | 10/23 |We |  [Sedimentation](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Sedimentation.pptx) | |||
 | 10/25 |Fr |  Design Reflections | ||[Preliminary Design](https://github.com/AguaClara/CEE4520/wiki/Design-Project#preliminary-design) |
 | 10/28 |Mo |  [Floc Filtration](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | |[Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | |
