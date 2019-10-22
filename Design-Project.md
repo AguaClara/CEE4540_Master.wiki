@@ -1,4 +1,4 @@
-# Capstone Design Project
+# Design Project
 No draft submissions are required for any phase of the design project. 
 ## Goals of the challenge:
 1. Create some new ideas
@@ -8,7 +8,7 @@ No draft submissions are required for any phase of the design project.
 
 [[Ideas|Ideas]]
 
-[Capstone Design Archive from previous years](https://github.com/AguaClara/CEE3520/tree/master/Previous%20Final%20Projects)
+[Design Archive from previous years](https://github.com/AguaClara/CEE3520/tree/master/Previous%20Final%20Projects)
 
 # What makes a great design project
 Here is [an example of a great design project](https://github.com/AguaClara/CEE3520/blob/master/Previous%20Final%20Projects/2019S/LaMeraChimba_4L_per_S_sed_tank.md). The characteristics of an outstanding project include:
