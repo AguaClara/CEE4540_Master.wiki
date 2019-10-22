@@ -8,7 +8,7 @@
 
 ## [[Syllabus]]
 * [[Design Challenges|Design-Challenges]]
-* [[Capstone Design Project]]
+* [[Design Project]]
   * [[Ideas]]
   * [Examples](https://github.com/AguaClara/CEE4520/tree/master/Previous%20Final%20Projects)
 
