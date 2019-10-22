@@ -24,15 +24,15 @@ Send [email](mailto:cee_4520) with paragraph (**in the body of the email**) desc
 Receive approval for any ideas not included in [[Ideas|Ideas]] well before Preliminary Design is due.
 
 ## Preliminary Design
-This assignment and subsequent phases of the design project are to be created in a markdown notebook.
-Make sure that your markdown notebook begins with a project title, the names of the contributors, and an introduction to the problem that you are solving.
+This assignment and subsequent phases of the design project are to be created in a Colab notebook.
+Make sure that your Colab notebook begins with a project title, the names of the contributors, and an introduction to the problem that you are solving.
 * Create a title for your project. 
 * Write an introduction/background to your project and explain why it matters.
 * Go metric.
 * Describe your general plan for solving the problem. Create as much detail about how the steps you will need to take to solve the problem as you can. Taking the time to think about the detailed steps will help you divide up tasks and work efficiently.
 * Include list of important constraints, trade offs, perceived operator/user specifications, major design alternatives, and comparison of the major design alternatives according to the various constraints that you have identified. 
 * Create a table comparing alternatives and your evaluation of which alternatives are most viable. See the [comparison of net velocities and filtration performance of SRSF, RSF, and multistage filters](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html#id7).
-* The Markdown worksheet should include a method to determine any major design constraints, proposed solution technique(s), analysis, sketches, preliminary design, with extensive documentation. Any equations that you present must be well documented with explanation of how you derived those equations and how you are using those equations.
+* The Colab notebook should include a method to determine any major design constraints, proposed solution technique(s), analysis, sketches, preliminary design, with extensive documentation. Any equations that you present must be well documented with explanation of how you derived those equations and how you are using those equations.
 * Explain ALL calculations step by step including why you are doing the calculation.
 * Include a bibliography and citations to acknowledge use of work by others.
 * Look ahead to the report requirements and begin working on including those sections.
@@ -41,8 +41,8 @@ Make sure that your markdown notebook begins with a project title, the names of 
 ## Draft report
 Set up a meeting with Monroe to discuss any questions you have as you are preparing this draft report. 
 
-Use the same atom markdown notebook that was returned to you from the previous assignment so that we can see you how you responded to comments. You are expected to revise sections of the previous submission based on feedback and new information. Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
-* Markdown worksheet must be organized as a stand alone report that can be read and easily understood from beginning to end.
+Use the same Colab notebook that was returned to you from the previous assignment so that we can see you how you responded to comments. You are expected to revise sections of the previous submission based on feedback and new information. Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
+* Colab notebook must be organized as a stand alone report that can be read and easily understood from beginning to end.
 * Write in paragraph format so that your work is easy to understand. The report must be organized with text used to introduce and explain equations, images, and design methods.
 * Explain the physics of the problem, the constraints, and how they influence your solution scheme.
 * Document your sources of information with in text citations and a bibliography.
@@ -56,10 +56,10 @@ Use the same atom markdown notebook that was returned to you from the previous a
 
 ## Final Report
 
-Use the same atom markdown notebook that was returned to you from the previous assignment. You are expected to revise sections of the previous submission based on feedback and new information. Make sure it begins with a title and an introduction! Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
+Use the same Colab notebook that was returned to you from the previous assignment. You are expected to revise sections of the previous submission based on feedback and new information. Make sure it begins with a title and an introduction! Format the report just like you would any other report with text, equations, and figures in one continuous, easy to read document.
 * The report should include an introduction, a theoretical basis for your design work, the assumptions you made with their justification, results, drawings that illustrate your design, conclusions, and suggestions for further work.
-* The final report is to be in a very organized and well formatted markdown file. 
-* Insert drawings into the markdown file. Graphs and drawings must be labeled with numbered Figure captions. 
+* The final report is to be in a very organized and well formatted Colab notebook. 
+* Insert drawings into the Colab notebook. Graphs and drawings must be labeled with numbered Figure captions. 
 * Explain ALL calculations step by step including why you are doing the calculation.
 * Include drawings and pictures that serve as definition sketches for your calculations. You can easily create computer art in Paint (good for artists and a terrible choice for engineers), PowerPoint (quick, reasonably flexible, and can be scaled correctly), in Onshape (professional), or your drawing tool of choice.
 * Remove ALL of Monroe's comments so that your report is ready to be shared with others. Of course, your job is to address as many of Monroe's comments as you can to make your report stronger. 
@@ -68,7 +68,7 @@ Use the same atom markdown notebook that was returned to you from the previous a
 Zip the notebook and and referenced files (images, sketches, data) so that we have all the necessary files to view your complete report. Test this on your computer first to make sure that you've included all the necessary support files!
 I know the US is one of the few holdouts for the use of English units. But if you want to be global engineers you have to make the switch to metric. You can include English units in parenthesis.
 Use headings to create sections in your report. Use subheadings to describe different subsections.
-Provide hyperlinks to any materials that you are evaluating. (Yes, Markdown supports hyperlinks).
+Provide hyperlinks to any materials that you are evaluating. (Yes, Colab notebooks support hyperlinks).
 Provide in text citations  (with hyperlinks when possible) and a reference section to any resources or work by others that you use.
 Every parameter that you use needs to be defined. You don't need to provide definitions for parameters that you are borrowing directly from aguaclara repository. All parameters that you create must be defined using a text description, a definition sketch, or both.
 Spell check before submitting and proofread the entire report.
