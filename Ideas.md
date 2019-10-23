@@ -26,7 +26,7 @@ The AguaClara entrance tank [see previous designs here](https://github.com/AguaC
 * Consider the freeboard (currently set at 10 cm) and evaluate whether it is sufficient to prevent splashing (think about kinetic energy turning into an elevation!). 
 * Evaluate options to prevent air from being carried into the flocculator.
 * Grit and sand are a real problem at some plants. Devise an easy to maintain grit removal system. 
-   * Estimate maximum grit size that the flocculator can prevent from settling. Goal is to remove all grit larger than this. Use scour velocity concepts.
+   * Estimate maximum grit size that the flocculator can prevent from settling. Goal is to remove all grit larger than this. Use  [scour velocity concepts: Channel Design](https://github.com/monroews/Hydraulics/wiki).
    * evaluate and compare cyclone, horizontal flow sedimentation, and the AguaClara self cleaning sedimentation tanks for grit removal
 
 # High flow Chemical Dose Controller (CDC) (Phoenix Flocs)
