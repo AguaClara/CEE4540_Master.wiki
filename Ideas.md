@@ -63,6 +63,7 @@ The goal of this challenge is to help AguaClara develop designs for much larger 
   * How will individual units be turned off for maintenance? Invent a simple gate similar to what is used for EStaRS filters.
   * Bring all of the flow to a common header between unit processes for maximum flexibility
 * How will the plant components be laid out to make efficient use of space AND to be easy for the operator? It should be possible to lay this out in Onshape.
+* Design the channels that distribute the water between processes.
 
 # 180+ L/s Flocculator
 Vertical flow flocculators with limited channel width are unable to handle high flows [see end of flocculation assignment](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Floc_DC.ipynb#scrollTo=JkbUM5hHTW6w). For higher flows the horizontal flow flocculator will work because He (horizontal distance between flow expansions) can be increased without limit to ensure that H/S is greater than 3 (remember He is now the channel width!). The flocculator can use masonry walls or other rigid material for the baffles. There may be other options to explore as well.
