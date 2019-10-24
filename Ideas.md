@@ -14,6 +14,10 @@ Off-campus project teams could create the designs for a specific water treatment
 # Residuals management (MESh)
 Backwash water, floc hopper waste, and water that is wasted during treatment failures must be managed. Review "Integrated Design and Operation of Water Treatment Facilities by Susumu Kawamura for options. Work with Agua Para el Pueblo and the pilot plant at CUWFP to determine what fraction of the raw water is wasted. Evaluate the available options and propose a low cost option for on site management of the residuals. Develop the code to design the residual management system.
 
+Find [EPA regulations regarding reuse](https://www.epa.gov/dwreginfo/filter-backwash-recycling-rule-documents) of backwash water. Could backwash water be treated by floc/sed and then returned to the head end of the treatment plant?
+
+
+
 # Improved Entrance Tank (TheFlocs)
 The AguaClara entrance tank [see previous designs here](https://github.com/AguaClara/Designs-2017) needs to be redesigned to allow more space for the inlet pipe, for a system to reduce turbulence, for a trash rack system that can easily be cleaned while preventing any debris from entering the plant during a storm event, and for effective grit removal. Explore the possibility of editing the entrance tank that AIDE is creating in Onshape and allowing it to use a larger section of the first flocculator channel or the entire first channel.
 * Incorporate ideas for reducing turbulence from the inlet pipe 
