@@ -30,8 +30,8 @@
 | 10/30 |We |  [Floc Filtration](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8e17e2e2-fd55-41e0-9e49-aaf6010ab454)|[Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | |
 | 11/01 |Fr |  [Floc Filtration](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2965ada3-e8b0-499c-8210-aaf8010c9d0e)||[Sedimentation](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Sed_DC.ipynb) |
 | 11/04 |Mo |  [Floc Filtration](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e044b8dd-3a5c-4d36-a7de-aafb011b5771)|||
-| 11/06 |We |  [Floc Filtration](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | |||
-| 11/08 |Fr |  Prelim 2 Review | ||[Filtration](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Fi_DC.ipynb) |
+| 11/06 |We |  [Floc Filtration](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=711d589a-bf7d-41d7-a332-aafd011b65ce)|||
+| 11/08 |Fr |  Floc Filtration | ||[Filtration](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Fi_DC.ipynb) |
 | 11/11 |Mo |  Break | |||
 | 11/13 |We |  [Manifolds](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Manifolds.pptx) | |||
 | 11/15 |Fr |  [Manifolds](https://github.com/AguaClara/CEE4520/raw/master/Lectures/In%20Class/Manifolds.pptx) | ||[Prelim 2 due](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master?Prelims/Prelim2-2019.ipynb) |
