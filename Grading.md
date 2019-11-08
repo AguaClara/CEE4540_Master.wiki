@@ -3,7 +3,7 @@
 |---|---|
 | Prelim 1 | 20% |
 | Prelim 2 | 20% |
-| Attendance | 10% |
+| Quizzes | 10% |
 | [Design Challenges](https://github.com/AguaClara/CEE4540_DC/wiki/Design-Challenges) | 25% |
 | Design Project | 25% |
 
