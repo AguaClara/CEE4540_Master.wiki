@@ -31,8 +31,8 @@
 | 11/01 |Fr |  [Floc Filtration](https://github.com/monroews/CEE4520Lectures/raw/master/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2965ada3-e8b0-499c-8210-aaf8010c9d0e)||[Sedimentation](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Sed_DC.ipynb) |
 | 11/04 |Mo |  [Floc Filtration](https://github.com/monroews/CEE4520Lectures/raw/master/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e044b8dd-3a5c-4d36-a7de-aafb011b5771)|||
 | 11/06 |We |  [Floc Filtration](https://github.com/monroews/CEE4520Lectures/raw/master/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=711d589a-bf7d-41d7-a332-aafd011b65ce)|||
-| 11/08 |Fr |  Floc Filtration | ||[Filtration](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Fi_DC.ipynb) |
-| 11/11 |Mo |  Prelim 2 Review | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=28474511-104d-42f8-a938-aaff011d9225)|||
+| 11/08 |Fr |  [Floc Filtration](https://github.com/monroews/CEE4520Lectures/raw/master/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=28474511-104d-42f8-a938-aaff011d9225)||[Filtration](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Fi_DC.ipynb) |
+| 11/11 |Mo |  [Prelim 2 Review](https://github.com/monroews/CEE4520Lectures/raw/master/Prelim%202%20Review.pptx) | [Video]()|||
 | 11/13 |We |  [Manifolds](https://github.com/monroews/CEE4520Lectures/raw/master/Manifolds.pptx) | |||
 | 11/15 |Fr |  [Manifolds](https://github.com/monroews/CEE4520Lectures/raw/master/Manifolds.pptx) | ||[Prelim 2 due](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master?Prelims/Prelim2-2019.ipynb) |
 | 11/18 |Mo |  [Manifolds](https://github.com/monroews/CEE4520Lectures/raw/master/Manifolds.pptx) | |||
