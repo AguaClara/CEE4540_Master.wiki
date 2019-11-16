@@ -34,7 +34,7 @@
 | 11/08 |Fr |  [Floc Filtration](https://github.com/monroews/CEE4520Lectures/raw/master/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=28474511-104d-42f8-a938-aaff011d9225)||[Filtration](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/DC/Fi_DC.ipynb) |
 | 11/11 |Mo |  [Prelim 2 Review](https://github.com/monroews/CEE4520Lectures/raw/master/Prelim%202%20Review.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0450d58b-6a6b-43e5-abb7-ab02011cb949)|||
 | 11/13 |We |  [Floc Filtration](https://github.com/monroews/CEE4520Lectures/raw/master/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6ce7b295-dacc-4fa3-8f98-ab04011d6e72)|||
-| 11/15 |Fr |  [Manifolds](https://github.com/monroews/CEE4520Lectures/raw/master/Manifolds.pptx) | ||[Prelim 2 due](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim_2_2019.ipynb) |
+| 11/15 |Fr |  [Floc Filtration](https://github.com/monroews/CEE4520Lectures/raw/master/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1daad2c5-7d44-494e-98e4-ab06011e04fc)||[Prelim 2 due](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim_2_2019.ipynb) |
 | 11/18 |Mo |  [Manifolds](https://github.com/monroews/CEE4520Lectures/raw/master/Manifolds.pptx) | |||
 | 11/20 |We |  [Manifolds](https://github.com/monroews/CEE4520Lectures/raw/master/Manifolds.pptx) | |||
 | 11/22 |Fr |  [Disinfection](https://github.com/monroews/CEE4520Lectures/raw/master/Disinfection.pptx) | ||[Draft Report](https://github.com/AguaClara/CEE4520/wiki/Design-Project#draft-report) |
