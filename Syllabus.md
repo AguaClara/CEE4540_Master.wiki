@@ -37,8 +37,8 @@
 | 11/15 |Fr |  [Floc Filtration](https://github.com/monroews/CEE4520Lectures/raw/master/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1daad2c5-7d44-494e-98e4-ab06011e04fc)||[Prelim 2 due](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim_2_2019.ipynb) |
 | 11/18 |Mo |  [Manifolds](https://github.com/monroews/CEE4520Lectures/raw/master/Manifolds.pptx) | |||
 | 11/20 |We |  [Manifolds](https://github.com/monroews/CEE4520Lectures/raw/master/Manifolds.pptx) | |||
-| 11/22 |Fr |  [Disinfection](https://github.com/monroews/CEE4520Lectures/raw/master/Disinfection.pptx) | ||[Draft Report](https://github.com/AguaClara/CEE4520/wiki/Design-Project#draft-report) |
-| 11/25 |Mo |  Design Reflections | |||
+| 11/22 |Fr |  [Disinfection](https://github.com/monroews/CEE4520Lectures/raw/master/Disinfection.pptx) | |||
+| 11/25 |Mo |  Design Reflections | ||[Draft Report (Tuesday 11 pm)](https://github.com/AguaClara/CEE4520/wiki/Design-Project#draft-report) |
 | 11/27 |We |  Break | |||
 | 11/29 |Fr |  Break | |||
 | 12/02 |Mo |  [Disinfection](https://github.com/monroews/CEE4520Lectures/raw/master/Disinfection.pptx) | |||
