@@ -37,12 +37,12 @@
 | 11/15 |Fr |  [Floc Filtration](https://github.com/monroews/CEE4520Lectures/raw/master/Floc%20Filtration.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1daad2c5-7d44-494e-98e4-ab06011e04fc)||[Prelim 2 due](https://colab.research.google.com/github/aguaclara/CEE4520/blob/master/Prelims/Prelim_2_2019.ipynb) |
 | 11/18 |Mo |  [Manifolds](https://github.com/monroews/CEE4520Lectures/raw/master/Manifolds.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=60ec2a98-f2af-4d5e-a47c-ab09011b8e73)|||
 | 11/20 |We |  [Manifolds](https://github.com/monroews/CEE4520Lectures/raw/master/Manifolds.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=58f09abe-689d-4039-8b02-ab0b011ce04f)|||
-| 11/22 |Fr |  [Manifolds](https://github.com/monroews/CEE4520Lectures/raw/master/Manifolds.pptx) | |||
-| 11/25 |Mo |  Design Reflections | ||[Draft Report (Tuesday 11 pm)](https://github.com/AguaClara/CEE4520/wiki/Design-Project#draft-report) |
+| 11/22 |Fr |  [Manifolds](https://github.com/monroews/CEE4520Lectures/raw/master/Manifolds.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=576fed82-29ef-4506-ae0a-ab0d011bd04d)|||
+| 11/25 |Mo |  [Public Health](https://github.com/monroews/CEE4520Lectures/raw/master/Public%20Health.pptm) | ||[Draft Report (Tuesday 11 pm)](https://github.com/AguaClara/CEE4520/wiki/Design-Project#draft-report) |
 | 11/27 |We |  Break | |||
 | 11/29 |Fr |  Break | |||
-| 12/02 |Mo |  [Disinfection](https://github.com/monroews/CEE4520Lectures/raw/master/Disinfection.pptx) | |||
-| 12/04 |We |  [Public Health](https://github.com/monroews/CEE4520Lectures/raw/master/Public%20Health.pptx) | |||
-| 12/06 |Fr |  [Public Health](https://github.com/monroews/CEE4520Lectures/raw/master/Public%20Health.pptx) | |||
+| 12/02 |Mo |  [Public Health](https://github.com/monroews/CEE4520Lectures/raw/master/Public%20Health.pptm) | |||
+| 12/04 |We |  [Disinfection](https://github.com/monroews/CEE4520Lectures/raw/master/Disinfection.pptx) | |||
+| 12/06 |Fr |  [Disinfection](https://github.com/monroews/CEE4520Lectures/raw/master/Disinfection.pptx) | |||
 | 12/09 |Mo |  [Last Lecture](https://github.com/monroews/CEE4520Lectures/raw/master/Last%20Lecture.pptx) | ||[Final Team Evaluation](https://docs.google.com/forms/d/e/1FAIpQLSdUS-qMJcaVEQdXQbXKtAfJaP9PvZUntjIWWe838UcqzRaKIw/viewform) |
 | 12/18 |We |  Final Presentations (11:30-2:00 pm in 162) | ||[Final Report due](https://github.com/AguaClara/CEE4520/wiki/Design-Project#final-report) |
