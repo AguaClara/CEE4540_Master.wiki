@@ -41,8 +41,8 @@
 | 11/25 |Mo |  [Public Health](https://github.com/monroews/CEE4520Lectures/raw/master/Public%20Health.pptm) | ||[Draft Report (Tuesday 11 pm)](https://github.com/AguaClara/CEE4520/wiki/Design-Project#draft-report) |
 | 11/27 |We |  Break | |||
 | 11/29 |Fr |  Break | |||
-| 12/02 |Mo |  [Public Health](https://github.com/monroews/CEE4520Lectures/raw/master/Public%20Health.pptm) | |||
-| 12/04 |We |  [Disinfection](https://github.com/monroews/CEE4520Lectures/raw/master/Disinfection.pptx) | |||
+| 12/02 |Mo |  Snow! | |||
+| 12/04 |We |  [Disinfection](https://github.com/monroews/CEE4520Lectures/raw/master/Disinfection.pptx) | [Video](https://cornell.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2e9ea637-8860-4cb8-828f-ab19011e4779)|||
 | 12/06 |Fr |  [Disinfection](https://github.com/monroews/CEE4520Lectures/raw/master/Disinfection.pptx) | |||
 | 12/09 |Mo |  [Last Lecture](https://github.com/monroews/CEE4520Lectures/raw/master/Last%20Lecture.pptx) | ||[Final Team Evaluation](https://docs.google.com/forms/d/e/1FAIpQLSdUS-qMJcaVEQdXQbXKtAfJaP9PvZUntjIWWe838UcqzRaKIw/viewform) |
 | 12/18 |We |  Final Presentations (11:30-2:00 pm in 162) | ||[Final Report due](https://github.com/AguaClara/CEE4520/wiki/Design-Project#final-report) |
