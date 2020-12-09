@@ -1,4 +1,4 @@
-# Sustainable Safe Water on Tap ([webcast](https://cornell.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderQuery=%22aguaclara%22&folderID=%22f16f2fc9-ff2f-4253-86c1-5454578dc07e%22&sortColumn=1&sortAscending=false))
+# Safe Water on Tap
 
 Safe Water on Tap is a design course that emphasizes next generation drinking water treatment technologies that are robust, inexpensive, and reliable. This course develops parametric design processes based on first principles using modern computational tools (Python in Colab notebooks and Onshape). In the design project we emphasize opportunities to invent new technologies and practice design thinking to explore constraints and failure modes.
 
@@ -18,9 +18,5 @@ Upon completion of this course, students should be able to:
 
 ### Catalog Description
 This problem-centered design course focuses on major water quality challenges both nationally and internationally. Human and context driven design principles are applied to contaminants with global public health impact. We develop design algorithms from first principles whenever possible and explore novel solutions. Students work in teams to design water treatment systems using Python and open source design tools. 
-
-### Academic Integrity
-http://cuinfo.cornell.edu/aic.cfm
-
   
-![](https://raw.githubusercontent.com/AguaClara/CEE4520/master/wikiimages/Las%20Vegas.jpg)
+![](https://raw.githubusercontent.com/AguaClara/SWOT/master/wikiimages/Las%20Vegas.jpg)
