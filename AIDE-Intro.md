@@ -8,6 +8,12 @@ The AguaClara team created the AguaClara Infrastructure Design Engine (AIDE) so 
 * perform a series of design steps in FeatureScript
 * connect design results to a 3-D geometric model
 * use existing functions to connect client needs to the design of a system
+* enter inputs (shall we use overrides or have students build user interfaces?)
+* create your own function
+* access AguaClara functions
+* see the results of your calculations
+* calculate the diameter of a pipe
+
 
 # SetUp
 Set up your Onshape workspace so that you have access to the following custom features created by AguaClara. Copy the url and paste it into the search box to quickly find each feature.
