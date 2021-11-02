@@ -18,4 +18,9 @@ Set up your Onshape workspace so that you have access to the following custom fe
   1. Debug part numbers (cad.onshape.com/documents/7a761c68d676ecc96febcf73)
   1. Volume-based PN (cad.onshape.com/documents/ffb530284922b4be381789f6)
 
+# Connect an equation to a drawing
+The 
 
+# Hydraulic calculations
+AguaClara has added a limited number of hydraulic related functions in FeatureScript in [AguaClara Core FS](https://cad.onshape.com/documents/6750b53736b16374e515f93d/w/e1f0d6546c0ebff38956e2f7/e/397556f7ec0f2b14bcbdc049). The most commonly used functions for this course are in the tabs headloss and physical chemistry. The pipe design equations that work for both laminar and turbulent flow regimes are  found in those two tabs. For example the function `[flowPipe](https://cad.onshape.com/documents/6750b53736b16374e515f93d/w/e1f0d6546c0ebff38956e2f7/e/397556f7ec0f2b14bcbdc049)(diam, headLoss, length, nu, roughness, kMinor)` will calculate the flow rate in a given pipe given the available energy (headLoss). The companion function to calculate the minimum required pipe diameter given a desired flow rate is `diamPipe(flowRate, headLoss, length, nu, pipeRough, kMinor)`. The actual head loss given a pipe and a flow rate is `pipeHeadloss(flowRate, diam, length, nu, pipeRough, kMinor)`.
+The density and viscosity of water are available as functions of temperature in the physical chemistry tab.
