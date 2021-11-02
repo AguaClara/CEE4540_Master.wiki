@@ -1,12 +1,13 @@
+The AguaClara team created the AguaClara Infrastructure Design Engine (AIDE) so that they can provide customized designs of drinking water treatment plants for implementation partners. 
 # Assignment logistics
 * Do all of the steps of this assignment yourself
 * Collaborate with your classmates and TA to learn and complete all of these steps efficiently
 
 
 # You will learn how to
-* use existing functions to connect client needs to the design of a system  
 * perform a series of design steps in FeatureScript
 * connect design results to a 3-D geometric model
+* use existing functions to connect client needs to the design of a system
 
 # SetUp
 Set up your Onshape workspace so that you have access to the following custom features created by AguaClara. Copy the url and paste it into the search box to quickly find each feature.
@@ -17,10 +18,24 @@ Set up your Onshape workspace so that you have access to the following custom fe
   1. Print Design Output (cad.onshape.com/documents/1802d3650943f2f88dc71465/w/ebc2a3a6e448d0f0b507a162/e/448f18ee3bfb6b45097a393c)
   1. Debug part numbers (cad.onshape.com/documents/7a761c68d676ecc96febcf73)
   1. Volume-based PN (cad.onshape.com/documents/ffb530284922b4be381789f6)
+When you have completed these steps all of these features should show up in your custom feature menu.
 
-# Connect an equation to a drawing
-The 
+# Connect an equation to a drawing and use units
+Engineering design calculations should always be done using software tools that support units. Units provide an import check on all calculations and using units ensures that the we don't burn up our spacecraft because of a failure to use the right units in an equation. In Onshape all of our calculations include units. Unfortunately there is a limitation on how we pass parameters from one component to another component as we create complex designs with multiple components. To get around this limitation we have adopted a strict [variable naming convention](https://cad.onshape.com/documents/1802d3650943f2f88dc71465/w/ebc2a3a6e448d0f0b507a162/e/01a1b71c31e40e75ac317063) so that we know what units a variable has just from looking at its name. Here are a couple examples of variable names, their units [] and an evaluation of whether or not they meet our requirements.
+* myFavorityDimensionIsL [meter] YES!
+* V_MAX [oops] NO! subscripts must be lower case - should be V_max
+* riverQ [m^3/s] YES!
+* riverQm [L/s] YES! The m really means milli (m^3/s) which is the same as L/s.
 
-# Hydraulic calculations
-AguaClara has added a limited number of hydraulic related functions in FeatureScript in [AguaClara Core FS](https://cad.onshape.com/documents/6750b53736b16374e515f93d/w/e1f0d6546c0ebff38956e2f7/e/397556f7ec0f2b14bcbdc049). The most commonly used functions for this course are in the tabs headloss and physical chemistry. The pipe design equations that work for both laminar and turbulent flow regimes are  found in those two tabs. For example the function `[flowPipe](https://cad.onshape.com/documents/6750b53736b16374e515f93d/w/e1f0d6546c0ebff38956e2f7/e/397556f7ec0f2b14bcbdc049)(diam, headLoss, length, nu, roughness, kMinor)` will calculate the flow rate in a given pipe given the available energy (headLoss). The companion function to calculate the minimum required pipe diameter given a desired flow rate is `diamPipe(flowRate, headLoss, length, nu, pipeRough, kMinor)`. The actual head loss given a pipe and a flow rate is `pipeHeadloss(flowRate, diam, length, nu, pipeRough, kMinor)`.
+
+
+  
+
+# Hydraulic functions
+AguaClara has added a limited number of hydraulic related functions in FeatureScript in [AguaClara Core FS](https://cad.onshape.com/documents/6750b53736b16374e515f93d/w/e1f0d6546c0ebff38956e2f7/e/397556f7ec0f2b14bcbdc049). The most commonly used functions for this course are in the tabs headloss and physical chemistry. The pipe design equations that work for both laminar and turbulent flow regimes are  found in those two tabs. For example the function 
+`[flowPipe](https://cad.onshape.com/documents/6750b53736b16374e515f93d/w/e1f0d6546c0ebff38956e2f7/e/397556f7ec0f2b14bcbdc049)(diam, headLoss, length, nu, roughness, kMinor)` 
+will calculate the flow rate in a given pipe given the available energy (headLoss). The companion function to calculate the minimum required pipe diameter given a desired flow rate is 
+`diamPipe(flowRate, headLoss, length, nu, pipeRough, kMinor)`
+The actual head loss given a pipe and a flow rate is 
+`pipeHeadloss(flowRate, diam, length, nu, pipeRough, kMinor)`
 The density and viscosity of water are available as functions of temperature in the physical chemistry tab.
