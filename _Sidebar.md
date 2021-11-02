@@ -3,7 +3,6 @@
 * [AguaClara Textbook](https://aguaclara.github.io/Textbook/)
 * [[Instructor]]
 * [[TAs]]
-* [[Grading]]
 * [[Team Expectations|Team-Expectations]]
 
 ## [[Design Challenges|Design-Challenges]]
