@@ -1,13 +1,17 @@
 ## [[Home]]
+* [[Syllabus]]
 * [AguaClara Textbook](https://aguaclara.github.io/Textbook/)
 * [[Instructor]]
 * [[TAs]]
 * [[Grading]]
 * [[Team Expectations|Team-Expectations]]
 
-## [[Syllabus]]
-* [[Design Challenges|Design-Challenges]]
-  * [[Design Thinking]]
+## [[Design Challenges|Design-Challenges]]
+* [[Part Studios|Part-Studios]]
+* [[AIDE Intro|AIDE-Intro]]
+
+
+  
 * [[Design Project]]
   * [[Ideas]]
   * [Examples](https://github.com/AguaClara/CEE4520/tree/master/Previous_Final_Projects)
@@ -15,6 +19,7 @@
 * [[Prelims]]
 
 ## [[Resources]]
+* [[Design Thinking]]
 * [Python, Github, Markdown](https://aguaclara.github.io/aguaclara_tutorial/index.html)
 * [High performing teams](https://github.com/monroews/CEE4530/wiki/High-performing-teams)
 * [[Bad Bugs|Bad-Bugs]]
