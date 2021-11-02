@@ -10,13 +10,11 @@
 * [[Part Studios|Part-Studios]]
 * [[AIDE Intro|AIDE-Intro]]
 
+## [[Design Project]]
+* [[Ideas]]
+* [Examples](https://github.com/AguaClara/CEE4520/tree/master/Previous_Final_Projects)
 
-  
-* [[Design Project]]
-  * [[Ideas]]
-  * [Examples](https://github.com/AguaClara/CEE4520/tree/master/Previous_Final_Projects)
-
-* [[Prelims]]
+## [[Prelims]]
 
 ## [[Resources]]
 * [[Design Thinking]]
