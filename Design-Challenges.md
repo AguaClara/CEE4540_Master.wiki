@@ -1,9 +1,9 @@
-# Design Challenge Guidelines 2021
-Teams of three or four people will be assigned. Teams hand in one draft on Tuesdays with the goal to be at least half way done with the assignment. No partial credit will be given for the drafts, only full credit for attempting each problem will be awarded. There will be team evaluation opportunities at the midterm and end of the semester. Consider using Github to collaborate within your team.
+# Design Challenge Guidelines 2022
+Teams of three or four people will be assigned. Teams hand in one draft on Tuesdays with the goal to be at least half way done with the assignment. No partial credit will be given for the drafts, only full credit for attempting each problem will be awarded. There will be team evaluation opportunities at the midterm and end of the semester.
 
-The design challenges are available as Jupyter Notebooks that can be opened by Colab.
+The design challenges are available as Onshape templates.
 
-## Open the design challenge in Google Colab
+## Open the design challenge in Onshape
 * Find the design challenge on the course [[syllabus]].
 * Select the design challenge (in this case [Python](https://colab.research.google.com/github/aguaclara/swot/blob/master/DC/Python_DC.ipynb)) 
 
@@ -11,20 +11,16 @@ The design challenges are available as Jupyter Notebooks that can be opened by C
 Now you have the Design Challenge in Colab where you can begin to go through the challenge step by step.
 
 ## Submission Logistics
-The drafts of the Design Challenges must be uploaded to Canvas (CONFIRM THIS!!!!!!!!!!!)
-All Final Design Challenge submissions must be submitted to Canvas by 11:59 pm by Friday during the week listed (see the Syllabus page)
+* create a version (called Draft or Final) of the Onshape document
+* share the document with the team SWOT TA.
+
 Late submissions will only be accepted after prior arrangement with a TA. 15% will be deducted for each day after the submission deadline. Late submissions will not be accepted after solutions have been posted. Extensions with no late penalty can be arranged under special circumstances; just talk to the TAs and/or Monroe.
 
 ## Follow these guidelines when submitting Design Challenges
-* List the names of the team members that actively participated in the Design Challenge (or Design Challenge Draft) at the top of the notebook. 
-* There should be weekly rotations of who is in charge of compiling Design Challenges. List the person who is leading compilation at the top of the notebook.
+* List the names of the team members that actively participated in the Design Challenge (or Design Challenge Draft) at the top of the FeatureScript code (under the import section) in the Feature Studio. 
+* There should be weekly rotations of who is in charge of compiling Design Challenges. Name the person who is leading compilation beneath the list of team members.
 * Review your Design Challenge to ensure that it is well organized, documented, and easy to follow.
 * Include sufficient detail so that one of your classmates could follow your steps.
-* Define functions that you plan to use in Python and then use function calls to use them.
-* When submitting Design Challenges, download the Design Challenge as a notebook (.ipynb file). Name the file "team_name_DC_name_version" where "team_name" is the name of your team, "DC_name" is the name of the design challenge, and "version" is either "Draft" or "Final". Example: Sssssnakes_DC_Python_Tutorial_Draft.ipynb or Sssssnakes_DC_Python_Tutorial_Final.ipynb
-* On-campus should submit assignments on Canvas. 
-
-
 
 
 ## Design Challenges
