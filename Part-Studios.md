@@ -1,1 +1,11 @@
-Use a learning pathway
+# Learning Objectives
+* become familiar with documents, collaboration, versions and Part Studios in Onshape
+
+Onshape courses
+* [Navigating Onshape](https://learn.onshape.com/courses/fundamentals-navigating-onshape)
+* [Sketching](https://learn.onshape.com/courses/fundamentals-sketching)
+* [Part Design Using Part Studios](https://learn.onshape.com/courses/fundamentals-part-design-using-part-studios)
+* [Multi-Part Part Studios](https://learn.onshape.com/courses/fundamentals-multi-part-part-studios)
+* [Document History and Versions](https://learn.onshape.com/courses/fundamentals-document-history-and-versions)
+  * Skim this one. Note that we will not be using assemblies for our designs
+* [Branching and Merging](https://learn.onshape.com/courses/fundamentals-branching-and-merging)
