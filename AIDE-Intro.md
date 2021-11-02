@@ -9,6 +9,12 @@
 * connect design results to a 3-D geometric model
 
 # Tasks
-1. set up your Onshape workspace so that you have access to the following custom features created by AguaClara
-![](add_custom_features.png)
-  * 
+1. set up your Onshape workspace so that you have access to the following custom features created by AguaClara. Copy the url and paste it into the search box to quickly find each feature.
+![](https://raw.githubusercontent.com/AguaClara/SWOT/master/wikiimages/add_custom_features.png)
+  * Pipeline (cad.onshape.com/documents/89bad90758e5bb705cfe2c7f)
+  * Pipe Hole (cad.onshape.com/documents/c35baaea9a3ba0044a66bc94)
+  * Print Design Output (https://cad.onshape.com/documents/1802d3650943f2f88dc71465/w/ebc2a3a6e448d0f0b507a162/e/448f18ee3bfb6b45097a393c)
+  * Debug part numbers (https://cad.onshape.com/documents/7a761c68d676ecc96febcf73)
+  * Volume-based PN (cad.onshape.com/documents/ffb530284922b4be381789f6)
+
+
