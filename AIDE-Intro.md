@@ -20,14 +20,16 @@ Set up your Onshape workspace so that you have access to the following custom fe
   1. Volume-based PN (cad.onshape.com/documents/ffb530284922b4be381789f6)
 When you have completed these steps all of these features should show up in your custom feature menu.
 
-# Connect an equation to a drawing and use units
+# Units in AIDE
 Engineering design calculations should always be done using software tools that support units. Units provide an import check on all calculations and using units ensures that the we don't burn up our spacecraft because of a failure to use the right units in an equation. In Onshape all of our calculations include units. Unfortunately there is a limitation on how we pass parameters from one component to another component as we create complex designs with multiple components. To get around this limitation we have adopted a strict [variable naming convention](https://cad.onshape.com/documents/1802d3650943f2f88dc71465/w/ebc2a3a6e448d0f0b507a162/e/01a1b71c31e40e75ac317063) so that we know what units a variable has just from looking at its name. Here are a couple examples of variable names, their units [] and an evaluation of whether or not they meet our requirements.
 * myFavorityDimensionIsL [meter] YES!
 * V_MAX [oops] NO! subscripts must be lower case - should be V_max
-* riverQ [m^3/s] YES!
+* riverQ [meter^3/s] YES!
 * riverQm [L/s] YES! The m really means milli (m^3/s) which is the same as L/s.
+* pipeWallS [meter] YES! This is the Space between a pipe and a wall
+* portB [meter] YES! The center to center to center distance between ports
 
-
+# Connect an equation to a drawing
 
   
 
