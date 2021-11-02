@@ -5,7 +5,7 @@ The design challenges are available as Onshape templates.
 
 ## Open the design challenge in Onshape
 * Find the design challenge on the course [[syllabus]].
-* Select the design challenge (first assignment is [[Part-Studio]] 
+* Select the design challenge (first assignment is [[Part-Studios]] 
 
 ## Start the Design Challenge!
 Now you have the Design Challenge in Colab where you can begin to go through the challenge step by step.
