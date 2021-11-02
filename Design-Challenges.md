@@ -5,7 +5,7 @@ The design challenges are available as Onshape templates.
 
 ## Open the design challenge in Onshape
 * Find the design challenge on the course [[syllabus]].
-* Select the design challenge (in this case [Python](https://colab.research.google.com/github/aguaclara/swot/blob/master/DC/Python_DC.ipynb)) 
+* Select the design challenge (first assignment is [Part-Studio](https://colab.research.google.com/github/aguaclara/swot/blob/master/DC/Python_DC.ipynb)) 
 
 ## Start the Design Challenge!
 Now you have the Design Challenge in Colab where you can begin to go through the challenge step by step.
