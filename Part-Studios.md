@@ -1,3 +1,8 @@
+# Assignment logistics
+No drafts required for these short Onshape assignments.
+Do the assignment individually with the Onshape course in one window and your own Onshape document in a second window.
+Share each completed course with the SWOT TA.
+
 # Learning Objectives
 * become familiar with documents, collaboration, versions and Part Studios in Onshape
 
