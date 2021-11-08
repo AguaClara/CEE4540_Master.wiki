@@ -7,7 +7,7 @@
 
 ## [[Design Challenges|Design-Challenges]]
 * [[Part Studios|Part-Studios]]
-* [[AIDE Intro|AIDE-Intro]]
+* [[Entrance Tank|Entrance-Tank]]
 * [[Flow Control|Flow-Control]]
 * [[Flocculation]]
 * [[Sedimentation]]
