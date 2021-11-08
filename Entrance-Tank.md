@@ -48,6 +48,15 @@ The actual head loss given a pipe and a flow rate is
 `pipeHeadloss(flowRate, diam, length, nu, pipeRough, kMinor)`
 The density and viscosity of water are available as functions of temperature in the physical chemistry tab.
 
-#Entrance Tank Design
+# Entrance Tank Design
+An AguaClara entrance tank performs the following functions:
+1. removes trash with a trash rack (leaves, twigs, litter) to prevent clogging of the inlet diffusers in the sedimentation tank
+1. removes grit by sedimentation
+1. dumps water that exceeds the design flowrate of the plant
+1. measures the flow into the plant
+1. water level in the entrance tank is used to set the flow of coagulant and chlorine.
+1. coagulant is injected at the outlet of the entrance tank
+
+For this design challenge we will 
 
 ## Connect an equation to a drawing
