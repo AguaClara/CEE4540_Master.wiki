@@ -8,6 +8,11 @@
 ## [[Design Challenges|Design-Challenges]]
 * [[Part Studios|Part-Studios]]
 * [[AIDE Intro|AIDE-Intro]]
+* [[Flow Control|Flow-Control]]
+* [[Flocculation]]
+* [[Sedimentation]]
+* [[Filtration]]
+
 
 ## [[Design Project]]
 * [[Ideas]]
