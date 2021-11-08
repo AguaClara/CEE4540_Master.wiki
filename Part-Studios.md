@@ -3,7 +3,11 @@ Do the assignment individually with the Onshape course in one window and your ow
 Share each completed document (CHECK THIS REQUIREMENT) that you create for each tutorial with the SWOT TA.
 
 # Learning Objectives
-* become familiar with documents, collaboration, versions and Part Studios in Onshape
+As you complete these tutorials you will gain the skills to begin using Onshape to create designs. You will learn about
+* documents
+* collaboration
+* versions
+* Part Studios 
 
 # Onshape courses
 * [Navigating Onshape](https://learn.onshape.com/courses/fundamentals-navigating-onshape)
