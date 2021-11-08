@@ -1,4 +1,4 @@
-| Date |Day | Lecture Topic | ![Panopto video](https://github.com/AguaClara/SWOT/blob/master/Panopto.PNG)|Readings | Assignments |
+| Date |Day | Lecture Topic | ![Panopto video](https://github.com/AguaClara/SWOT/blob/master/Panopto.png)|Readings | Assignments |
 | ---|---|---|---|---|---|
 | 01/11 |Tu |  [Introduction](https://github.com/monroews/SWOTLectures/raw/master/Introduction.pptx) | |[Introduction](https://aguaclara.github.io/Textbook/Introduction/Introduction.html#a-different-kind-of-textbook) | [start Onshape tutorials](https://github.com/AguaClara/SWOT/wiki/Part-Studios) |
 | 01/13 |Th |  [State of the Planet](https://github.com/monroews/SWOTLectures/raw/master/State%20of%20the%20Planet.pptx) | |[Global Context](https://aguaclara.github.io/Textbook/Introduction/Introduction.html#the-global-context-for-drinking-water-treatment) | [Initial Survey](https://docs.google.com/forms/d/e/1FAIpQLSe89U6SGYhCLpW2hYA00jSl9Z7wIRVoW_ETu97r2iqeOIQe8w/viewform) |
