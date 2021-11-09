@@ -57,7 +57,7 @@ An AguaClara entrance tank performs the following functions:
 1. water level in the entrance tank is used to set the flow of coagulant and chlorine.
 1. coagulant is injected at the outlet of the entrance tank
 
-For this design challenge we will do a simplified design to remove grit, dump excess water, and measure the plant flow rate.
+For this design challenge we will do a simplified design to remove grit, dump excess water, and measure the plant flow rate. For each step in the design process print your answer as a complete sentence as demonstrated for the first question.
 
 
 ## Connect an equation to a drawing
