@@ -3,20 +3,18 @@ The AguaClara Reach is creating the AguaClara Infrastructure Design Engine (AIDE
 This design challenge is to create a slightly simplified version of an [entrance tank](https://cad.onshape.com/documents/90e106377fd0bc25af081c88) for a water treatment plant.
 
 # Assignment logistics
-* Do all of the steps of this assignment yourself
+* The ideal learning method is to do all of the steps of this assignment yourself while working with your teammates to help each other quickly learn the steps.
 * Collaborate with your classmates and TA to learn and complete all of these steps efficiently
+* Work together to polish one of the documents that you and your teammates have created for submission.
 
 
 # You will learn how to
 * perform a series of design steps in FeatureScript
 * connect design results to a 3-D geometric model
 * use existing functions to connect client needs to the design of a system
-* enter inputs (shall we use overrides or have students build user interfaces?)
-* create your own function
-* access AguaClara functions
-* see the results of your calculations
-* calculate the diameter of a pipe
-
+* enter params that set minimum, default, and maximum values for inputs
+* access AguaClara functions to calculate the diameter of a pipe
+* see the results of your calculations in the variable table and in a 3-D model of the entrance tank
 
 # SetUp
 Set up your Onshape workspace so that you have access to the following custom features created by AguaClara. Copy the document path below and paste it into the search box for adding custom features to quickly find each feature.
