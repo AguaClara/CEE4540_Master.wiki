@@ -19,16 +19,22 @@ This design challenge is to create a slightly simplified version of an entrance 
 
 
 # SetUp
-Set up your Onshape workspace so that you have access to the following custom features created by AguaClara. Copy the url and paste it into the search box to quickly find each feature.
+Set up your Onshape workspace so that you have access to the following custom features created by AguaClara. Copy the document path below and paste it into the search box for adding custom features to quickly find each feature.
 ![](https://raw.githubusercontent.com/AguaClara/SWOT/master/wikiimages/add_custom_features.png)
   1. Pipeline (cad.onshape.com/documents/89bad90758e5bb705cfe2c7f)
   1. Pipe Hole (cad.onshape.com/documents/c35baaea9a3ba0044a66bc94)
   1. Civil Tank (cad.onshape.com/documents/c0af0d6b5703e7a8fb53f53f)
-  1. Overflow Pipe (https://cad.onshape.com/documents/50136809eb4dab5feb113036)
+  1. Overflow Pipe (cad.onshape.com/documents/50136809eb4dab5feb113036)
   1. Print Design Output (cad.onshape.com/documents/1802d3650943f2f88dc71465)
   1. Debug part numbers (cad.onshape.com/documents/7a761c68d676ecc96febcf73)
   1. Volume-based PN (cad.onshape.com/documents/ffb530284922b4be381789f6)
 When you have completed these steps all of these features should show up in your custom feature menu.
+
+# AIDE Feature Studios
+The Feature Studio is where we can do the calculations for the design of the parts that we are making in the Part Studio. AIDE Feature Studios have 3 main sections. 
+* Tree - where we define the function calls (designers) and input parameters (params) required for the design. In more complex designs the Tree is also used to define the connections with parts that are children or subcomponents.
+* Designer - where we calculate the dimensions of the part we are designing. The variables that we define are all part of the design map and can be accessed as design.varName. Thus the length of a part would be defined as design.L.
+* Feature - this is the code that inserts the results of our calculations (the design map) into the part studio. This feature is inserted as the very first feature in the part studio so that all of the subsequent features have access to the  variables in the design map.
 
 # Units in AIDE
 Engineering design calculations should always be done using software tools that support units. Units provide an import check on all calculations and using units ensures that the we don't burn up our spacecraft because of a failure to use the right units in an equation. In Onshape all of our calculations include units. Unfortunately there is a limitation on how we pass parameters from one component to another component as we create complex designs with multiple components. To get around this limitation we have adopted a strict [variable naming convention](https://cad.onshape.com/documents/1802d3650943f2f88dc71465/w/ebc2a3a6e448d0f0b507a162/e/01a1b71c31e40e75ac317063) so that we know what units a variable has just from looking at its name. Here are a couple examples of variable names, their units [] and an evaluation of whether or not they meet our requirements.
