@@ -101,8 +101,11 @@ The resulting tank should look like this!
 ![iso](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankiso.png)
 
 All of the parts we are using for design come from a database that includes costs. To view this information, add the bill of materials and cut list custom tables by clicking on custom tables and then selecting Add custom tables.
-![location](https://github.com/AguaClara/SWOT/blob/master/wikiimages/add_custom_features.png)
+![add custom features](https://github.com/AguaClara/SWOT/blob/master/wikiimages/add_custom_features.png)
 
-search for this document in the dialog box. 
-https://cad.onshape.com/documents/7a761c68d676ecc96febcf73/w/0b13fd6493d5ef6349a1b34c/e/5bdf4daaae67b0f1684af4f1
+Search for this document in the dialog box. 
+cad.onshape.com/documents/7a761c68d676ecc96febcf73
+
+Select BOM and that should then select both the Bill of Materials and the Cut List.
+![BOM](https://github.com/AguaClara/SWOT/blob/master/wikiimages/add_BOM.png)
 
