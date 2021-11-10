@@ -56,7 +56,7 @@ The density and viscosity of water are available as functions of temperature in 
 An AguaClara entrance tank performs the following functions:
 1. removes trash with a trash rack (leaves, twigs, litter) to prevent clogging of the inlet diffusers in the sedimentation tank
 1. removes grit by sedimentation
-1. dumps water that exceeds the design flowrate of the plant
+1. dumps water that exceeds the design flow rate of the plant
 1. measures the flow into the plant
 1. water level in the entrance tank is used to set the flow of coagulant and chlorine.
 1. coagulant is injected at the outlet of the entrance tank
@@ -65,13 +65,11 @@ For this design challenge we will do a simplified design to remove grit, dump ex
 
 ## Feature Studio Steps
 
-Follow each step as described in the [Entrance Tank.fs](https://cad.onshape.com/documents/5eaaff1cd1322dffd8b40382/w/28c536a089d5e09fcd1fb603/e/7109c53cc1eb624274c426be)(problems 1-7).
+Follow each step as described in the [Entrance Tank.fs](https://cad.onshape.com/documents/5eaaff1cd1322dffd8b40382/w/28c536a089d5e09fcd1fb603/e/7109c53cc1eb624274c426be)(problems 1-11).
 
 Check that each line of your code works before proceeding to the next step. Monitor FeatureScript Notices to make sure no warnings or errors are being reported. The exception is that it is okay to see warnings that say...
 Entrance Tank: Warning: Required input design.Qm_max not found. Default value 0.01 meter^3 second^-1 used instead.
-FeatureScript Notices will also show your printed answers.
-
-For each step in the design process print your answer as a complete sentence as demonstrated for the first question.
+FeatureScript Notices will also show your printed answers as you are working if you select Monitoring Entrance Tank PS in the upper right of the FeatureScript window.
 
 ## Part Studio Steps
 
@@ -100,12 +98,27 @@ Selecting the option to place design in context will take the dimensions and oth
 The resulting tank should look like this!
 ![iso](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankiso.png)
 
-All of the parts we are using for design come from a database that includes costs. To view this information, add the bill of materials and cut list custom tables by clicking on custom tables and then selecting Add custom tables.
+2) All of the parts we are using for design come from a database that includes costs. To view this information, add the bill of materials and cut list custom tables by clicking on custom tables and then selecting Add custom tables.
+
 ![add custom features](https://github.com/AguaClara/SWOT/blob/master/wikiimages/add_custom_features.png)
 
 Search for this document in the dialog box. 
 cad.onshape.com/documents/7a761c68d676ecc96febcf73
 
 Select BOM and that should then select both the Bill of Materials and the Cut List.
+
 ![BOM](https://github.com/AguaClara/SWOT/blob/master/wikiimages/add_BOM.png)
+ 
+3) Add the overflow pipe to the part studio. The goal is to place the overflow pipe centered in the tank and perhaps a distance of the tank width/2 from the end of the tank. The overflow pipe origin is at the center of the pipe at the top surface of the bottom of the tank. You can select a good mate connector for the location by hovering over the bottom of the tank and then moving your mouse toward the end of the tank where you want to install the overflow pipe. 
+
+![mateAtEndOfTank](https://github.com/AguaClara/SWOT/blob/master/wikiimages/mateAtEndOfTank.png)
+
+Click on the mate connector to select it. The blue location box should now have a reference to the selected mate connector.
+![clickToEditMate](https://github.com/AguaClara/SWOT/blob/master/wikiimages/clickToEditMate.png)
+Click on the reference to the mate connector in the location box to edit the mate connector. This is a cool feature that makes it easy to move the part to exactly where you want it. In this case we want to move the overflow pipe away from the very end of the tank by a distance of W/2. Edit the Y value for the move distance as shown.
+
+![editMate](https://github.com/AguaClara/SWOT/blob/master/wikiimages/editMate.png)
+
+Now close the Mate connector dialog box and the overflow pipe should be at the correct location.
+
 
