@@ -65,7 +65,7 @@ For this design challenge we will do a simplified design to remove grit, dump ex
 
 ## Feature Studio Steps
 
-Follow each step as described in the [Entrance Tank.fs](https://cad.onshape.com/documents/5eaaff1cd1322dffd8b40382/w/28c536a089d5e09fcd1fb603/e/7109c53cc1eb624274c426be)(problems 1-11).
+Follow each step as described in the [Entrance Tank.fs](https://cad.onshape.com/documents/c42c8534f7df9f5a26608a05/w/ec0972d48da533f6fcc53d4b/e/88d39f833c6c4032b434f27b)(problems 1-11).
 
 Check that each line of your code works before proceeding to the next step. Monitor FeatureScript Notices to make sure no warnings or errors are being reported. The exception is that it is okay to see warnings that say...
 Entrance Tank: Warning: Required input design.Qm_max not found. Default value 0.01 meter^3 second^-1 used instead.
