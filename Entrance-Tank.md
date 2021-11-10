@@ -81,6 +81,7 @@ and paste it into the overrides configuration at the very top left of the Part S
 ![overrides](https://github.com/AguaClara/SWOT/blob/master/wikiimages/overrides.png)
 The warning messages in the FeatureScript Notices should all clear now that the overrides has the required inputs for the design.
 1. Insert the Civil Tank feature into the part studio and link design variables that you created in the Entrance Tank.fs to the Civil Tank
+
 ![ip](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankip.png)
 
          * Location can simply be set by clicking on the origin of the Part Studio
