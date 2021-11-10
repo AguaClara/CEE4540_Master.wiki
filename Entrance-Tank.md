@@ -134,11 +134,12 @@ You can edit the overrides to get new designs quickly. Change the flow rate to 1
 1. Why did the tank get wider? Which design constraint controls the width?
 1. Why did the tank get deeper? Which design constraint controls the depth?
 1. Why did the overflow pipe diameter change?
-Make **one** change or addition to the design. It can be anything. Here are some ideas...
+1. We could have done this assignment using pencil and paper or and Excel spreadsheet for the design and a cad program for the drawing. List as many advantages and disadvantages as you can for the Onshape AIDE design process vs Excel and a cad program.
+1. Make **one** change or addition to the design. It can be anything. Here are some ideas...
 * Add a new param for the minimum distance between the cap of the overflow pipe and the end wall of the tank and then move the overflow pipe into that new position.
 * Add a channel below the entrance tank that will collect the overflow water.
 * Replace the tank slab with hoppers so that the sediment that is captured can drain out.
 * Add a pipe representing the inlet that would dump water into the entrance tank near the overflow pipe.
 * Your idea here!
-1. We could have done this assignment using pencil and paper or and Excel spreadsheet for the design and a cad program for the drawing. List as many advantages and disadvantages as you can for the Onshape AIDE design process vs Excel and a cad program.
+
 
