@@ -84,6 +84,18 @@ The warning messages in the FeatureScript Notices should all clear now that the 
 
 * implementation partner ![ip](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankip.png)
 
-* inside wall height ![ip](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankH.png)
+* inside wall height ![H](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankH.png)
 
-         * Location can simply be set by clicking on the origin of the Part Studio
+* water depth ![HW](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankHW.png)
+
+* tank length ![L](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankL.png)
+
+* tank width ![W](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankW.png)
+
+* constants for other inputs ![constants](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankConstants.png)
+
+* Location can simply be set by clicking on the origin of the Part Studio ![location](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankLocation.png)
+
+The resulting tank should look like this!
+![iso](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankiso.png)
+
