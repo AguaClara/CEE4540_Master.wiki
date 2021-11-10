@@ -75,5 +75,8 @@ For each step in the design process print your answer as a complete sentence as 
 
 ## Part Studio Steps
 
+1. Copy the recommended overrides configuration from the FeatureScript Notices and paste it into the overrides configuration at the very top left of the Part Studio.
+![overrides](https://github.com/AguaClara/SWOT/blob/master/wikiimages/overrides.png)
+
 Insert the Civil Tank feature into the part studio. 
          * Location can simply be set by clicking on the origin of the Part Studio
