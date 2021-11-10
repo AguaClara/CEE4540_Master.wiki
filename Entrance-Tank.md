@@ -115,10 +115,30 @@ Select BOM and that should then select both the Bill of Materials and the Cut Li
 
 Click on the mate connector to select it. The blue location box should now have a reference to the selected mate connector.
 ![clickToEditMate](https://github.com/AguaClara/SWOT/blob/master/wikiimages/clickToEditMate.png)
-Click on the reference to the mate connector in the location box to edit the mate connector. This is a cool feature that makes it easy to move the part to exactly where you want it. In this case we want to move the overflow pipe away from the very end of the tank by a distance of W/2. Edit the Y value for the move distance as shown.
+Click on the reference to the mate connector in the location box to edit the mate connector. This is a cool feature that makes it easy to move the part to exactly where you want it. In this case we want to move the overflow pipe away from the very end of the tank by a distance of W/2. Enter the Y value move distance as shown.
 
 ![editMate](https://github.com/AguaClara/SWOT/blob/master/wikiimages/editMate.png)
 
 Now close the Mate connector dialog box and the overflow pipe should be at the correct location.
 
+Link the minimum temperature, flow rate, water depth, and maximum pipe SDR to params that are inputs for your design. The flow safety factor can be set to 1 and the depth safety factor set to 0 meter. The Length of pipe below bottom of the tank can be used to ensure that the pipe goes the whole way through the bottom slab. To do this we can link to the slab thickness. Given that the Civil Tank put its dimension info in the map "tank" we can access that inside the Overflow Pipe as #tank.slab.T.  You can look at the bottom of the tank and see that the pipe is trying to break through the surface. 
+
+The last step is to delete the concrete to make a hole for the overflow pipe. Use the Pipe Hole feature.
+The one trick is that you need to select both the pipe that reaches to the bottom of the slab and the coupling to define the hole. 
+
+# Play and Reflect!
+Send an email to the TA with your answers to the following questions.
+1. How much does the entrance tank cost for a 10 L/s flow rate?
+1. Which part is most expensive?
+You can edit the overrides to get new designs quickly. Change the flow rate to 100 L/s. 
+1. Why did the tank get wider? Which design constraint controls the width?
+1. Why did the tank get deeper? Which design constraint controls the depth?
+1. Why did the overflow pipe diameter change?
+Make **one** change or addition to the design. It can be anything. Here are some ideas...
+* Add a new param for the minimum distance between the cap of the overflow pipe and the end wall of the tank and then move the overflow pipe into that new position.
+* Add a channel below the entrance tank that will collect the overflow water.
+* Replace the tank slab with hoppers so that the sediment that is captured can drain out.
+* Add a pipe representing the inlet that would dump water into the entrance tank near the overflow pipe.
+* Your idea here!
+1. We could have done this assignment using pencil and paper or and Excel spreadsheet for the design and a cad program for the drawing. List as many advantages and disadvantages as you can for the Onshape AIDE design process vs Excel and a cad program.
 
