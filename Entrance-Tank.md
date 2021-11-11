@@ -47,7 +47,7 @@ Engineering design calculations should always be done using software tools that 
 # Hydraulic functions
 AguaClara has added a limited number of hydraulic related functions in FeatureScript in [AguaClara Core FS](https://cad.onshape.com/documents/6750b53736b16374e515f93d/w/e1f0d6546c0ebff38956e2f7/e/397556f7ec0f2b14bcbdc049). The most commonly used functions for this course are in the tabs headloss and physical chemistry. The pipe design equations that work for both laminar and turbulent flow regimes are  found in those two tabs. For example the function 
 
-* `[flowPipe](https://cad.onshape.com/documents/6750b53736b16374e515f93d/w/e1f0d6546c0ebff38956e2f7/e/397556f7ec0f2b14bcbdc049)(diam, headLoss, length, nu, roughness, kMinor)` 
+* [flowPipe](https://cad.onshape.com/documents/6750b53736b16374e515f93d/w/e1f0d6546c0ebff38956e2f7/e/397556f7ec0f2b14bcbdc049)(diam, headLoss, length, nu, roughness, kMinor) 
 will calculate the flow rate in a given pipe given the available energy (headLoss). 
 * The companion function to calculate the minimum required pipe diameter given a desired flow rate is 
 `diamPipe(flowRate, headLoss, length, nu, pipeRough, kMinor)`
