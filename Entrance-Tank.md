@@ -68,7 +68,7 @@ For this design challenge we will do a simplified design to remove grit and dump
 
 ## Feature Studio Steps
 
-Begin by creating a copy of the workspace of the [Entrance Tank Template](https://cad.onshape.com/documents/c42c8534f7df9f5a26608a05/w/ec0972d48da533f6fcc53d4b/e/88d39f833c6c4032b434f27b).
+Begin by creating a copy of the workspace of the [Entrance Tank Template](https://cad.onshape.com/documents/9f328e7469cf14badb5e3dc7/w/4685a40508e8c33569b72627/e/bf3d6bc51cf7511178df36b4).
 Name the file your team name Entrance Tank.
 Follow each step as described in the Entrance Tank.fs for problems 1-11.
 
