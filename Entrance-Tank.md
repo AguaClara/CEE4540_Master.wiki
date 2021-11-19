@@ -71,7 +71,9 @@ For this design challenge we will do a simplified design to remove grit and dump
 
 Begin by creating a copy of the workspace of the [Entrance Tank Template](https://cad.onshape.com/documents/9f328e7469cf14badb5e3dc7/w/4685a40508e8c33569b72627/e/bf3d6bc51cf7511178df36b4).
 Name the file your team name Entrance Tank.
-Follow each step as described in the Entrance Tank.fs for problems 1-11.
+
+### Follow each step as described in the Entrance Tank.fs for problems 1-11. 
+This is the core of the coding part of this challenge!
 
 Check that each line of your code works before proceeding to the next step. Monitor FeatureScript Notices to make sure no warnings or errors are being reported. The exception is that it is okay to see warnings that say...
 Entrance Tank: Warning: Required input design.Qm_max not found. Default value 0.01 meter^3 second^-1 used instead.
