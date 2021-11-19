@@ -73,6 +73,8 @@ Begin by creating a copy of the workspace of the [Entrance Tank Template](https:
 Name the file your team name Entrance Tank.
 
 ### Follow each step as described in the Entrance Tank.fs for problems 1-11. 
+Open the tab Entrance Tank.fs. You will see commented out blue directions for the code that you need to create.
+![](https://github.com/AguaClara/SWOT/blob/master/wikiimages/FeatureScriptSteps.png)
 This is the core of the coding part of this challenge!
 
 Check that each line of your code works before proceeding to the next step. Monitor FeatureScript Notices to make sure no warnings or errors are being reported. The exception is that it is okay to see warnings that say...
