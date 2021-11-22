@@ -67,7 +67,7 @@ An AguaClara entrance tank performs the following functions:
 
 For this design challenge we will do a simplified design to remove grit and dump excess water. 
 
-## Feature Studio Steps
+## Part 1: Feature Studio Steps
 
 Begin by creating a copy of the workspace of the [Entrance Tank Template](https://cad.onshape.com/documents/9f328e7469cf14badb5e3dc7/w/4685a40508e8c33569b72627/e/bf3d6bc51cf7511178df36b4).
 Name the file your team name Entrance Tank.
@@ -86,7 +86,7 @@ A few hints for FeatureScript
 * new variables that are part of the design map can be defined like this example: design.planViewA_min = design.Qm_max * design.captureV;
 
 
-## Part Studio Steps
+## Part 2: Part Studio Steps
 
 1. Copy the recommended overrides configuration from the FeatureScript Notices 
 ![Copy the overrides](https://github.com/AguaClara/SWOT/blob/master/wikiimages/CopyOverrides.png)
