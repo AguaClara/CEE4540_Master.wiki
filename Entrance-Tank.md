@@ -115,7 +115,7 @@ The resulting tank should look like this!
 
 2) All of the parts we are using for design come from a database that includes costs. To view this information, add the bill of materials and cut list custom tables by clicking on custom tables and then selecting Add custom tables.
 
-![add custom features](https://github.com/AguaClara/SWOT/blob/master/wikiimages/add_custom_features.png)
+![add custom features](https://github.com/AguaClara/SWOT/blob/master/wikiimages/addCustomTables.png)
 
 Search for this document in the dialog box. FIX THESE DIRECTIONS
 cad.onshape.com/documents/7a761c68d676ecc96febcf73
