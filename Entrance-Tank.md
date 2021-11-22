@@ -28,7 +28,8 @@ Set up your Onshape workspace so that you have access to the following custom fe
 When you have completed these steps all of these features should show up in your custom feature menu.
 * ![](https://github.com/AguaClara/SWOT/blob/master/wikiimages/pipeHole.png)
 * ![](https://github.com/AguaClara/SWOT/blob/master/wikiimages/overflowPipe.png)
-* ![](https://github.com/AguaClara/SWOT/blob/master/wikiimages/scale.png)
+* ![](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTank
+.png)
 
 # AIDE Feature Studios
 The Feature Studio is where we can do the calculations for the design of the parts that we are making in the Part Studio. AIDE Feature Studios have 3 main sections. 
