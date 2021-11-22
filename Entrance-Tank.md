@@ -17,7 +17,7 @@ This design challenge is to create a slightly simplified version of an [entrance
 * see the results of your calculations in the variable table and in a 3-D model of the entrance tank
 
 # SetUp
-## Make these steps clearer - describe 
+## MAKE THESE STEPS CLEARER - describe 
 Set up your Onshape workspace so that you have access to the following custom features created by AguaClara. Copy the document path below and paste it into the search box for adding custom features to quickly find each feature.
 ![](https://raw.githubusercontent.com/AguaClara/SWOT/master/wikiimages/add_custom_features.png)
   1. Pipeline (cad.onshape.com/documents/89bad90758e5bb705cfe2c7f)
@@ -117,7 +117,7 @@ The resulting tank should look like this!
 
 ![add custom features](https://github.com/AguaClara/SWOT/blob/master/wikiimages/add_custom_features.png)
 
-Search for this document in the dialog box. 
+Search for this document in the dialog box. FIX THESE DIRECTIONS
 cad.onshape.com/documents/7a761c68d676ecc96febcf73
 
 Select BOM and that should then select both the Bill of Materials and the Cut List.
