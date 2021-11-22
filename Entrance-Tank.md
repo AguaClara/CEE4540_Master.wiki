@@ -17,7 +17,6 @@ This design challenge is to create a slightly simplified version of an [entrance
 * see the results of your calculations in the variable table and in a 3-D model of the entrance tank
 
 # SetUp
-## MAKE THESE STEPS CLEARER - describe 
 Set up your Onshape workspace so that you have access to the following custom features created by AguaClara. Copy the document path below and paste it into the search box for adding custom features to quickly find each feature.
 ![](https://raw.githubusercontent.com/AguaClara/SWOT/master/wikiimages/add_custom_features.png)
  
@@ -27,6 +26,9 @@ Set up your Onshape workspace so that you have access to the following custom fe
  
 
 When you have completed these steps all of these features should show up in your custom feature menu.
+* ![](https://github.com/AguaClara/SWOT/blob/master/wikiimages/pipeHole.png)
+* ![](https://github.com/AguaClara/SWOT/blob/master/wikiimages/overflowPipe.png)
+* ![](https://github.com/AguaClara/SWOT/blob/master/wikiimages/scale.png)
 
 # AIDE Feature Studios
 The Feature Studio is where we can do the calculations for the design of the parts that we are making in the Part Studio. AIDE Feature Studios have 3 main sections. 
