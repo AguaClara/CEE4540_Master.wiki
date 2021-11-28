@@ -1,8 +1,10 @@
-The AguaClara Reach is creating the AguaClara Infrastructure Design Engine (AIDE) so that they can provide customized designs of drinking water treatment plants for implementation partners. Conventional design approaches would take months of engineering time to create a water treatment plant design for a community. AIDE makes it possible to change the design inputs and generate a new design in a matter of minutes (or seconds). AIDE makes it possible to mass produce customized designs. 
+# Assignment Context
+
+AguaClara Reach is creating the AguaClara Infrastructure Design Engine (AIDE) so that they can provide customized designs of drinking water treatment plants for implementation partners. Conventional design approaches would take months of engineering time to create a water treatment plant design for a community. AIDE makes it possible to change the design inputs and generate a new design in a matter of minutes (or seconds). AIDE makes it possible to mass produce customized designs. 
 
 This design challenge is to create a slightly simplified version of an [entrance tank](https://cad.onshape.com/documents/90e106377fd0bc25af081c88) for a water treatment plant.
 
-# Assignment logistics
+# Assignment Logistics
 * The ideal learning method is to do all of the steps of this assignment yourself while working with your teammates to help each other quickly learn the steps.
 * Collaborate with your classmates and TA to learn and complete all of these steps efficiently
 * Work together to polish one of the documents that you and your teammates have created for submission.
@@ -46,7 +48,7 @@ Engineering design calculations should always be done using software tools that 
 * portB [meter] YES! The center to center to center distance between ports
 
 # Hydraulic functions
-AguaClara has added a limited number of hydraulic related functions in FeatureScript in [AguaClara Core FS](https://cad.onshape.com/documents/6750b53736b16374e515f93d/w/e1f0d6546c0ebff38956e2f7/e/397556f7ec0f2b14bcbdc049). The most commonly used functions for this course are in the tabs headloss and physical chemistry. The pipe design equations that work for both laminar and turbulent flow regimes are  found in those two tabs. For example the function 
+AguaClara has added a limited number of hydraulic-related functions in FeatureScript in [AguaClara Core FS](https://cad.onshape.com/documents/6750b53736b16374e515f93d/w/e1f0d6546c0ebff38956e2f7/e/397556f7ec0f2b14bcbdc049). The most commonly used functions for this course are in the tabs headloss and physical chemistry. The pipe design equations that work for both laminar and turbulent flow regimes are  found in those two tabs. For example the function 
 
 * [flowPipe](https://cad.onshape.com/documents/6750b53736b16374e515f93d/w/e1f0d6546c0ebff38956e2f7/e/397556f7ec0f2b14bcbdc049)(diam, headLoss, length, nu, roughness, kMinor) 
 will calculate the flow rate in a given pipe given the available energy (headLoss). 
@@ -70,15 +72,15 @@ For this design challenge we will do a simplified design to remove grit and dump
 ## Part 1: Feature Studio Steps
 
 Begin by creating a copy of the workspace of the [Entrance Tank Template](https://cad.onshape.com/documents/9f328e7469cf14badb5e3dc7/w/4685a40508e8c33569b72627/e/bf3d6bc51cf7511178df36b4).
-Name the file your team name Entrance Tank.
+Name the file "[your team name] Entrance Tank".
 
 ### Follow each step as described in the Entrance Tank.fs for problems 1-11. 
 Open the tab Entrance Tank.fs. You will see commented out blue directions for the code that you need to create.
-![](https://github.com/AguaClara/SWOT/blob/master/wikiimages/FeatureScriptSteps.png)
+![](https://github.com/AguaClara/SWOT/blob/master/wikiimages/FeatureScriptSteps.png)\
 This is the core of the coding part of this challenge!
 
 Check that each line of your code works before proceeding to the next step. Monitor FeatureScript Notices to make sure no warnings or errors are being reported. The exception is that it is okay to see warnings that say...
-Entrance Tank: Warning: Required input design.Qm_max not found. Default value 0.01 meter^3 second^-1 used instead.
+"Entrance Tank: Warning: Required input design.Qm_max not found. Default value 0.01 meter^3 second^-1 used instead."
 FeatureScript Notices will also show your printed answers as you are working if you select Monitoring Entrance Tank PS in the upper right of the FeatureScript window.
 
 A few hints for FeatureScript
@@ -95,25 +97,25 @@ and paste it into the overrides configuration at the very top left of the Part S
 The warning messages in the FeatureScript Notices should all clear now that the overrides has the required inputs for the design.
 1. Insert the Civil Tank feature into the part studio and link design variables that you created in the Entrance Tank.fs to the Civil Tank
 
-* implementation partner ![ip](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankip.png)
+    * implementation partner ![ip](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankip.png)
 
-* inside wall height ![H](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankH.png)
+    * inside wall height ![H](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankH.png)
 
-* water depth ![HW](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankHW.png)
+    * water depth ![HW](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankHW.png)
 
-* tank length ![L](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankL.png)
+    * tank length ![L](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankL.png)
 
-* tank width ![W](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankW.png)
+    * tank width ![W](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankW.png)
 
-* constants for other inputs ![constants](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankConstants.png)
+    * constants for other inputs ![constants](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankConstants.png)
 
-* Location can simply be set by clicking on the origin of the Part Studio ![location](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankLocation.png)
+    * Location can be set by clicking in the blue box in the drop down menu labeled 'Location(s)' and then clicking on the origin of the Part Studio ![location](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankLocation.png)
 
 Selecting the option to place design in context will take the dimensions and other part information of the tank and add that to a map (called tank in this case) so that those parameters can be used in subsequent design steps. You can see the tank map by clicking on the variable table on the middle right side of the screen. 
 The resulting tank should look like this!
 ![iso](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankiso.png)
 
-2) All of the parts we are using for design come from a database that includes costs. To view this information, add the bill of materials and cut list custom tables by clicking on custom tables and then selecting Add custom tables.
+3) All of the parts we are using for design come from a database that includes costs. To view this information, add the bill of materials and cut list custom tables by clicking on custom tables and then selecting Add custom tables.
 
 ![add custom features](https://github.com/AguaClara/SWOT/blob/master/wikiimages/addCustomTables.png)
 
@@ -124,7 +126,7 @@ Select BOM and that should then select both the Bill of Materials and the Cut Li
 
 ![BOM](https://github.com/AguaClara/SWOT/blob/master/wikiimages/add_BOM.png)
  
-3) Add the overflow pipe to the part studio. The goal is to place the overflow pipe centered in the tank and perhaps a distance of the tank width/2 from the end of the tank. The overflow pipe origin is at the center of the pipe at the top surface of the bottom of the tank. You can select a good mate connector for the location by hovering over the bottom of the tank and then moving your mouse toward the end of the tank where you want to install the overflow pipe. 
+4) Add the overflow pipe to the part studio. The goal is to place the overflow pipe centered in the tank and perhaps a distance of the tank width/2 from the end of the tank. The overflow pipe origin is at the center of the pipe at the top surface of the bottom of the tank. You can select a good mate connector for the location by hovering over the bottom of the tank and then moving your mouse toward the end of the tank where you want to install the overflow pipe. 
 
 ![mateAtEndOfTank](https://github.com/AguaClara/SWOT/blob/master/wikiimages/mateAtEndOfTank.png)
 
@@ -136,7 +138,7 @@ Click on the reference to the mate connector in the location box to edit the mat
 
 Now close the Mate connector dialog box and the overflow pipe should be at the correct location.
 
-Link the minimum temperature, flow rate, water depth, and maximum pipe SDR to params that are inputs for your design. The flow safety factor can be set to 1 and the depth safety factor set to 0 meter. The Length of pipe below bottom of the tank can be used to ensure that the pipe goes the whole way through the bottom slab. To do this we can link to the slab thickness. Given that the Civil Tank put its dimension info in the map "tank" we can access that inside the Overflow Pipe as #tank.slab.T.  You can look at the bottom of the tank and see that the pipe is trying to break through the surface. 
+Link the minimum temperature, flow rate, water depth, and maximum pipe SDR to params that are inputs for your design. The flow safety factor can be set to 1 and the depth safety factor set to 0 meter. The length of pipe below the bottom of the tank can be used to ensure that the pipe goes the whole way through the bottom slab. To do this we can link to the slab thickness. Given that the Civil Tank put its dimension info in the map "tank" we can access that inside the Overflow Pipe as #tank.slab.T.  You can look at the bottom of the tank and see that the pipe is trying to break through the surface. 
 
 The last step is to delete the concrete to make a hole for the overflow pipe. Use the Pipe Hole feature.
 The one trick is that you need to select both the pipe that reaches to the bottom of the slab and the coupling to define the hole. 
@@ -151,10 +153,10 @@ You can edit the overrides to get new designs quickly. Change the flow rate to 1
 1. Why did the overflow pipe diameter change?
 1. We could have done this assignment using pencil and paper or and Excel spreadsheet for the design and a cad program for the drawing. List as many advantages and disadvantages as you can for the Onshape AIDE design process vs Excel and a cad program.
 1. Make **one** change or addition to the design. It can be anything. Here are some ideas...
-* Add a new param for the minimum distance between the cap of the overflow pipe and the end wall of the tank and then move the overflow pipe into that new position.
-* Add a channel below the entrance tank that will collect the overflow water.
-* Replace the tank slab with hoppers so that the sediment that is captured can drain out.
-* Add a pipe representing the inlet that would dump water into the entrance tank near the overflow pipe.
-* Your idea here!
+    * Add a new param for the minimum distance between the cap of the overflow pipe and the end wall of the tank and then move the overflow pipe into that new position.
+    * Add a channel below the entrance tank that will collect the overflow water.
+    * Replace the tank slab with hoppers so that the sediment that is captured can drain out.
+    * Add a pipe representing the inlet that would dump water into the entrance tank near the overflow pipe.
+    * Your idea here!
 
 
