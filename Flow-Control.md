@@ -5,8 +5,9 @@
 
 # You will learn how to
 * show a water surface elevation
-* place a linear flow meter
+* place a linear flow meter in the entrance tank
 
+1. Begin by 
 
 # rough idea
 * add 10 cm below bottom of lfom and thus increase the depth of the entrance tank
