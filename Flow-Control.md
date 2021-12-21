@@ -14,7 +14,7 @@ Remove the printAnswer statements and the commented questions from the entrance 
 # Part 2 - Part Studio steps
 1. Insert an LFOM into the entrance tank. You can add the LFOM to your custom feature list by searching for this [url](https://cad.onshape.com/documents/dee0144c157c5703f51281e7/w/a2ccabbc0ee38a095820fcd7/e/75288022c06a94b868c9d1ae). Use variables for the inputs of the LFOM except for the following that can be the default (Flow safety factor, minimum pipe nominal diameter, minimum spacing between orifices, maximum number of orifice rows, minimum number of orifice rows, maximum drill diameter). Use a mate connector to set the lfom location at the opposite end from the overflow and equal distance from the end and side walls
 1. Create a hole for the LFOM pipe coupling through the bottom of the entrance tank using the Pipe Hole feature.
-
+1. 
 
 
 
