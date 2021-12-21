@@ -23,7 +23,7 @@ Remove the printAnswer statements and the commented questions from the entrance 
     1. Rename "Surface 1" that is below the parts list at the left of the window to "water". 
     1. Edit the appearance of the surface to make it blue and 0.2 on the transparency scale so you can see through it.
 1. Change Q_pi to 1. What is the distance between the inlet of the overflow pipe and the water surface?
-1. Modify the design so the overflow inlet is 1 cm higher than the water surface at the design flow rate. Do this by creating an a new input parameter (call it overflowHSF)in FeatureScript and then adding that as an input to the Overflow Pipe feature.
+1. Modify the design so the overflow inlet is 1 cm higher than the water surface at the design flow rate. Do this by creating a new input parameter (call it overflowHSF)in FeatureScript and then adding that as an input to the Overflow Pipe feature.
 1. Our next goal is to add a scale to the tank wall so the operator can easily tell what the flow rate is through the plant. 
     1. add the Scale feature ([Scale url](https://cad.onshape.com/documents/0c6bc037e5b8d08a1caf4140/v/872a9d15d7a49a67476bc88f/e/91885568f4458374dca82dcf)) to the custom feature list if needed.
     1. Use the Scale feature to label the left wall of the tank. Set the location with a mate connector in the bottom back left corner of the tank and then move the mate a distance W from the end of the tank and HW_min from the bottom of the tank.
