@@ -14,7 +14,13 @@ Remove the printAnswer statements and the commented questions from the entrance 
 # Part 2 - Part Studio steps
 1. Insert an LFOM into the entrance tank. You can add the LFOM to your custom feature list by searching for this [url](https://cad.onshape.com/documents/dee0144c157c5703f51281e7/w/a2ccabbc0ee38a095820fcd7/e/75288022c06a94b868c9d1ae). Use variables for the inputs of the LFOM except for the following that can be the default (Flow safety factor, minimum pipe nominal diameter, minimum spacing between orifices, maximum number of orifice rows, minimum number of orifice rows, maximum drill diameter). Use a mate connector to set the lfom location at the opposite end from the overflow and equal distance from the end and side walls
 1. Create a hole for the LFOM pipe coupling through the bottom of the entrance tank using the Pipe Hole feature.
+1. Our next goal is to create the water surface. Begin by creating a sketch on the Front plane with a line that is the width of the tank and at the water surface. There are many ways to constrain the length of this line including using the end wall of the tank or the origin and then dimensioning the line to be #W long. The height of the line above the tank bottom must be set using the dimensioning tool and the variable for the water height.
+1. Use the extrude tool with the "Surface" option to create a new surface starting from the line in the sketch and extending for the length of the tank (#L). Rename "Surface 1" that is below the parts list at the left of the window to "water". Edit the appearance of the surface to make it blue and 0.2 on the transparency scale so you can see through it.
+1. Change Q_pi to 1. What is the distance between the inlet of the overflow pipe and the water surface?
+1. Modify the design so the overflow inlet is 1 cm higher than the water surface at the design flow rate. Do this by creating an a new input parameter (call it overflowHSF)in FeatureScript and then adding that as an input to the Overflow Pipe feature.
 1. 
+
+
 
 
 
