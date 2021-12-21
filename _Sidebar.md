@@ -8,7 +8,7 @@
 ## [[Design Challenges|Design-Challenges]]
 * [[Part Studios|Part-Studios]]
 * [[Entrance Tank|Entrance-Tank]]
-* [[Flow Control|Flow-Control]]
+* [[Flow Measure|Flow-Measure]]
 * [[Flocculation]]
 * [[Sedimentation]]
 * [[Filtration]]
