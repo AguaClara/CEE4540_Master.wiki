@@ -11,4 +11,4 @@ Our goal is to modify how flocs are dumped from the primary filter (floc blanket
 
 Design a chimney that uses the head loss through the floc blanket to drive flow through the chimney that then dumps into the floc hopper.
 
-![](https://github.com/AguaClara/SWOT/blob/master/wikiimages/FlocChimney.png)
+![](https://github.com/AguaClara/SWOT/blob/master/wikiimages/FlocChimney.jpg)
