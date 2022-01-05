@@ -1,7 +1,5 @@
 # Assignment logistics
-* Work with your teammates to complete and submit this assignment
-* Make it your goal to learn how to complete each step of the design
-
+* This is an Individual Design Challenge to be done by each student
 
 # You will learn how to
 * show a water surface elevation
