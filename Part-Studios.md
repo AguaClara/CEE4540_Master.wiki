@@ -2,6 +2,9 @@
 Do the assignment individually with the Onshape course in one window and your own Onshape document in a second window.
 Share each completed document (CHECK THIS REQUIREMENT) that you create for each tutorial with the SWOT TA.
 
+# Steps
+# We need to explain how to sign up for Onshape
+
 # Learning Objectives
 As you complete these tutorials you will gain the skills to begin using Onshape to create designs. You will learn about
 * documents
