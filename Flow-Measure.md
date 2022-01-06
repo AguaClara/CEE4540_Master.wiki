@@ -8,6 +8,9 @@
 * find an error in the design logic and then fix it!
 
 # Part 1 - Feature Studio steps
+
+As this assignment is for individual completion you will need to make a copy of your Entrance Tank Design Challenge Solution and save it as your name and "Flow Measure". If you want the FeatureScript to be cleaned up you can delete the commented questions and printAnswer statements and leave only the lines that generate the design. 
+
 1. We need the minimum water level in the entrance tank (associated with zero flow through the plant) to be perhaps 10 cm. Create a new param called lfomHW_min with a default of 10 cm. (remember that the units of parameters are set by the name of the variable and thus lfomHW_min has units of meters). Modify the logic for the water depth to account for this increase in required water depth. When you make this change in featurescript the part studio should update and the entrance tank depth should increase. What is the new height of the entrance tank walls?
 1. Our next task is to draw the water surface in the entrance tank and have it adjust as a function of the actual flow rate. Create a dimensionless parameter that represents the fraction of the design flow (Q_pi) that is passing through the entrance tank. Here we take advantage of the fact that any variable name that ends in _pi is dimensionless. Create an equation that calculates the depth of water in the entrance tank as a function of Q_pi. You can assume that the LFOM creates a linear relationship between flow rate and water depth. What is the depth of water in the entrance tank?
 # Part 2 - Part Studio steps
