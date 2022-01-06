@@ -1,5 +1,5 @@
 # Design Challenge Guidelines 2022
-Teams of three or four people will be assigned. Teams hand in one draft on Tuesdays with the goal to be at least half way done with the assignment. No partial credit will be given for the drafts, only full credit for attempting each problem will be awarded. There will be team evaluation opportunities at the midterm and end of the semester.
+Teams of three or four people will be assigned. Teams hand in one draft on Tuesdays (by midnight) with the goal to be at least half way done with the assignment. No partial credit will be given for the drafts, only full credit for attempting each problem will be awarded. There will be team evaluation opportunities at the midterm and end of the semester.
 
 The design challenges are available as Onshape templates.
 
@@ -12,7 +12,7 @@ Now you have the Design Challenge in Colab where you can begin to go through the
 
 ## Submission Logistics
 * create a version (called Draft or Final) of the Onshape document
-* share the document with the team SWOT TA.
+* share the document with the team SWOT TA by midnight on the date where the assignment is listed on the syllabus
 
 Late submissions will only be accepted after prior arrangement with a TA. 15% will be deducted for each day after the submission deadline. Late submissions will not be accepted after solutions have been posted. Extensions with no late penalty can be arranged under special circumstances; just talk to the TAs and/or Monroe.
 
