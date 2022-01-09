@@ -23,3 +23,5 @@ As you complete these tutorials you will gain the skills to begin using Onshape 
 * [Document History and Versions](https://learn.onshape.com/courses/fundamentals-document-history-and-versions)
   * Skim this one. Note that we will not be using assemblies for our designs
 * [Branching and Merging](https://learn.onshape.com/courses/fundamentals-branching-and-merging)
+
+If you do not get through a course in a single sitting, you can pick back up where you left off using the Learning Center button on your Onshape homepage!
