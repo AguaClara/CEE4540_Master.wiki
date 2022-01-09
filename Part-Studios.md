@@ -3,7 +3,10 @@ Do the assignment individually with the Onshape course in one window and your ow
 Share each completed document (CHECK THIS REQUIREMENT) that you create for each tutorial with the SWOT TA.
 
 # Steps
-# We need to explain how to sign up for Onshape
+# Sign up for Onshape!
+
+Sign up using [this link](https://www.onshape.com/en/education/#form-container) which will give you an education account. If you already have an Onshape account through your .edu email, you can still complete this form. Your free account will remain free and be upgraded to an education account. 
+
 
 # Learning Objectives
 As you complete these tutorials you will gain the skills to begin using Onshape to create designs. You will learn about
