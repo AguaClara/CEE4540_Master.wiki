@@ -19,6 +19,7 @@ As you complete these tutorials you will gain the skills to begin using Onshape 
 * [Navigating Onshape](https://learn.onshape.com/courses/fundamentals-navigating-onshape)
 * [Sketching](https://learn.onshape.com/courses/fundamentals-sketching)
 * [Part Design Using Part Studios](https://learn.onshape.com/courses/fundamentals-part-design-using-part-studios)
+  * You may skip the last section: 04. Creating Draft, Shell, and Rib Features
 * [Multi-Part Part Studios](https://learn.onshape.com/courses/fundamentals-multi-part-part-studios)
 * [Document History and Versions](https://learn.onshape.com/courses/fundamentals-document-history-and-versions)
   * Skim this one. Note that we will not be using assemblies for our designs
