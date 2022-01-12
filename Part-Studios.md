@@ -1,6 +1,5 @@
 # Assignment logistics
-Do the assignment individually with the Onshape course in one window and your own Onshape document in a second window.
-Share each completed document (CHECK THIS REQUIREMENT) that you create for each tutorial with the SWOT TA.
+Do the assignment individually with the Onshape course in one window and your own Onshape document in a second window. For each training you can track your progress using the left sidebar, once you have completed a section submit documentation of the completion on Carmen.
 
 # Steps
 # Sign up for Onshape!
