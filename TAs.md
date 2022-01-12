@@ -21,4 +21,6 @@ Office hours TBD
 Clare's Tip's for completing Design Challenges in Onshape:
  - leave a small description of your parameters when you define them, so you don't forget what they are
  - monitor your design and check your answers often so you only need to find one bug at a time
+ - if you have a computer mouse to use, I highly recommend it! 
+ - in the self-quizzes for exercise, the answers may not exactly match your answer, do not be alarmed
 
