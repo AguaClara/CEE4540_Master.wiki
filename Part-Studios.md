@@ -21,7 +21,7 @@ As you complete these tutorials you will gain the skills to begin using Onshape 
   * You may skip the last section: 04. Creating Draft, Shell, and Rib Features
 * [Multi-Part Part Studios](https://learn.onshape.com/courses/fundamentals-multi-part-part-studios)
 * [Document History and Versions](https://learn.onshape.com/courses/fundamentals-document-history-and-versions)
-  * Skim this one. Note that we will not be using assemblies for our designs
+  * Skim the exercise for this. Note that we will not be using assemblies for our designs, however will need to use versions in working with your team on assignments as well as submitting "final" versions of assignments.
 * [Branching and Merging](https://learn.onshape.com/courses/fundamentals-branching-and-merging)
 
 If you do not get through a course in a single sitting, you can pick back up where you left off using the Learning Center button on your Onshape homepage!
