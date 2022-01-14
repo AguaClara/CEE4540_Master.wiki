@@ -28,4 +28,3 @@
 * [[Bad Bugs|Bad-Bugs]]
 * [[Organizations]]
 * [FAQ Sedimentation](FAQ-Sedimentation)
-* [AguaClara Python Package](Using-the-AguaClara-Package)
