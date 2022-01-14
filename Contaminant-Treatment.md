@@ -8,3 +8,4 @@
 # Water Treatment Standards
 * [World Health Organization](https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/water-safety-and-quality/drinking-water-quality-guidelines)
 * [Environmental Protection Agency](https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations)
+* [10 State Standards](https://github.com/AguaClara/SWOT/raw/master/Resources/TenStateStandardsWater.pdf)
