@@ -12,8 +12,3 @@
 
 # Water QUANTITY Requirements
 * [WHO on Quantity](http://www.who.int/water_sanitation_health/dwq/en/2edvol3e.pdf)
-
-## Jigs
- * [Video about Catrike production](http://youtu.be/GpCaTeSNAsI)
-
- * [Water quality problems associated with intermittent water supply](https://iwaponline.com/wst/article-abstract/47/3/229/8346/Water-quality-problems-associated-with?redirectedFrom=fulltext)
