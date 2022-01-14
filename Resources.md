@@ -9,6 +9,3 @@
  in [WHO: Guidelines for drinking-water quality, 4th edition, incorporating the 1st addendum](https://github.com/monroews/CEE4590/raw/master/Resources/WHO_DWT_Guidelines.pdf) (see [WHO website](https://www.who.int/water_sanitation_health/publications/drinking-water-quality-guidelines-4-including-1st-addendum/en/))
 * [Brief descriptions of Drinking Water Treatment Technologies invented since about 1950](https://www.nap.edu/read/9595/chapter/13)
 * [Ten State Standards](https://github.com/AguaClara/SWOT/raw/master/Resources/TenStateStandardsWater.pdf)
-
-# Water QUANTITY Requirements
-* [WHO on Quantity](http://www.who.int/water_sanitation_health/dwq/en/2edvol3e.pdf)
