@@ -21,10 +21,11 @@
 ## [[Prelims]]
 
 ## [[Resources]]
+* [[Contaminant Treatment]]
 * [[Design Thinking]]
 * [Python, Github, Markdown](https://aguaclara.github.io/aguaclara_tutorial/index.html)
 * [High performing teams](https://github.com/monroews/CEE4530/wiki/High-performing-teams)
 * [[Bad Bugs|Bad-Bugs]]
 * [[Organizations]]
 * [FAQ Sedimentation](FAQ-Sedimentation)
-* [The AguaClara Package](Using-the-AguaClara-Package)
+* [AguaClara Python Package](Using-the-AguaClara-Package)
