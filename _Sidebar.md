@@ -20,7 +20,7 @@
 
 ## [[Prelims]]
 
-## [[Resources]]
+## Resources
 * [[Contaminant Treatment]]
 * [[Design Thinking]]
 * [Python, Github, Markdown](https://aguaclara.github.io/aguaclara_tutorial/index.html)
