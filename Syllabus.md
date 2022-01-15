@@ -10,8 +10,8 @@
 | 02/03 |Th |  [Flow Control and Measurement](https://github.com/monroews/SWOTLectures/raw/master/Flow%20Control%20and%20Measurement.pptx) | |[FCM Design](https://aguaclara.github.io/Textbook/Flow_Control_and_Measurement/FCM_Design.html) | [Entrance Tank](https://github.com/AguaClara/SWOT/wiki/Entrance-Tank) |
 | 02/08 |Tu |  [Flocculation Introduction](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Introduction.pptx) | |[Floc Model](https://aguaclara.github.io/Textbook/Flocculation/Floc_Model.html) | |
 | 02/10 |Th |  [Flocculation Model](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Model.pptx) | |[Floc Design](https://aguaclara.github.io/Textbook/Flocculation/Floc_Design.html) | [Flow Measurement](https://github.com/AguaClara/SWOT/wiki/Flow-Measure) |
-| 02/15 |Tu |  [Flocculator Design](https://github.com/monroews/SWOTLectures/raw/master/Flocculator%20Design.pptx) | |||
-| 02/17 |Th |  [Flocculator Design](https://github.com/monroews/SWOTLectures/raw/master/Flocculator%20Design.pptx) | |[Sed Intro](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Intro.html) | |
+| 02/15 |Tu |  [Flocculation Design](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Design.pptx) | |||
+| 02/17 |Th |  [Flocculation Design](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Design.pptx) | |[Sed Intro](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Intro.html) | |
 | 02/22 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | |[Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | |
 | 02/24 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | ||[Flocculation](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
 | 03/01 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | |||
