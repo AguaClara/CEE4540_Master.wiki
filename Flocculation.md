@@ -3,12 +3,15 @@
 * Make it your goal to learn how to complete each step of the design
 
 # You will learn how to
-* design a hydraulic flocculator for plants with flows greater than about 200 L/s
+* design a hydraulic flocculator for plants with flows greater than about 100 L/s and up to about 10,000 L/s! (Only limited by the depth of water that the tank walls in our parts database can withstand.) 
 * apply different constraints to obtain different design options
-* 
+* Use what you've learned previously to create the design without having every step detailed in the directions
+* Compare the cost of your design with the AguaClara Horizontal-Vertical Flocculator
 
 # Overview
+The largest AguaClara hydraulic flocculator has a maximum flow rate of 60 L/s and uses the Horizontal-Vertical geometry. For flows greater than 100 L/s the Horizontal-Horizontal geometry becomes viable. The simplest option for the Horizontal-Horizontal geometry is to use the same material for the baffles as for the tank walls and to use a simple tank with a flat bottom (rather than sloping the bottom to attempt to match the water surface slope). Your task will be to create that design. 
 
+You may recall that the baffle loss coefficient is a function of the H/S ratio. We will sidestep that issue with this design by simply using an H/S ratio that is larger than 6.
 
 # Part 1 - Feature Studio steps
 As you are developing code create it in small pieces and verify as you go that there are no errors.
