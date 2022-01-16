@@ -3,12 +3,26 @@
 * Make it your goal to learn how to complete each step of the design
 
 # You will learn how to
-* design a flocculator 
+* design a hydraulic flocculator for plants with flows greater than about 200 L/s
+* apply different constraints to obtain different design options
+* 
 
 # Overview
 
 
+# Part 1 - Feature Studio steps
+As you are developing code create it in small pieces and verify as you go that there are no errors.
+Use the find (cntr - f) and the + (under the search box) to get the replace box to replace "Template" with 
+1) The water elevation is a flocculator is controlled by the water elevation in the downstream sedimentation tank because we can't have a sudden decrease in water elevation (a waterfall!) because that would break up the flocs. The water depth increases as we move upstream in the flocculator because potential energy is being lost to heat as the water is being deformed. This increase in water elevation results in the flow area increasing and the velocity decreasing as we move upstream. This would result in less energy loss set the port height to be equal to the target width of the flow so that the 
 
+1) Design a drain for the tank?  
+
+# Part 2 - Part Studio steps
+1) Copy the overrides from the FeatureScript notices into the overrides configuration. This should result in no warning messages in the FeatureScript notices.
+
+use the civil tank feature to draw the flocculator tank. Note that the civil tank has an option for ports that can be used to turn the internal tank walls into baffles. Initially set the port height to be the same as the tank wall height so that 
+1) Find the optimal water depth for a 100 L/s flocculator
+1) compare cost of a 
 
 
 # Below is draft of possible future assignment
