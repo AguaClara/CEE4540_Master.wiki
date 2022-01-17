@@ -3,8 +3,9 @@ The Teaching Assistants are:
 * [Clare O'Connor](mailto:clareoconnor@aguaclarareach.org)
  
 
-Office hours TBD
-* TBD
+Office hours:
+* Tuesday 7pm-8pm
+* Wednesday 6pm-8pm
 * The following Mondays by appointment from 8am-8pm:
     - January 17th
     - January 31st
