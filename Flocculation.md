@@ -4,7 +4,7 @@
 
 # You will learn how to
 * design a hydraulic flocculator for plants with flows greater than about 100 L/s and up to about 10,000 L/s! (Only limited by the depth of water that the tank walls in our parts database can withstand.) 
-* apply different constraints to obtain different design options
+* apply different constraints to obtain different design options and identify the most cost efficient options.
 * Use what you've learned previously to create the design without having every step detailed in the directions
 * Compare the cost of your design with the AguaClara Horizontal-Vertical Flocculator
 
@@ -24,7 +24,7 @@ Use the find (cntr - f) and the + (under the search box) to get the replace box 
 1) Copy the overrides from the FeatureScript notices into the overrides configuration. This should result in no warning messages in the FeatureScript notices.
 
 use the civil tank feature to draw the flocculator tank. Note that the civil tank has an option for ports that can be used to turn the internal tank walls into baffles. Initially set the port height to be the same as the tank wall height so that 
-1) Find the optimal water depth for a 100 L/s flocculator
+1) 
 1) compare cost of a 
 
 
