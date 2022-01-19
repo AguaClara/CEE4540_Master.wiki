@@ -8,7 +8,7 @@ The design challenges are available as Onshape templates.
 * Select the design challenge (first assignment is [[Part-Studios]])
 
 ## Start the Design Challenge!
-Now you have the Design Challenge in Colab where you can begin to go through the challenge step by step.
+Now you have the Design Challenge in Onshape where you can begin to go through the challenge step by step.
 
 ## Submission Logistics
 * create a version (called Draft or Final) of the Onshape document
