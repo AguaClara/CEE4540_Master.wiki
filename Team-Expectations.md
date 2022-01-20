@@ -26,6 +26,8 @@ As you will find out, group work isn't always easy: team members sometimes canno
 
 Adapted from R. M. Felder and R. Brent
 
+## Your Task:
+
 * Prepare an email with the rules and expectations you agree as a team to adopt. You can deal with any or all aspects of the responsibilities outlined above: preparation for and attendance at group meetings, making sure everyone understands all the solutions, communicating frankly but with respect when conflicts arise, etc. Send the email to each member of your team as well as to the TA for the course.
-* Choose a team name and tell me the name in your email. Please choose a name that is less than 12 characters since your will use this name when you submit homework electronically. Include your team name in the subject line of the email that you send with the rules and expectations.
+* Choose a team name and include it in your email. Please choose a name that is less than 12 characters since your will use this name when you submit homework electronically. Include your team name in the subject line of the email that you send with the rules and expectations.
 These expectations are for your use and benefit: we won't grade them or even comment on them unless you ask us to. Note, however, that if you make the list fairly thorough without being unrealistic you'll be giving yourselves the best chance. For example, "We will each solve every problem in every assignment completely before we get together" or "We will get 100 on every assignment" or "We will never miss a meeting" are probably unrealistic, but "We will try to set up the problems individually before meeting" and "We will make sure that anyone who misses a meeting for good cause gets caught up on the work" are reasonable.
