@@ -83,6 +83,8 @@ Check that each line of your code works before proceeding to the next step. Moni
 "Entrance Tank: Warning: Required input design.Qm_max not found. Default value 0.01 meter^3 second^-1 used instead."
 FeatureScript Notices will also show your printed answers as you are working if you select Monitoring Entrance Tank PS in the upper right of the FeatureScript window.
 
+NOTE: Question 3 in the FeatureScript mentions using either an if statement or a min/max function, we recommend using the min/max function!
+
 A few hints for FeatureScript
 * almost all lines of code end in a semicolon;
 * new variables that are part of the design map can be defined like this example: design.planViewA_min = design.Qm_max * design.captureV;
