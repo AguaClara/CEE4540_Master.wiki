@@ -11,8 +11,11 @@ Design a CDC for flows above 100 L/s.
 * Design the plumbing for the coagulant from the constant level tank to the place where the coagulant is injected below the LFOM.
 
 # Design an AguaClara plant on a skid (containerized for transport by tractor trailer) for deployment in the US
+This is a task that could be split into several subtasks and divided between several teams. 
 * 10’ x 40’ container plant
 * Design a compact AguaClara plant in a container. Consider fold out walkways and a tent style roof. This would be for the US market and for rapid deployment. 
+* Develop a strategy to build the plant using a combination of PVC with an exoskeleton of perhaps aluminum or steel.
+* A supporting task for this challenge would be to create a PVC tank feature that is similar to the civil tank feature.
 
 # Selectively dump old flocs
 Our goal is to modify how flocs are dumped from the primary filter (floc blanket) to the floc hopper. We hypothesize that flocs in the primary filter have a finite capacity to capture incoming particles because particles are captured inside the floc the porosity of the floc decreases, less water flows through the floc, and fewer particles are captured by the floc. Ideally the floc dump system would select for flocs that have reached their particle capture capacity. Currently we extract flocs from the very top of the floc blanket and they flow across the weir into the floc hopper. New flocs that just came from the flocculator are captured by the plate settlers where they settle to a surface, tumble together down the incline, grow into larger flocs, end up in the primary filter as the best floc filters. Given that those flocs are entering the floc blanket from above and given that those new flocs are the lowest density because they haven't yet captured lots of particles inside their pores, it makes sense that new flocs are at a higher concentration at the top of the primary filter and the spent floc concentration is higher at the bottom of the primary filter. Thus it would be better to dump flocs from the bottom of the primary filter rather than from the top. 
