@@ -10,6 +10,15 @@ Design a CDC for flows above 100 L/s.
 * Design a method to generate laminar flow in a single large diameter transparent pipe by inserting smaller round, square, or hexagonal tubes inside the pipe. Propose a method to design and fabricate this system and select materials that are chlorine resistant.
 * Design the plumbing for the coagulant from the constant level tank to the place where the coagulant is injected below the LFOM.
 
+# Compact Inlet manifold
+Manifolds need to have a higher velocity in exiting jets of fluid than in the pipe so that the effect of pressure recovery in the pipe doesn't cause extreme variability between the first and last port flows. This constraint is a problem for the sedimentation tank inlet manifold because the velocity exiting the diffusers must be kept low to prevent flocs from being broken. The low exit velocity results in a low pipe velocity and that requires an expensive large diameter pipe. Filter underdrain systems encounter a similar constraint and often use a second flow passage for flow equalization between the main manifold pipe and the ports. 
+
+Another strategy would be to have the ports act like pitot tubes so that flow through each port is pushed by both the pressure and the kinetic energy of the flow. The challenge with this approach is that the many closely spaced ports required for the jet reverser system are too close for the flow in the main manifold pipe to fully expand between pitot tube ports.
+
+These two strategies could be combined by using a pitot tube system to transfer flow from the main manifold pipe to the second flow distribution chamber. This flow distribution chamber could be created by inserting a plate in the manifold pipe that would run the length of the manifold pipe with pitot style ports transferring flow from the main manifold pipe to the flow distribution chamber. 
+
+The flow distribution manifold needs a full hydraulic design to size the pitot tube ports and the relative dimensions of the primary and secondary flow chambers. The hydraulic design and the CAD design will need to be tightly coupled and the design will undoubtedly be iterative as it accounts for fabrication and hydraulic constraints.
+
 # Design an AguaClara plant on a skid (containerized for transport by tractor trailer) for deployment in the US
 This is a task that could be split into several subtasks and divided between several teams. 
 * 10’ x 40’ container plant
