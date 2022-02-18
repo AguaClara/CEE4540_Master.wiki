@@ -11,7 +11,7 @@
 | 02/08 |Tu |  [Flocculation Introduction](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Introduction.pptx) | [Video](https://youtu.be/pzeMv05KtXU)|[How water flows](https://youtu.be/oHcKJD_OdfI) | [Draft Flow Measurement](https://github.com/AguaClara/SWOT/wiki/Flow-Measure) |
 | 02/10 |Th |  [Flocculation Model](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Model.pptx) | [Video](https://youtu.be/ivX_hlHkEQg)|[Floc Model](https://aguaclara.github.io/Textbook/Flocculation/Floc_Model.html) | [Flow Measurement](https://github.com/AguaClara/SWOT/wiki/Flow-Measure) |
 | 02/15 |Tu |  [Flocculation Design](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Design.pptx) | |[Floc Design](https://aguaclara.github.io/Textbook/Flocculation/Floc_Design.html) | |
-| 02/17 |Th |  [Flocculation Design](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Design.pptx) | |||
+| 02/17 |Th |  [Flocculation Design](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Design.pptx) | [Video](https://youtu.be/lY1xd3fr_iM)|||
 | 02/22 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | |[Sed Intro](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Intro.html) | [Draft Flocculation](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
 | 02/24 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | |[Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | [Flocculation](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
 | 03/01 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | |||
