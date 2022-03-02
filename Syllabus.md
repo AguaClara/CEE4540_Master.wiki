@@ -13,8 +13,8 @@
 | 02/15 |Tu |  [Flocculation Design](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Design.pptx) | |[Floc Design](https://aguaclara.github.io/Textbook/Flocculation/Floc_Design.html) | |
 | 02/17 |Th |  [Flocculation Design](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Design.pptx) | [Video](https://youtu.be/lY1xd3fr_iM)|||
 | 02/22 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/jOiM9-rRGkc)|[How water flows](https://youtu.be/oHcKJD_OdfI) | |
-| 02/24 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | |[Sed Intro](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Intro.html) | [Draft Flocculation 1-4](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
-| 03/01 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | |[Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | |
+| 02/24 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/z2bTNKbszmU)|[Sed Intro](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Intro.html) | [Draft Flocculation 1-4](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
+| 03/01 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/MaODsRQ_1Dk)|[Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | |
 | 03/03 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | ||[Draft Flocculation 5-7](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
 | 03/08 |Tu |  [Filtration](https://github.com/monroews/SWOTLectures/raw/master/Filtration.pptx) | |[Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | |
 | 03/10 |Th |  [Filtration](https://github.com/monroews/SWOTLectures/raw/master/Filtration.pptx) | ||[Flocculation Final](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
