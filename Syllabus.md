@@ -15,18 +15,18 @@
 | 02/22 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/jOiM9-rRGkc)|[How water flows](https://youtu.be/oHcKJD_OdfI) | |
 | 02/24 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/z2bTNKbszmU)|[Sed Intro](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Intro.html) | [Draft Flocculation 1-4](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
 | 03/01 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/MaODsRQ_1Dk)|[Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | |
-| 03/03 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | ||[Draft Flocculation 5-7](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
-| 03/08 |Tu |  [Filtration](https://github.com/monroews/SWOTLectures/raw/master/Filtration.pptx) | |[Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | |
-| 03/10 |Th |  [Filtration](https://github.com/monroews/SWOTLectures/raw/master/Filtration.pptx) | ||[Flocculation Final](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
+| 03/03 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/PzWi_C9lJug)||[Draft Flocculation 5-7](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
+| 03/08 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | |[Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | |
+| 03/10 |Th |  [Filtration Model](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Model.pptx) | ||[Flocculation Final](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
 | 03/15 |Tu |  Break | |||
 | 03/17 |Th |  Break | |||
-| 03/22 |Tu |  [Filtration](https://github.com/monroews/SWOTLectures/raw/master/Filtration.pptx) | |||
-| 03/24 |Th |  [Filtration](https://github.com/monroews/SWOTLectures/raw/master/Filtration.pptx) | ||[Draft Sedimentation](https://github.com/AguaClara/SWOT/wiki/Sedimentation) |
-| 03/29 |Tu |  [Manifolds](https://github.com/monroews/SWOTLectures/raw/master/Manifolds.pptx) | |||
+| 03/22 |Tu |  [Filtration Model](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Model.pptx) | |||
+| 03/24 |Th |  [Filtration Design](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Design.pptx) | ||[Draft Sedimentation](https://github.com/AguaClara/SWOT/wiki/Sedimentation) |
+| 03/29 |Tu |  [Filtration Design](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Design.pptx) | |||
 | 03/31 |Th |  [Manifolds](https://github.com/monroews/SWOTLectures/raw/master/Manifolds.pptx) | ||[Sedimentation](https://github.com/AguaClara/SWOT/wiki/Sedimentation) |
 | 04/05 |Tu |  [Manifolds](https://github.com/monroews/SWOTLectures/raw/master/Manifolds.pptx) | |||
-| 04/07 |Th |  [Public Health](https://github.com/monroews/SWOTLectures/raw/master/Public%20Health.pptx) | ||[Draft Filtration](https://github.com/AguaClara/SWOT/wiki/Filtration) |
-| 04/12 |Tu |  [Disinfection](https://github.com/monroews/SWOTLectures/raw/master/Disinfection.pptx) | |||
+| 04/07 |Th |  [Manifolds](https://github.com/monroews/SWOTLectures/raw/master/Manifolds.pptx) | ||[Draft Filtration](https://github.com/AguaClara/SWOT/wiki/Filtration) |
+| 04/12 |Tu |  [Public Health](https://github.com/monroews/SWOTLectures/raw/master/Public%20Health.pptx) | |||
 | 04/14 |Th |  [Disinfection](https://github.com/monroews/SWOTLectures/raw/master/Disinfection.pptx) | ||[Filtration](https://github.com/AguaClara/SWOT/wiki/Filtration) |
-| 04/19 |Tu |  [Last Lecture](https://github.com/monroews/SWOTLectures/raw/master/Last%20Lecture.pptx) | ||[Final Team Evaluation](https://docs.google.com/forms/d/e/1FAIpQLSdUS-qMJcaVEQdXQbXKtAfJaP9PvZUntjIWWe838UcqzRaKIw/viewform) |
-| 04/21 |Th |  [Final Presentations](https://github.com/monroews/SWOTLectures/raw/master/Final%20Presentations.pptx) | |||
+| 04/19 |Tu |  [Disinfection](https://github.com/monroews/SWOTLectures/raw/master/Disinfection.pptx) | ||[Final Team Evaluation](https://docs.google.com/forms/d/e/1FAIpQLSdUS-qMJcaVEQdXQbXKtAfJaP9PvZUntjIWWe838UcqzRaKIw/viewform) |
+| 04/21 |Th |  [Last Lecture](https://github.com/monroews/SWOTLectures/raw/master/Last%20Lecture.pptx) | |||
