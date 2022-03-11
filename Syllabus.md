@@ -17,7 +17,7 @@
 | 03/01 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/MaODsRQ_1Dk)|[Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | |
 | 03/03 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/PzWi_C9lJug)||[Draft Flocculation 5-7](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
 | 03/08 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/tX0h7FmqG6c)|[Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | |
-| 03/10 |Th |  [Filtration Model](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Model.pptx) | ||[Flocculation Final](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
+| 03/10 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/_HXqMHdqTUk)||[Flocculation Final](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
 | 03/15 |Tu |  Break | |||
 | 03/17 |Th |  Break | |||
 | 03/22 |Tu |  [Filtration Model](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Model.pptx) | |||
