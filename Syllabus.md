@@ -12,15 +12,15 @@
 | 02/10 |Th |  [Flocculation Model](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Model.pptx) | [Video](https://youtu.be/ivX_hlHkEQg)|[Floc Model](https://aguaclara.github.io/Textbook/Flocculation/Floc_Model.html) | [Flow Measurement](https://github.com/AguaClara/SWOT/wiki/Flow-Measure) |
 | 02/15 |Tu |  [Flocculation Design](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Design.pptx) | |[Floc Design](https://aguaclara.github.io/Textbook/Flocculation/Floc_Design.html) | |
 | 02/17 |Th |  [Flocculation Design](https://github.com/monroews/SWOTLectures/raw/master/Flocculation%20Design.pptx) | [Video](https://youtu.be/lY1xd3fr_iM)|||
-| 02/22 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/jOiM9-rRGkc)|[How water flows](https://youtu.be/oHcKJD_OdfI) | |
-| 02/24 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/z2bTNKbszmU)|[Sed Intro](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Intro.html) | [Draft Flocculation 1-4](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
-| 03/01 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/MaODsRQ_1Dk)|[Sed Design](https://aguaclara.github.io/Textbook/Sedimentation/Sed_Design.html) | |
-| 03/03 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/PzWi_C9lJug)||[Draft Flocculation 5-7](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
-| 03/08 |Tu |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/tX0h7FmqG6c)|[Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | |
-| 03/10 |Th |  [Sedimentation](https://github.com/monroews/SWOTLectures/raw/master/Sedimentation.pptx) | [Video](https://youtu.be/_HXqMHdqTUk)||[Flocculation Final](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
+| 02/22 |Tu |  [Clarification](https://github.com/monroews/SWOTLectures/raw/master/Clarification.pptx) | [Video](https://youtu.be/jOiM9-rRGkc)|[How water flows](https://youtu.be/oHcKJD_OdfI) | |
+| 02/24 |Th |  [Clarification](https://github.com/monroews/SWOTLectures/raw/master/Clarification.pptx) | [Video](https://youtu.be/z2bTNKbszmU)|[Clarification Intro](https://aguaclara.github.io/Textbook/Clarification/Clarifier_Intro.html) | [Draft Flocculation 1-4](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
+| 03/01 |Tu |  [Clarification](https://github.com/monroews/SWOTLectures/raw/master/Clarification.pptx) | [Video](https://youtu.be/MaODsRQ_1Dk)|||
+| 03/03 |Th |  [Clarification](https://github.com/monroews/SWOTLectures/raw/master/Clarification.pptx) | [Video](https://youtu.be/PzWi_C9lJug)|[Clarifier Design](https://aguaclara.github.io/Textbook/Clarification/Clarifier_Design.html) | [Draft Flocculation 5-7](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
+| 03/08 |Tu |  [Clarification](https://github.com/monroews/SWOTLectures/raw/master/Clarification.pptx) | [Video](https://youtu.be/tX0h7FmqG6c)|||
+| 03/10 |Th |  [Clarification](https://github.com/monroews/SWOTLectures/raw/master/Clarification.pptx) | [Video](https://youtu.be/_HXqMHdqTUk)||[Flocculation Final](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
 | 03/15 |Tu |  Break | |||
 | 03/17 |Th |  Break | |||
-| 03/22 |Tu |  [Filtration Model](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Model.pptx) | |||
+| 03/22 |Tu |  [Filtration Model](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Model.pptx) | |[Filtration Intro](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | |
 | 03/24 |Th |  [Filtration Design](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Design.pptx) | ||[Draft Sedimentation](https://github.com/AguaClara/SWOT/wiki/Sedimentation) |
 | 03/29 |Tu |  [Filtration Design](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Design.pptx) | |||
 | 03/31 |Th |  [Manifolds](https://github.com/monroews/SWOTLectures/raw/master/Manifolds.pptx) | ||[Sedimentation](https://github.com/AguaClara/SWOT/wiki/Sedimentation) |
