@@ -10,7 +10,7 @@
 * [[Entrance Tank|Entrance-Tank]]
 * [[Flow Measure|Flow-Measure]]
 * [[Flocculation]]
-* [[Sedimentation]]
+* [[Clarification]]
 * [[Filtration]]
 
 
