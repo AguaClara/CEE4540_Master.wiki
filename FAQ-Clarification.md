@@ -38,7 +38,7 @@ Is the rectangular shape diffuser common in the design of sedimentation tanks?
 * We invented the rectangular diffuser shape, the line jet, and the jet reverser geometry for stable operation of the floc filter. We don't know if this geometry has ever been used by others.
 
 How do you calculate the diffuser velocity?
-* Each diffuser provides water to a length of the sedimentation tank that corresponds to the distance between centers of the diffusers. The flow rate through that area of the sed tank must equal the flow rate through the diffuser. (V_sed_up * B_diffuser * W_sed = V_diffuser * S_diffuser * W_Diffuser).
+* Each diffuser provides water to a length of the sedimentation tank that corresponds to the distance between centers of the diffusers. The flow rate through that area of the sed tank must equal the flow rate through the diffuser. (V_ff_up * B_diffuser * W_clarifier = V_diffuser * S_diffuser * W_Diffuser).
 
 Do the diffusers get clogged?
 * Diffusers do get clogged if particles larger than W_diffuser are allowed to pass through the screen in the entrance tank. Thus the entrance tank screen must have smaller openings than W_diffuser. Yes, we learned this by making the mistake.
