@@ -10,8 +10,8 @@
 * [[Entrance Tank|Entrance-Tank]]
 * [[Flow Measure|Flow-Measure]]
 * [[Flocculation]]
-* [[Clarification]]
-* [[Filtration]]
+* [Clarification](https://aguaclara.github.io/Textbook/Clarification/Clarifier_Design_Challenge.html)
+* [Filtration](https://aguaclara.github.io/Textbook/Filtration/Filtration_Design_Challenge.html)
 
 
 ## [[Design Project]]
