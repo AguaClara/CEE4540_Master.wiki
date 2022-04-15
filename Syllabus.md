@@ -25,8 +25,8 @@
 | 03/29 |Tu |  [Filtration Design](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Design.pptx) | [Video](https://youtu.be/5kePRe-IPWE)|||
 | 03/31 |Th |  [Filtration Design](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Design.pptx) | [Video](https://youtu.be/UN_9nI8jEpA)||[Clarification](https://github.com/AguaClara/SWOT/wiki/Clarification) |
 | 04/05 |Tu |  [Filtration Design](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Design.pptx) | [Video](https://youtu.be/b4JF_-095Cs)|||
-| 04/07 |Th |  [Filtration Design](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Design.pptx) | ||[Draft Filtration](https://github.com/AguaClara/SWOT/wiki/Filtration) |
-| 04/12 |Tu |  [Filtration Design](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Design.pptx) | |||
-| 04/14 |Th |  [Manifolds](https://github.com/monroews/SWOTLectures/raw/master/Manifolds.pptx) | |[Manifold Hydraulics](https://aguaclara.github.io/Textbook/Fluids_and_Hydraulics/Manifold_Hydraulics.html) | [Filtration](https://github.com/AguaClara/SWOT/wiki/Filtration) |
+| 04/07 |Th |  [Filtration Design](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Design.pptx) | [Video](https://youtu.be/cwbkG82epmY)||[Draft Filtration](https://github.com/AguaClara/SWOT/wiki/Filtration) |
+| 04/12 |Tu |  [Filtration Design](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Design.pptx) | [Video](https://youtu.be/qh4zwA9XjHQ)|||
+| 04/14 |Th |  [Manifolds](https://github.com/monroews/SWOTLectures/raw/master/Manifolds.pptx) | [Video](https://youtu.be/9H56qAOreQA)|[Manifold Hydraulics](https://aguaclara.github.io/Textbook/Fluids_and_Hydraulics/Manifold_Hydraulics.html) | [Filtration](https://github.com/AguaClara/SWOT/wiki/Filtration) |
 | 04/19 |Tu |  [Public Health](https://github.com/monroews/SWOTLectures/raw/master/Public%20Health.pptx) | ||[Final Team Evaluation](https://docs.google.com/forms/d/e/1FAIpQLSdUS-qMJcaVEQdXQbXKtAfJaP9PvZUntjIWWe838UcqzRaKIw/viewform) |
 | 04/21 |Th |  [Last Lecture](https://github.com/monroews/SWOTLectures/raw/master/Last%20Lecture.pptx) | |||
