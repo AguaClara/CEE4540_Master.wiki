@@ -1,7 +1,3 @@
-
-
-
-
 | Date |Day | Discussion | Lecture Slides | Video |Readings | Assignments |
 | ---|---|| ---|---|---|---|---|
 | 01/11 |Tu |  [Introduction](https://github.com/monroews/SWOTLectures/raw/master/Discussions/Introduction.pptx) |  [Introduction](https://github.com/monroews/SWOTLectures/raw/master/Introduction.pptx) | [V1](https://www.youtube.com/watch?v=RlUe9E92xZ8) - [Q1](https://forms.gle/EAAeXPo4BWPacPAq9), [V2](https://youtu.be/JgdNFpyo5p8), [V3](https://youtu.be/XSnb88s-MUw)|[Introduction](https://aguaclara.github.io/Textbook/Introduction/Introduction.html#a-different-kind-of-textbook) | [start Part Studios Tutorials](https://github.com/AguaClara/SWOT/wiki/Part-Studios) |
