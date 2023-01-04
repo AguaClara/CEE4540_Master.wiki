@@ -14,13 +14,8 @@
 * [Filtration](https://aguaclara.github.io/Textbook/Filtration/Filtration_Design_Challenge.html)
 
 
-## [[Design Project]]
-* [[Ideas]]
-* [Examples](https://github.com/AguaClara/CEE4520/tree/master/Previous_Final_Projects)
-
-## [[Prelims]]
-
 ## Resources
+* [ACR Gather space](https://app.gather.town/app/Hc0kHX8CqY6qfMhl/AguaClaraReach)
 * [[Contaminant Treatment]]
 * [[Design Thinking]]
 * [[FeatureScript]]
