@@ -1,5 +1,5 @@
 ## [[Home]]
-* [[Syllabus]]
+* [[Syllabus - OSU]]
 * [AguaClara Textbook](https://aguaclara.github.io/Textbook/)
 * [[Instructor]]
 * [[TAs]]
