@@ -1,6 +1,6 @@
 ## [[Home]]
-* [[Syllabus - OSU]]
-* [[Syllabus - NJIT]]
+* [[Syllabus OSU]]
+* [[Syllabus NJIT]]
 * [AguaClara Textbook](https://aguaclara.github.io/Textbook/)
 * [[Instructor]]
 * [[TAs]]
