@@ -3,6 +3,8 @@ Do the assignment individually with the Onshape course in one window and your ow
 
 # Steps
 1. Sign up for Gather.town using the link that was sent to your email. The access code is aguaclara.
+   * Learn how to share screen
+   * play with the whiteboard 
 1. Sign up for Github and learn how to use Github Issues
    We will use Github issues to share questions and answers and provide an easy mechanisms to share updates with the whole class. You can use it to share that you are stuck on a step in the assignment and ask for help from other students, the TA, and the instructors. 
    * Sign up using [this link](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
