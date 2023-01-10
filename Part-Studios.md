@@ -1,5 +1,5 @@
 # Assignment logistics
-Do the assignment individually with the Onshape course in one window and your own Onshape document in a second window. For each training you can track your progress using the left sidebar, once you have completed a section submit documentation of the completion on Carmen.
+Do the assignment individually with the Onshape course in one window and your own Onshape document in a second window. For each training you can track your progress using the left sidebar, once you have completed a section submit documentation of the completion on Carmen. You can submit the completion as one upload to Carmen by screenshotting everything included under the "Completed Tab" on your [Learner Dashboard](https://learn.onshape.com/learn/dashboard)
 
 # Steps
 1. Sign up for Github and learn how to use Github Issues
