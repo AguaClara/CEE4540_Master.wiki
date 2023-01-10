@@ -7,7 +7,6 @@ Do the assignment individually with the Onshape course in one window and your ow
    * Sign up using [this link](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
    * Modify your [profile to include your name](https://aguaclara.github.io/aguaclara_tutorial/git-and-github/github-basics.html#updating-your-profile)
    * Create either a [fake issue, a real issue, or provide an answer to an existing issue](https://aguaclara.github.io/aguaclara_tutorial/git-and-github/github-basics.html#creating-an-issue) on the [SWOT Github website](https://github.com/AguaClara/SWOT/issues). 
-      * if the issue is fake assign the fake label (see right side of window for labels)
    * [Watch the repository](https://aguaclara.github.io/aguaclara_tutorial/git-and-github/github-basics.html#watching-a-repository) so you will be notified when classmates or instructors post issues.
 1. Sign up for Onshape!
   Sign up using [this link](https://www.onshape.com/en/education/#form-container) which will give you an education account. If you already have an Onshape account through your .edu email, you can still complete this form. Your free account will remain free and be upgraded to an education account. 
