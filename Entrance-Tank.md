@@ -2,7 +2,7 @@
 
 AguaClara Reach is creating the AguaClara Infrastructure Design Engine (AIDE) so that they can provide customized designs of drinking water treatment plants for implementation partners. Conventional design approaches would take months of engineering time to create a water treatment plant design for a community. AIDE makes it possible to change the design inputs and generate a new design in a matter of minutes (or seconds). AIDE makes it possible to mass produce customized designs. 
 
-This design challenge is to create a slightly simplified version of an [entrance tank](https://cad.onshape.com/documents/90e106377fd0bc25af081c88) for a water treatment plant.
+This design challenge is to create a slightly simplified version of an [entrance tank](https://cad.onshape.com/documents/4c47a124da3abec33e0ce813/w/3955cd0d266daedd3eabf165/e/bcf152c5be02d9ab5b2b5285?renderMode=0&uiState=63bed8e9b21e0705e88efcae) for a water treatment plant.
 
 # Assignment Logistics
 * The ideal learning method is to do all of the steps of this assignment yourself while working with your teammates to help each other quickly learn the steps.
