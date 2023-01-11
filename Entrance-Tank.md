@@ -112,16 +112,7 @@ Selecting the option to place design in context will take the dimensions and oth
 The resulting tank should look like this!
 ![iso](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankiso.png)
 
-3) All of the parts we are using for design come from a database that includes costs. To view this information, add the bill of materials and cut list custom tables by clicking on custom tables and then selecting Add custom tables.
-
-![add custom features](https://github.com/AguaClara/SWOT/blob/master/wikiimages/addCustomTables.png)
-
-Search for this document in the dialog box. FIX THESE DIRECTIONS
-cad.onshape.com/documents/7a761c68d676ecc96febcf73
-
-Select BOM and that should then select both the Bill of Materials and the Cut List.
-
-![BOM](https://github.com/AguaClara/SWOT/blob/master/wikiimages/add_BOM.png)
+3) All of the parts we are using for design come from a database that includes costs. To view this information, access the bill of materials and cut list custom tables by clicking on custom tables.
  
 4) Add the overflow pipe to the part studio. The goal is to place the overflow pipe centered in the tank and perhaps a distance of the tank width/2 from the end of the tank. The overflow pipe origin is at the center of the pipe at the top surface of the bottom of the tank. You can select a good mate connector for the location by hovering over the bottom of the tank and then moving your mouse toward the end of the tank where you want to install the overflow pipe. 
 
@@ -138,7 +129,7 @@ Now close the Mate connector dialog box and the overflow pipe should be at the c
 Link the minimum temperature, flow rate, water depth, and maximum pipe SDR to params that are inputs for your design. The flow safety factor can be set to 1 and the depth safety factor set to 0 meter. The length of pipe below the bottom of the tank can be used to ensure that the pipe goes the whole way through the bottom slab. To do this we can link to the slab thickness. Given that the Civil Tank put its dimension info in the map "tank" we can access that inside the Overflow Pipe as #tank.slab.T.  You can look at the bottom of the tank and see that the pipe is trying to break through the surface. 
 
 The last step is to delete the concrete to make a hole for the overflow pipe. Use the Pipe Hole feature.
-The one trick is that you need to select both the pipe that reaches to the bottom of the slab and the coupling to define the hole. 
+The easiest way to select the pipes that need to go through the wall is to select the Feature that made the pipes. Thus select the overflow pipe feature in the feature list as the pipeline feature in the dialog box. 
 
 # Play and Reflect!
 Send an email to the TA with your answers to the following questions.
