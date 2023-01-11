@@ -92,11 +92,6 @@ A few hints for FeatureScript
 
 ## Part 2: Part Studio Steps
 
-1. Copy the recommended overrides configuration from the FeatureScript Notices 
-![Copy the overrides](https://github.com/AguaClara/SWOT/blob/master/wikiimages/CopyOverrides.png)
-and paste it into the overrides configuration at the very top left of the Part Studio.
-![overrides](https://github.com/AguaClara/SWOT/blob/master/wikiimages/overrides.png)
-The warning messages in the FeatureScript Notices should all clear now that the overrides has the required inputs for the design.
 1. Insert the Civil Tank feature into the part studio and link design variables that you created in the Entrance Tank.fs to the Civil Tank
 
     * implementation partner ![ip](https://github.com/AguaClara/SWOT/blob/master/wikiimages/civilTankip.png)
