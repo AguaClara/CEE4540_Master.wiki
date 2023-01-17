@@ -1,10 +1,10 @@
-# Design Challenge Guidelines 2022
+# Design Challenge Guidelines 2023
 Teams of three or four people will be assigned. Teams hand in one draft on Tuesdays (by midnight) with the goal to be at least half way done with the assignment. No partial credit will be given for the drafts, only full credit for attempting each problem will be awarded. There will be team evaluation opportunities at the midterm and end of the semester.
 
 The design challenges are available as Onshape templates.
 
 ## Open the design challenge in Onshape
-* Find the design challenge on the course [[syllabus]].
+* Find the design challenge on the course syllabus.
 * Select the design challenge (first assignment is [[Part-Studios]])
 
 ## Start the Design Challenge!
