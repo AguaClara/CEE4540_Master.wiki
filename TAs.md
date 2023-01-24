@@ -4,5 +4,7 @@ The Teaching Assistants are:
  
 
 Office hours:
-* TBD
+* Mondays 4-5
+* Wednesdays 4-6
+* Directly after class for ~30min
 
