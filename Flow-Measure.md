@@ -34,9 +34,7 @@ As this assignment is for individual completion you can either make a copy of yo
     1. Adjust the text height either with an equation (#lfomHL/15?) or by entering a constant.
 1. Time to play with the design.
     1. What is the total cost of the Entrance Tank?
-    1. Copy the required inputs from the FeatureScript notices at the bottom of the window
-    1. Paste them into the [JSON formatter](https://jsonformatter.org/) and select "Format/Beautify"
-    1. Change the lfomHL to 0.1 and then paste the entire overrides string from the JSON formatter into the overrides at the top left of the Onshape window.
+    1. Change the lfomHL to 0.1 meter, by entering {"lfomHL":0.1} in the overrides
     1. Does the cost of the entrance tank increase or decrease with this change. Explain why!
     1. Revert to 20 cm of lfomHL and then increase the flow rate to 100 L/s. Find the error in the design that causes the tank to get deeper but the LFOM to not adjust to the correct elevation. 
     1. What caused this error (What did we forget to account for)?
