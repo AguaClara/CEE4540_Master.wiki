@@ -36,7 +36,7 @@ As this assignment is for individual completion you can either make a copy of yo
     1. What is the total cost of the Entrance Tank?
     1. Change the lfomHL to 0.1 meter, by entering {"lfomHL":0.1} in the overrides
     1. Does the cost of the entrance tank increase or decrease with this change. Explain why!
-    1. Revert to 20 cm of lfomHL and then increase the flow rate to 100 L/s. Find the error in the design that causes the tank to get deeper but the LFOM to not adjust to the correct elevation. 
+    1. Revert to 20 cm of lfomHL and then increase the flow rate to 40 L/s. Find the error in the design that causes the tank to get deeper but the LFOM to not adjust to the correct elevation. 
     1. What caused this error (What did we forget to account for)?
     1. Fix the error by making a simple change to the FeatureScript.
     1. With Q_pi at 1, where is the water surface relative to the top row of orifices in the LFOM?
