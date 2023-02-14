@@ -17,7 +17,7 @@
 | 02/28 |Tu |  |  [Clarification](https://github.com/monroews/SWOTLectures/raw/master/Clarification.pptx) | [V29](https://youtu.be/jOiM9-rRGkc)|[How water flows](https://youtu.be/oHcKJD_OdfI) | |
 | 03/02 |Th |  |  [Clarification](https://github.com/monroews/SWOTLectures/raw/master/Clarification.pptx) | [V30](https://youtu.be/z2bTNKbszmU)|[Clarification Intro](https://aguaclara.github.io/Textbook/Clarification/Clarifier_Intro.html) | [Draft Flocculation 1-4](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
 | 03/07 |Tu |  |  [Clarification](https://github.com/monroews/SWOTLectures/raw/master/Clarification.pptx) | [V31](https://youtu.be/MaODsRQ_1Dk)|||
-| 03/09 |Th |  |  [Clarification](https://github.com/monroews/SWOTLectures/raw/master/Clarification.pptx) | [V32](https://youtu.be/PzWi_C9lJug)|[Clarifier Design](https://aguaclara.github.io/Textbook/Clarification/Clarifier_Design.html) | [Draft Flocculation 5-7](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
+| 03/09 |Th |  [SuperPulsator-CEPIS](https://github.com/monroews/SWOTLectures/raw/master/Discussions/SuperPulsator-CEPIS.pptx) |  [Clarification](https://github.com/monroews/SWOTLectures/raw/master/Clarification.pptx) | [V32](https://youtu.be/PzWi_C9lJug)|[Clarifier Design](https://aguaclara.github.io/Textbook/Clarification/Clarifier_Design.html) | [Draft Flocculation 5-7](https://github.com/AguaClara/SWOT/wiki/Flocculation) |
 | 03/14 |Tu |  |  Break | |||
 | 03/16 |Th |  |  Break | |||
 | 03/21 |Tu |  |  [Clarification](https://github.com/monroews/SWOTLectures/raw/master/Clarification.pptx) | [V33](https://youtu.be/tX0h7FmqG6c)|||
