@@ -6,5 +6,5 @@ The Teaching Assistants are:
 Office hours (in Gather):
 * Mondays 4-5
 * Wednesdays 4-6
-* Directly after class for ~30min
+* Directly after class for ~30min (by request)
 
