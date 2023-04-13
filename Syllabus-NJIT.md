@@ -31,5 +31,5 @@
 | 04/18 |Tu |  |  [Manifolds](https://github.com/monroews/SWOTLectures/raw/master/Manifolds.pptx) | [V58](https://youtu.be/MgcFE_9VmKA) - [Q58](https://docs.google.com/forms/d/e/1FAIpQLSe1RRQopBp85wMAvqRdklFVJEdr-srtjl7XkKZC-O8N0Ngn0w/viewform?usp=sf_link), [V59](https://youtu.be/vF1P8tJBT1g) - [Q59](https://docs.google.com/forms/d/e/1FAIpQLScml2BWUotKVl6V-FCgmebyUXz6_wRFToLVXsJWV0lQeteDYA/viewform?usp=sf_link)|[Manifold Hydraulics](https://aguaclara.github.io/Textbook/Fluids_and_Hydraulics/Manifold_Hydraulics.html) | |					
 | 04/20 |Th |  |  [Manifolds](https://github.com/monroews/SWOTLectures/raw/master/Manifolds.pptx) | ||[Filtration](https://github.com/AguaClara/SWOT/wiki/Filtration) |					
 | 04/25 |Tu |  |  Field trip to see filters | ||[Final Team Evaluation](https://docs.google.com/forms/d/e/1FAIpQLSdUS-qMJcaVEQdXQbXKtAfJaP9PvZUntjIWWe838UcqzRaKIw/viewform) |					
-| 04/27 |Th |  |  [Last Lecture](https://github.com/monroews/SWOTLectures/raw/master/Last%20Lecture.pptx) | [V60](https://youtu.be/sXxhcLcevAI)|||										
-
+| 04/27 |Th |  |  [Last Lecture](https://github.com/monroews/SWOTLectures/raw/master/Last%20Lecture.pptx) | [V60](https://youtu.be/sXxhcLcevAI)|||					
+| 05/02 |Tu |  |  Presentations | |||					
