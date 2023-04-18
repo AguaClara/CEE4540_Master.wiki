@@ -29,7 +29,7 @@
 | 04/06 |Th |  |  [Filtration Design](https://github.com/monroews/SWOTLectures/raw/master/Filtration%20Design.pptx) | [V56](https://youtu.be/cq1FMOal2YM), [V57](https://youtu.be/wmSrPPnTTRU)||[Draft Filtration](https://github.com/AguaClara/SWOT/wiki/Filtration) |					
 | 04/11 |Tu |  |  [Manifolds](https://github.com/monroews/SWOTLectures/raw/master/Manifolds.pptx) | [V58](https://youtu.be/MgcFE_9VmKA), [V59](https://youtu.be/vF1P8tJBT1g)|[Manifold Hydraulics](https://aguaclara.github.io/Textbook/Fluids_and_Hydraulics/Manifold_Hydraulics.html) | |					
 | 04/13 |Th |  [Community or Households](https://github.com/monroews/SWOTLectures/raw/master/Discussions/Community%20or%20Households.pptx) |  [Manifolds](https://github.com/monroews/SWOTLectures/raw/master/Manifolds.pptx) | ||[Filtration](https://github.com/AguaClara/SWOT/wiki/Filtration) |					
-| 04/18 |Tu |  [Operator Driven Upgrades](https://github.com/monroews/SWOTLectures/raw/master/Discussions/Operator%20Driven%20Upgrades.pptx) |  Field trip to see filters | ||[Final Team Evaluation](https://docs.google.com/forms/d/e/1FAIpQLSdUS-qMJcaVEQdXQbXKtAfJaP9PvZUntjIWWe838UcqzRaKIw/viewform) |					
+| 04/18 |Tu |  [Operator Driven Upgrades](https://github.com/monroews/SWOTLectures/raw/master/Discussions/Operator%20Driven%20Upgrades.pptx) |  Field trip to see filters | ||[Final Team Evaluation](https://docs.google.com/forms/d/e/1FAIpQLSf8xQ1YVFKLmjGiX6YNLPY2iOL-TaswAojDC9uOwWuOOptEVA/viewform?usp=sf_link) |					
 | 04/20 |Th |  [Learning from Feedback](https://github.com/monroews/SWOTLectures/raw/master/Discussions/Learning%20from%20Feedback.pptx) |  [Last Lecture](https://github.com/monroews/SWOTLectures/raw/master/Last%20Lecture.pptx) ||||					
 
 
