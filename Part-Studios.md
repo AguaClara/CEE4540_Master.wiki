@@ -11,7 +11,7 @@ Do the assignment individually with the Onshape course in one window and your ow
 1. Sign up for Onshape!
   Sign up using [this link](https://www.onshape.com/en/education/#form-container) which will give you an education account. If you already have an Onshape account through your .edu email, you can still complete this form. Your free account will remain free and be upgraded to an education account. 
 1. Onshape courses
-   * [Navigating Onshape](https://learn.onshape.com/courses/fundamentals-navigating-onshape)
+   * [Navigating Onshape](https://learn.onshape.com/learn/course/navigating-onshape/onshape-interface/the-documents-page)
    * [Sketching](https://learn.onshape.com/courses/fundamentals-sketching)
    * [Part Design Using Part Studios](https://learn.onshape.com/courses/fundamentals-part-design-using-part-studios)
      * You may skip the last section: 04. Creating Draft, Shell, and Rib Features
