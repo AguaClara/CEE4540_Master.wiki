@@ -8,8 +8,8 @@
 
 ## [[Design Challenges|Design-Challenges]]
 * [[Part Studios|Part-Studios]]
-* [[Entrance Tank|Entrance-Tank]]
-* [[Flow Measure|Flow-Measure]]
+* [Entrance Tank](https://aguaclara.github.io/Textbook/Flow_Control_and_Measurement/ET_Design_Challenge.html)
+* [Flow Measure](https://aguaclara.github.io/Textbook/Flow_Control_and_Measurement/Flow_Measure_Design_Challenge.html)
 * [Flocculation](https://aguaclara.github.io/Textbook/Flocculation/Floc_Design_Challenge.html)
 * [Clarification](https://aguaclara.github.io/Textbook/Clarification/Clarifier_Design_Challenge.html)
 * [Filtration](https://aguaclara.github.io/Textbook/Filtration/Filtration_Design_Challenge.html)
